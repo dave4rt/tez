@@ -2,7 +2,7 @@
   python3 tools/alur.py                      where are we, what comes next
   python3 tools/alur.py lembar draft.mp4     the whole draft as large sheets (6 pictures a second) for the director's check -> out/uji/cek_1.jpg ...
   python3 tools/alur.py hook-bangun | film-bangun | film-uji draft.mp4 | kirim      one gate: ends with STOP and code 1 when it is shut (render.mjs, retensi.py and finish.sh call these)
-Files:  papan_hook.md (storyboards of all hooks)   papan.json (whole film)   out/uji/sutradara_STAGE.md (the director; stages hook, papan, cek (draft 1), cek2 (draft 2), uji (hooks); first line YA or ULANG, orders numbered "1. ...")
+Files:  papan_hook.md (storyboards of all hooks)   papan.json (whole film)   out/uji/sutradara_STAGE.md (the director; stages hook, papan, cek (draft 1), cek2 (draft 2), gabungan (his orders of draft 2 + the viewers' reasons), uji (hooks); first line YA or ULANG, orders numbered "1. ...")
         out/uji/jawaban_STAGE.md  your answer to every order:  "1 | ya | what was changed"  or  "2 | tidak | the user's rule that forbids it"
 ALUR=lewat skips a gate: only for tests of the tools and the old examples, never for a film of the user.
 """
@@ -31,7 +31,7 @@ def narasi():   # his rule of 28 Dec 2026: feedback on the words before anything
     if w[0] == "pakai" or w[:2] == ["tanpa", "vo"]: return
     if w[0] == "ganti": return "the user wants to change the narration: wait for the new recording, voice.py, agent narator, stage masukan, then his answer into " + p
     return f"the words are not decided: agent narator (stage masukan, or stage tulis for a script of ours), send it to the user, write the answer into {p} (first line: pakai, ganti or tanpa vo)"
-# the draft has TWO rounds, never more (user's rule, 28 Dec 2026): draft 1 = the director alone; draft 2 = the director (sutradara_cek2.md) and the ten viewers AT THE SAME TIME; then one joint revision and the film goes to the user
+# the draft has TWO rounds, never more (user's rule, 28 Dec 2026): draft 1 = the director alone; draft 2 = the director (sutradara_cek2.md) and the ten viewers AT THE SAME TIME; then the director joins his orders and the viewers' reasons in ONE list (sutradara_gabungan.md), one revision, and the film goes to the user
 def cek(film=None):
     v, orders = putusan("cek"); s = f"{OUT}/sutradara_cek.md"
     if not v: return "the director has not looked for errors in draft 1: alur.py lembar draft.mp4, then agent sutradara, stage cek"
@@ -39,12 +39,12 @@ def cek(film=None):
     if film and os.path.exists(film):
         if v == "YA" and t(film) > t(s) + 1 and not putusan("cek2")[0]: return f"{film} is newer than the director's yes: stage cek again"
         if v == "ULANG" and t(film) < t(s): return f"{film} is older than the director's orders: render draft 2 first"
-def hasil():
-    p = f"{OUT}/putusan_film.json"; j = f"{OUT}/jawaban_cek2.md"; ulang = putusan("cek")[0] == "ULANG"; v, orders = putusan("cek2")
+def hasil():   # the director, nobody else, turns the viewers' reasons into orders and joins them with his own (user's rule, 28 Dec 2026)
+    p = f"{OUT}/putusan_film.json"; s = f"{OUT}/sutradara_gabungan.md"; v, orders = putusan("gabungan")
     if not os.path.exists(p): return "draft 2 has not been before the ten viewers: retensi.py film ..., together with agent sutradara, stage cek, second round"
-    if ulang and not v: return "the second look of the director is missing: agent sutradara, stage cek, second round -> out/uji/sutradara_cek2.md"
-    if (why := dijawab("cek2", v, orders)): return why
-    if not any(json.load(open(p))["lulus"].values()) and (t(j) < t(p) or not re.search(r"^\s*\|?\s*penonton\s*\|\s*(ya|tidak)\s*\|\s*\S+ \S+ \S+", open(j).read(), re.I | re.M)): return f"the viewers' result is under the mark: put their shared reasons into the joint revision and write the line 'penonton | ya | what was changed' into {j}. No third round after it"
+    if putusan("cek")[0] == "ULANG" and not putusan("cek2")[0]: return "the second look of the director is missing: agent sutradara, stage cek, second round -> out/uji/sutradara_cek2.md"
+    if not v or t(s) < max(t(p), t(f"{OUT}/sutradara_cek2.md")): return f"the director has not weighed the viewers' reasons: the same agent sutradara, stage gabungan, reads {OUT}/hasil_film.txt and writes ONE list of his own orders and theirs -> {s}"
+    if (why := dijawab("gabungan", v, orders)): return why + " (the last revision, no third round)"
 G = {"hook-bangun": lambda *a: narasi() or dinilai("hook", "papan_hook.md", "the storyboards of all hooks"), "film-bangun": lambda *a: dinilai("papan", "papan.json", "the full storyboard"),
      "film-uji": lambda *a: G["film-bangun"]() or cek(*a[:1]), "kirim": lambda *a: G["film-uji"](*a) or hasil()}
 def gerbang(name, *a, stop=True):
