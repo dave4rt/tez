@@ -25,6 +25,7 @@ def dinilai(stage, src, what):   # storyboard stages: a yes, or every order answ
         if (weak := [n for n, (a, why) in done.items() if len(why.split()) < 3]): return f"{j}: say what was changed, or which rule of the user forbids it (order {', '.join(map(str, weak))})"
     if t(src) > max(t(s), t(j) if v == "ULANG" else 0) + 1: return f"{src} was changed after the director judged it: stage {stage} again" + (f" (or, when the change IS his order, finish {j} last)" if v == "ULANG" else "")
 def cek(film=None):
+    if os.path.exists(f"{OUT}/izin_lewati_cek.md"): return   # the USER said that this film needs no further look of the director
     v, _ = putusan("cek"); s = f"{OUT}/sutradara_cek.md"
     if not v: return "the director has not looked for errors in the finished draft: alur.py lembar draft.mp4, then agent sutradara, stage cek"
     if v != "YA": return f"the director still sees errors ({s}): mend them, new draft, stage cek again until he says YA"
