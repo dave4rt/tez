@@ -32,5 +32,5 @@ export class Asap { m: THREE.InstancedMesh; d = new THREE.Object3D(); constructo
   /** fn: x, y, z, size (0 = hidden) */
   set(cam: Cam, fn: (i: number) => [number, number, number, number]) { this.m.visible = true; for (let i = 0; i < this.n; i++) { const [x, y, z, s] = fn(i); this.d.position.set(x, y, z); this.d.quaternion.copy(cam.quaternion); this.d.rotateZ(i * 1.7); this.d.scale.setScalar(Math.max(0, s)); this.d.updateMatrix(); this.m.setMatrixAt(i, this.d.matrix); } this.m.instanceMatrix.needsUpdate = true; } }
 /** channel name painted on one thing */
-export const papanNama = (w: number, h: number, bg: string, fg: string, font = 90) => tulis(w, h, (g) => { g.fillStyle = bg; g.fillRect(0, 0, w, h); g.fillStyle = fg; g.font = `900 ${font}px Arial`; g.textAlign = "center"; g.textBaseline = "middle"; g.fillText("CuktawTv", w / 2, h / 2); });
+export const papanNama = (w: number, h: number, bg: string, fg: string, font = 90) => tulis(w, h, (g) => { g.fillStyle = bg; g.fillRect(0, 0, w, h); g.fillStyle = fg; g.font = `900 ${font}px Arial`; g.textAlign = "center"; g.textBaseline = "middle"; g.fillText("ShowerThinkerz", w / 2, h / 2); });
 export { add, arr, bump, Butir, c01, canvasTex, headOf, L_, matahari, mix, mulut, orang, PH, PI, ramp, rnd, sm, titik, tulis, v3 }; export type { Man, V };

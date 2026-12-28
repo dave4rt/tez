@@ -11,10 +11,11 @@ Yang berubah selain tempo: nama di dada menjadi ShowerThinkerz.
 | Gambar baru (lama) | Kata | Yang terjadi |
 |---|---|---|
 | 0-6 (0-8) | If you | wajah besar di helm kaca, dua sarung tangan menarik kunci; 6 klak, uap |
-| 6-18 (8-24) | open your | mendorong helm ke atas; 18 helm lepas dan melesat, tepat sebelum kata "helmet" (20) |
+| 6-18 (8-24) | open your | mendorong helm ke atas; 18 helm lepas dan melesat |
 | 18-40 (24-58) | helmet in space, | semburan udara mendorongnya menjauh ke arah Bumi; 40 tali menegang, sentakan |
-| 40-57 (58-84) | (jeda) the spit | ditarik kembali sampai wajahnya memenuhi gambar |
-| 57-78 (84-99) | spit on your tongue | lidah terjulur, gelembung mendidih di atas lidah |
-| 80-96 (100-111) | will start to | membekap mulut dengan dua tangan, gemetar |
-| 97-109 (112-128) | boil. | tangan terlempar, gelembung besar menyembur |
-| 109-126 (128-150) | transisi | gelembung terbesar menelan lensa; lensa keluar DARI DALAM air liur di atas lidahnya pada kata "because" (123) |
+| 40-57 (58-84) | the spit | ditarik kembali sampai wajahnya memenuhi gambar; mulai 57 lensa mengarah 5 cm lebih rendah, mulut di atas teks |
+| 57-81 (84-98) | spit on your tongue | lidah terjulur, gelembung mendidih di atas lidah sampai kata "tongue" selesai |
+| 86-96 (102-111) | will start to | membekap mulut dengan dua tangan, gemetar |
+| 97-109 (112-131) | boil. | tangan terlempar, gelembung besar menyembur |
+| 109-122 (131-150) | transisi | gelembung terbesar menutup seluruh gambar tepat di 122 |
+| 123-130 | because | di baliknya langsung dalam mulut; lapisan liur membuka lagi, lidah dan gigi terlihat |

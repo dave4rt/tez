@@ -10,8 +10,8 @@ Aturan: skill 3D Lowpoly 1.25.0 (SKILL.md, reference/). Video selalu HD tanpa ko
 ## Langkah
 1. [selesai] proyek dibuat, suara dibersihkan
 2. [selesai] keputusan.md = pakai; masukan narator di out/narasi/masukan.md
-3. [ ] hook disetel ulang, sutradara (stage hook), uji 10 penonton
-4. [ ] papan.json, sutradara (stage papan)
-5. [ ] bangun badan film, render, check.py
+3. [selesai bangun] hook disetel ulang, perintah sutradara dijawab
+4. [selesai] papan.json 0 salah, sutradara dijawab
+5. [jalan] semua adegan di src/Film.tsx (komposisi FilmHelm, KaitHelm); render draft, check.py
 6. [ ] sutradara (stage cek) sampai YA, uji 10 penonton
 7. [ ] suara, mix, kirim HD ke pemilik, hapus tugas terjadwal
