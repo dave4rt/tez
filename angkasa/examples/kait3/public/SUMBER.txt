@@ -1,0 +1,1 @@
+Textures from Poly Haven, all CC0: rm_dinding = long_white_tiles, rm_bak = square_tiles_03 (tinted), rm_lantai = floor_tiles_06, rm_handuk = terry_cloth, rt_papan = white_planks_clean, rt_karpet = curly_teddy_natural
