@@ -251,10 +251,11 @@ def papan(p="papan.json", words="public/words.json"):
     k = titik(W)   # the user's rules for the hook: it ends at the first full stop
     if k is None: bad.append("the narration has no full stop, so nobody knows where the hook ends: put it into words.json as in the script")
     else:
-        E = W[k]["e"]; n = sum(e[0] < E for e in ev); c = sum(.05 < s["from"] < E - .3 and not s.get("link") for s in S); lines += ["", f"HOOK up to the first full stop ('{W[k]['w']}', {E:.1f} s): {n} actions, {c} changes of clip; after it the epic transition, then the body: {sum(s['from'] >= E - .3 for s in S)} clips in {T-E:.0f} s"]
+        E = W[k]["e"]; n = sum(e[0] < E for e in ev); c = sum(.05 < s["from"] < E - .3 and not s.get("link") for s in S); lines += ["", f"HOOK up to the first full stop ('{W[k]['w']}', {E:.1f} s): {n} actions, {c} changes of clip; after it the epic transition, then the body: {sum(s['from'] >= E - .3 and not s.get('link') for s in S)} cuts in {T-E:.0f} s"]
         if n < 4: bad.append(f"hook: {n} actions up to the first full stop at {E:.1f} s (at least 4)")
-        m = sum(s["from"] >= E - .3 for s in S)
-        if T - E > 3 and (T - E) / max(m, 1) > 2: bad.append(f"body: {m} clips in {T-E:.0f} s, it wants many changes of clip (about 1 s each; the limit of one is for the hook only)")
+        ort = lambda s: re.split(r"[,:(]", s["look"])[0].strip().lower()   # the place = "look" up to the first comma
+        for a, b in zip(S, S[1:]):   # user's rule, 28 Dec 2026: same place and same subject = move the camera
+            if not b.get("link") and b["from"] >= E - .3 and ort(a) == ort(b) and len(str(b.get("cut", "")).split()) < 4: bad.append(f"cut at {b['from']} s inside the same place ('{ort(b)}'): glide there (\"link\": true), or say in \"cut\" why no camera move can do it")
         if c > 1: bad.append(f"hook: {c} changes of clip up to {E:.1f} s (at most 1; \"link\": true for a shot that the same take flies into)")
     if not any(.7 <= e[0] <= 1.6 for e in ev): bad.append("no second blow between 0.7 and 1.6 s")
     for a, b in zip(ev, ev[1:] + [(T, "", 0)]):

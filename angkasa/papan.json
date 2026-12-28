@@ -21,88 +21,76 @@
    "mulutnya yang menyembur, lalu gelembung terbesar"
   ],
   [
-   4.1,
-   "empat tangan udara biru tembus pandang menekan liur sampai rata di atas lidah"
+   4.13,
+   "kabut tipis menekan liur"
   ],
   [
-   5.35,
-   "gelembung melompat naik dari lidahnya"
+   5.67,
+   "dia yang menyala merah, badan utuh"
   ],
   [
-   6.68,
-   "panas badannya menyala jingga dari kepala sampai kaki, ruang di sekitarnya gelap"
+   8.0,
+   "lidahnya yang menyala, liurnya mendidih"
   ],
   [
-   7.75,
-   "lidahnya terkena cahaya jingga lembut, lensa menukik ke mulutnya"
+   9.5,
+   "dia dan panci di kompor"
   ],
   [
-   9.2,
-   "dia berjalan lenggok di dapur berbaju astronaut, satu tangan di pinggang, panci kaca berisi air di tangan lain"
+   10.5,
+   "air di dalam panci dan wajahnya"
   ],
   [
-   10.3,
-   "dia memutar kenop, api biru menyala, air masih tenang, dia membungkuk menatap air lewat kaca"
+   11.83,
+   "dia yang hanyut menjauh"
   ],
   [
-   11.6,
-   "gelembung mengambang di depan hidungnya, dia menatapnya datar"
+   14.27,
+   "jendela di dadanya"
   ],
   [
-   13.1,
-   "dia hanyut menjauh di depan Bumi, kedua tangan mengayuh"
+   15.37,
+   "wajahnya, waktu berputar mundur"
   ],
   [
-   14.2,
-   "jendela bundar terbuka di dada baju: dua paru-paru merah muda bernapas tenang di balik rusuk, wajahnya di atasnya"
+   17.03,
+   "dadanya yang mengambil napas"
   ],
   [
-   15.3,
-   "gelembung masuk kembali ke mulutnya, tangan lepas dari mulut"
+   18.47,
+   "helmnya di langit-langit"
   ],
   [
-   16.95,
-   "dia membuka mulut lebar, udara biru mengalir dari helm ke mulutnya, bahunya naik"
+   19.8,
+   "helm yang terlepas"
   ],
   [
-   18.1,
-   "mata melebar, badan kaku menahan napas, tangan mengepal"
+   20.67,
+   "baju yang mengempis"
   ],
   [
-   19.0,
-   "sarung tangan menarik kunci di leher"
+   22.53,
+   "dada yang melompat keluar"
   ],
   [
-   20.6,
-   "jendela bundar: tangan udara biru menekan dadanya di dalam baju, lalu terhisap keluar lewat leher"
+   23.83,
+   "paru-paru di balik jendela"
   ],
   [
-   21.85,
-   "dia menekan dadanya sendiri dengan dua tangan, menggantikan udara tadi"
+   25.27,
+   "gelembung udara di tenggorokan"
   ],
   [
-   23.4,
-   "dua paru-paru di balik rusuk, penuh udara biru dari napasnya tadi"
+   26.2,
+   "gigi yang dibentur udara"
   ],
   [
-   24.55,
-   "paru-paru membesar satu tahap sampai menyentuh rusuk"
+   27.33,
+   "bibir yang tertutup rapat"
   ],
   [
-   25.7,
-   "gelembung udara biru melesat naik di tenggorokan bersama lensa"
-  ],
-  [
-   26.55,
-   "bibirnya tertutup rapat, kedua sarung tangan menjepit pipinya, bibir tetap terlihat"
-  ],
-  [
-   28.2,
-   "jendela terbuka: paru-paru memenuhi seluruh ruang"
-  ],
-  [
-   29.0,
-   "celah kecil pertama menyemburkan udara, lalu celah kedua"
+   28.53,
+   "seluruh badan yang membengkak"
   ]
  ],
  "cast": {
@@ -123,20 +111,32 @@
    "by": "word: spit"
   },
   "udara": {
-   "from": 4.15,
-   "by": "event: 4.15 tangan udara menekan liur"
+   "from": 4.13,
+   "by": "event: 4.13 kabut biru menekan liur"
   },
   "panci": {
-   "from": 9.25,
-   "by": "event: 9.25 dia membawanya masuk"
+   "from": 9.2,
+   "by": "word: though"
   },
   "dapur": {
-   "from": 9.24,
+   "from": 9.2,
    "by": "word: though"
   },
   "paru": {
-   "from": 14.25,
-   "by": "event: 14.25 jendela bundar terbuka di dadanya"
+   "from": 14.27,
+   "by": "event: 14.27 jendela bundar terbuka di dadanya"
+  },
+  "stasiun": {
+   "from": 0,
+   "by": "start: rumahnya di luar angkasa, terlihat di gambar pertama"
+  },
+  "gigi": {
+   "from": 4.1,
+   "by": "word: spit"
+  },
+  "topi": {
+   "from": 0,
+   "by": "start: topi yang selalu dipakainya sejak gambar pertama"
   }
  },
  "shots": [
@@ -147,7 +147,8 @@
    "cast": [
     "dia",
     "helm",
-    "bumi"
+    "bumi",
+    "topi"
    ],
    "because": "kalimat pertama: dia membuka helmnya sendiri",
    "new": [
@@ -214,7 +215,7 @@
   },
   {
    "from": 4.1,
-   "to": 5.35,
+   "to": 5.33,
    "look": "di dalam mulut, di atas lidah",
    "cast": [
     "liur",
@@ -223,453 +224,338 @@
    "because": "lensa keluar dari dalam gelembung liur itu, di atas lidahnya; kata 'there's no air pressure'",
    "new": [
     [
-     4.15,
-     "empat tangan udara biru tembus pandang menekan liur sampai rata di atas lidah"
+     4.13,
+     "lapisan kabut biru tipis menekan liur sampai rata"
     ],
     [
-     4.7,
-     "tangan-tangan itu terhisap keluar lewat mulut yang terbuka, satu per satu"
+     4.67,
+     "kabut itu terhisap keluar di antara gigi"
     ],
     [
-     5.05,
-     "liur yang tadi rata langsung melompat naik menjadi gelembung"
+     5.07,
+     "liur yang tadi rata melompat naik menjadi gelembung"
     ]
    ]
   },
   {
-   "from": 5.35,
-   "to": 6.68,
-   "look": "luar angkasa, dekat wajah",
+   "from": 5.33,
+   "to": 9.2,
+   "look": "luar angkasa, badan utuh",
    "cast": [
     "dia",
+    "bumi",
     "liur"
    ],
-   "because": "kata 'in space to hold it down': tidak ada lagi yang menahan, jadi dia mencoba menahannya sendiri",
+   "because": "kata 'so your body heat'; satu pengambilan gambar, dia sendiri menyala merah",
    "new": [
     [
      5.4,
-     "gelembung melompat naik dari lidahnya"
+     "nyala merah mulai dari perut"
     ],
     [
-     5.95,
-     "jokes: dia menekan gelembung itu dengan satu jari, dua gelembung baru muncul di sampingnya"
+     6.67,
+     "seluruh badannya merah seperti besi panas"
+    ],
+    [
+     7.63,
+     "nyala itu surut dan berkumpul di lidahnya, lensa mendekat"
+    ],
+    [
+     8.4,
+     "liur di lidahnya mendidih"
     ]
    ]
   },
   {
-   "from": 6.68,
-   "to": 7.75,
-   "look": "kamera panas (warna suhu)",
+   "from": 9.2,
+   "to": 11.67,
+   "look": "dapur di bumi",
+   "cast": [
+    "dia",
+    "panci"
+   ],
+   "because": "kata 'even though water on Earth'; tempat baru",
+   "new": [
+    [
+     9.5,
+     "dia menaruh panci kaca berisi air di kompor"
+    ],
+    [
+     10.03,
+     "dia memutar kenop, api menyala, lensa mendekat ke air"
+    ],
+    [
+     10.87,
+     "gelembung pertama naik"
+    ],
+    [
+     11.13,
+     "satu gelembung mengambang di depan hidungnya, dia menatapnya datar"
+    ]
+   ]
+  },
+  {
+   "from": 11.67,
+   "to": 14.27,
+   "look": "luar angkasa, lensa diam",
    "cast": [
     "dia",
     "bumi"
    ],
-   "because": "kata 'your body heat': panas badannya sendiri terlihat",
+   "because": "kata 'but boiling spit is nothing'; kembali ke tempat semula",
    "new": [
     [
-     6.75,
-     "panas badannya menyala jingga dari kepala sampai kaki, ruang di sekitarnya gelap"
+     11.73,
+     "dia hanyut menjauh"
     ],
     [
-     7.2,
-     "warna panas naik dari perut ke leher dan ke mulutnya"
+     12.6,
+     "bintang gelembung mengenai lensa"
+    ],
+    [
+     13.63,
+     "tali menyentaknya kembali"
     ]
    ]
   },
   {
-   "from": 7.75,
-   "to": 9.2,
-   "look": "luar angkasa, dekat wajah",
+   "from": 14.27,
+   "to": 16.93,
+   "look": "badannya dari dekat, jendela dada",
    "cast": [
     "dia",
-    "liur"
+    "bumi"
    ],
-   "because": "kata 'alone is enough to make it boil': panas sampai di lidah, cahaya biasa lagi",
+   "because": "gerakan yang sama, lensa jalan terus",
    "new": [
     [
-     7.8,
-     "lidahnya terkena cahaya jingga lembut, lensa menukik ke mulutnya"
+     14.27,
+     "jendela bundar terbuka di dadanya"
     ],
     [
-     8.4,
-     "liur mendidih lagi, gelembung naik melewati hidungnya"
+     14.97,
+     "kedua sarung tangan menutupinya"
+    ],
+    [
+     15.37,
+     "waktu berputar mundur di tempat: gelembung mengecil"
+    ],
+    [
+     16.13,
+     "helm turun kembali ke lehernya"
+    ],
+    [
+     16.53,
+     "kunci menutup"
     ]
    ],
    "link": true
   },
   {
-   "from": 9.2,
-   "to": 10.3,
-   "look": "dapur di Bumi, siang hangat",
-   "cast": [
-    "dia",
-    "panci",
-    "dapur"
-   ],
-   "because": "kata 'even though water on Earth': perbandingan di Bumi, dia masih memakai baju astronaut",
-   "new": [
-    [
-     9.25,
-     "dia berjalan lenggok di dapur berbaju astronaut, satu tangan di pinggang, panci kaca berisi air di tangan lain"
-    ],
-    [
-     10.0,
-     "dia meletakkan panci di atas kompor, airnya bergoyang lalu diam"
-    ]
-   ]
-  },
-  {
-   "from": 10.3,
-   "to": 11.6,
-   "look": "dapur di Bumi, siang hangat",
-   "cast": [
-    "dia",
-    "panci",
-    "dapur"
-   ],
-   "because": "kata 'needs to be heated first': api harus dinyalakan dulu",
-   "new": [
-    [
-     10.5,
-     "dia memutar kenop, api biru menyala, air masih tenang, dia membungkuk menatap air lewat kaca"
-    ],
-    [
-     11.05,
-     "seluruh panci mendidih sekaligus"
-    ],
-    [
-     11.2,
-     "satu gelembung besar naik ke lensa"
-    ]
-   ]
-  },
-  {
-   "from": 11.6,
-   "to": 13.1,
-   "look": "luar angkasa, dekat wajah",
-   "cast": [
-    "dia",
-    "liur"
-   ],
-   "because": "kata 'but boiling spit is nothing': gelembung yang sama, sekarang gelembung liur di depan wajahnya",
-   "new": [
-    [
-     11.75,
-     "gelembung mengambang di depan hidungnya, dia menatapnya datar"
-    ],
-    [
-     12.6,
-     "dia menyentil gelembung itu sampai pecah, letusannya mendorong dia ke belakang"
-    ]
-   ]
-  },
-  {
-   "from": 13.1,
-   "to": 14.2,
-   "look": "luar angkasa, badan utuh dan Bumi",
-   "cast": [
-    "dia",
-    "bumi"
-   ],
-   "because": "kata 'compared to what could happen': dorongan tadi membawanya menjauh",
-   "new": [
-    [
-     13.2,
-     "dia hanyut menjauh di depan Bumi, kedua tangan mengayuh"
-    ],
-    [
-     13.65,
-     "tali menegang dan menariknya kembali, dadanya menghadap lensa"
-    ]
-   ]
-  },
-  {
-   "from": 14.2,
-   "to": 15.3,
-   "look": "dada terbuka: paru-paru di balik tulang rusuk",
-   "cast": [
-    "dia",
-    "paru"
-   ],
-   "because": "kata 'inside your chest': lensa sampai di dada itu",
-   "new": [
-    [
-     14.25,
-     "jendela bundar terbuka di dada baju: dua paru-paru merah muda bernapas tenang di balik rusuk, wajahnya di atasnya"
-    ],
-    [
-     14.6,
-     "kepalanya menunduk ke dalam jendela itu, matanya melebar"
-    ],
-    [
-     14.9,
-     "jokes: dia cepat menutup jendela itu dengan dua sarung tangan"
-    ]
-   ]
-  },
-  {
-   "from": 15.3,
-   "to": 16.95,
-   "look": "luar angkasa, badan utuh dan Bumi",
-   "cast": [
-    "dia",
-    "helm",
-    "bumi"
-   ],
-   "because": "kata 'before you open your helmet': gambar hook diputar mundur dua kali lebih cepat",
-   "new": [
-    [
-     15.4,
-     "gelembung masuk kembali ke mulutnya, tangan lepas dari mulut"
-    ],
-    [
-     16.0,
-     "dia tersedot menjauh lalu kembali ke lensa"
-    ],
-    [
-     16.6,
-     "helm turun kembali ke kepalanya dan terkunci"
-    ]
-   ]
-  },
-  {
-   "from": 16.95,
-   "to": 18.1,
-   "look": "dada baju dari dekat, rendah",
-   "cast": [
-    "dia",
-    "helm",
-    "udara"
-   ],
-   "because": "kata 'take a deep breath': helm terpasang, dia menarik napas",
-   "new": [
-    [
-     17.05,
-     "dia membuka mulut lebar, udara biru mengalir dari helm ke mulutnya, bahunya naik"
-    ],
-    [
-     18.05,
-     "mulutnya menutup rapat di belakang udara terakhir"
-    ]
-   ]
-  },
-  {
-   "from": 18.1,
+   "from": 16.93,
    "to": 19.0,
-   "look": "helm dan leher dari dekat, stasiun di belakang",
+   "look": "kabin roket",
    "cast": [
     "dia",
     "helm"
    ],
-   "because": "kata 'and hold it in': wajahnya di balik kaca",
+   "because": "kata 'you might take a deep breath'; tempat baru",
    "new": [
     [
-     18.2,
-     "mata melebar, badan kaku menahan napas, tangan mengepal"
+     17.03,
+     "dia menarik napas panjang, dadanya naik"
     ],
     [
-     18.6,
-     "matanya melirik ke samping, kepala mulai bergetar"
+     17.7,
+     "badannya melayang naik"
+    ],
+    [
+     18.47,
+     "helmnya membentur langit-langit, lampu berkedip"
+    ],
+    [
+     18.73,
+     "matanya melirik ke atas"
     ]
    ]
   },
   {
    "from": 19.0,
-   "to": 20.6,
-   "look": "helm dan leher dari dekat, stasiun di belakang",
+   "to": 20.67,
+   "look": "luar angkasa, dari samping kiri bawah",
    "cast": [
     "dia",
-    "helm",
-    "bumi"
+    "stasiun",
+    "udara"
    ],
-   "because": "kata 'the moment your helmet opens': tangan kembali ke kunci",
+   "because": "kata 'but the moment your helmet opens'; tempat baru",
    "new": [
     [
-     19.1,
-     "sarung tangan menarik kunci di leher"
+     19.3,
+     "dia membuka kunci helm"
     ],
     [
-     19.95,
-     "helm melesat melewati lensa, udara menyembur dari leher baju dan mendorongnya menjauh"
+     19.8,
+     "helm terlepas"
+    ],
+    [
+     20.0,
+     "udara biru menyembur keluar dari leher, bajunya mengempis"
     ]
    ]
   },
   {
-   "from": 20.6,
-   "to": 21.85,
-   "look": "luar angkasa, badan utuh dan Bumi",
-   "cast": [
-    "dia",
-    "udara",
-    "bumi"
-   ],
-   "because": "kata 'there's no outside pressure': udara yang menekan dadanya pergi",
-   "new": [
-    [
-     20.65,
-     "jendela bundar: tangan udara biru menekan dadanya di dalam baju, lalu terhisap keluar lewat leher"
-    ],
-    [
-     21.3,
-     "tangan terakhir berpegangan sebentar, lalu terlepas"
-    ],
-    [
-     21.45,
-     "jendela tertutup, dadanya langsung meloncat keluar satu tahap"
-    ]
-   ]
-  },
-  {
-   "from": 21.85,
+   "from": 20.67,
    "to": 23.4,
-   "look": "dada baju dari dekat, rendah",
+   "look": "stasiun dan matahari di belakangnya",
    "cast": [
-    "dia"
+    "dia",
+    "stasiun",
+    "udara"
    ],
-   "because": "kata 'pushing against your chest anymore': dada tanpa penahan",
+   "because": "gerakan yang sama, lensa jalan terus",
    "new": [
     [
-     21.9,
-     "dia menekan dadanya sendiri dengan dua tangan, menggantikan udara tadi"
+     20.67,
+     "dunia berputar di belakangnya, matahari jingga muncul"
     ],
     [
-     22.7,
-     "jokes: dada melempar kedua tangannya"
+     21.63,
+     "embusan terakhir"
+    ],
+    [
+     22.53,
+     "dadanya melompat keluar"
+    ],
+    [
+     22.8,
+     "dia menekannya kembali dengan sarung tangan"
+    ],
+    [
+     23.0,
+     "bahunya yang menonjol keluar"
     ]
-   ]
+   ],
+   "link": true
   },
   {
    "from": 23.4,
-   "to": 24.55,
-   "look": "dada terbuka: paru-paru di balik tulang rusuk",
-   "cast": [
-    "dia",
-    "paru",
-    "udara"
-   ],
-   "because": "kata 'the air inside your lungs': jendela yang sama dibuka lagi",
-   "new": [
-    [
-     23.5,
-     "dua paru-paru di balik rusuk, penuh udara biru dari napasnya tadi"
-    ],
-    [
-     23.9,
-     "paru-paru mulai mengembang, dia melirik ke bawah"
-    ]
-   ]
-  },
-  {
-   "from": 24.55,
    "to": 25.7,
-   "look": "dada terbuka: paru-paru di balik tulang rusuk",
+   "look": "dada terbuka dari dekat",
    "cast": [
     "dia",
-    "paru",
+    "stasiun",
     "udara"
    ],
-   "because": "kata 'will keep expanding': tumbuh bertahap",
+   "because": "gerakan yang sama, lensa jalan terus",
    "new": [
     [
-     24.65,
-     "paru-paru membesar satu tahap sampai menyentuh rusuk"
+     23.4,
+     "jendela bundar terbuka"
     ],
     [
-     25.1,
-     "membesar lagi, rusuk melengkung ke luar"
+     24.13,
+     "paru-paru membesar satu tahap"
+    ],
+    [
+     24.8,
+     "paru-paru membesar tahap kedua"
+    ],
+    [
+     25.27,
+     "satu gelembung udara naik ke tenggorokan, lensa ikut masuk"
     ]
-   ]
+   ],
+   "link": true
   },
   {
    "from": 25.7,
-   "to": 26.55,
-   "look": "saluran napas sampai gigi",
+   "to": 27.27,
+   "look": "di dalam mulut, di belakang gigi",
    "cast": [
-    "udara"
+    "udara",
+    "gigi"
    ],
-   "because": "kata 'but it can't escape': udara mencari jalan keluar ke atas",
+   "because": "lensa menyelam bersama udara itu lewat tenggorokan",
    "new": [
     [
-     25.75,
-     "gelembung udara biru melesat naik di tenggorokan bersama lensa"
+     25.77,
+     "udara melesat naik"
     ],
     [
      26.2,
-     "menabrak deretan gigi yang tertutup, terpental balik"
-    ]
-   ]
-  },
-  {
-   "from": 26.55,
-   "to": 28.2,
-   "look": "luar angkasa, dekat wajah",
-   "cast": [
-    "dia"
-   ],
-   "because": "kata 'because your mouth is tightly closed': bibirnya dari luar",
-   "new": [
-    [
-     26.6,
-     "bibirnya tertutup rapat, kedua sarung tangan menjepit pipinya, bibir tetap terlihat"
+     "udara membentur gigi"
     ],
     [
+     26.8,
+     "udara membentur gigi lebih keras"
+    ]
+   ],
+   "link": true
+  },
+  {
+   "from": 27.27,
+   "to": 28.33,
+   "look": "luar angkasa, mulut dari luar",
+   "cast": [
+    "dia",
+    "bumi",
+    "topi"
+   ],
+   "because": "kata 'your mouth is tightly closed'; dari dalam mulut ke luar",
+   "new": [
+    [
      27.3,
-     "jokes: bajunya menggembung bulat seperti balon, tangan dan kaki terdorong ke samping"
+     "dua jari menekan sudut bibir yang tertutup"
     ],
     [
      27.8,
-     "menggembung lagi, matanya melirik ke badannya sendiri"
+     "bahunya membengkak dan mendorong pipinya"
     ]
    ]
   },
   {
-   "from": 28.2,
-   "to": 29.0,
-   "look": "dada terbuka: paru-paru di balik tulang rusuk",
-   "cast": [
-    "dia",
-    "paru",
-    "udara"
-   ],
-   "because": "kata 'until your lungs': batasnya, dilihat lagi lewat jendela dada baju yang masih bulat",
-   "new": [
-    [
-     28.3,
-     "jendela terbuka: paru-paru memenuhi seluruh ruang"
-    ],
-    [
-     28.6,
-     "kulitnya menipis sampai tembus pandang, udara biru di dalamnya terlihat"
-    ]
-   ]
-  },
-  {
-   "from": 29.0,
+   "from": 28.33,
    "to": 30.7,
-   "look": "dada terbuka: paru-paru di balik tulang rusuk",
+   "look": "badan utuh di atas Bumi",
    "cast": [
     "dia",
-    "helm",
-    "paru",
-    "udara"
+    "bumi",
+    "topi"
    ],
-   "because": "kata 'eventually explode': jawaban, lalu mengalir ke gambar pertama",
+   "because": "gerakan yang sama, lensa jalan terus",
    "new": [
     [
-     29.1,
-     "celah kecil pertama menyemburkan udara, lalu celah kedua"
+     28.4,
+     "lengan kirinya membengkak, lensa mundur ke badan utuh"
     ],
     [
-     29.7,
-     "kedua paru-paru ROBEK seperti balon pecah, potongan tinggal di balik rusuk; badannya tetap utuh, tanpa darah"
+     28.67,
+     "perutnya menonjol ke satu sisi"
     ],
     [
-     30.1,
-     "udara memaksa bibirnya terbuka dan menyembur ke lensa, putih itu menjadi embun di kaca helm; saat bening, tangannya sudah di kunci helm lagi: gambar pertama"
+     28.93,
+     "pahanya membengkak"
+    ],
+    [
+     29.33,
+     "udara mendesis keluar dari tiga celah bajunya"
+    ],
+    [
+     29.67,
+     "seluruh badannya meledak"
+    ],
+    [
+     29.93,
+     "hanya topinya yang tertinggal"
+    ],
+    [
+     30.2,
+     "kabut menutup dan terbuka lagi: dia di dalam helm"
     ]
    ],
    "link": true,
-   "into_0": "udara yang menyembur dari mulutnya menjadi embun di bagian dalam kaca helm; embun itu hilang dan di baliknya wajah dan tangan di kunci persis seperti gambar 0"
+   "into_0": "hanya topinya yang tertinggal; topi itu hanyut ke tempat dan ukuran gambar 0, kabut menutup di belakangnya lalu menjadi embun di kaca helm yang hilang: wajah dan tangan di kunci persis gambar 0"
   }
  ]
 }
