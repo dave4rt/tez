@@ -196,7 +196,7 @@ def hitung():
         if miss: e = np.abs(miss).max(0); say(f"\nHOW FAR OFF, tested on {len(miss)} films with real numbers: up to {e[0]:.0f} points stayed, {e[1]:.0f} points watched. Say this next to every estimate.")
     if kept: out += buku(K["mode"], kept)
     if N < 8: bad = {k: b + [f"only {N} viewers answered, 8 are needed"] for k, b in bad.items()}
-    say(""); [say(f"{k}: " + ("LULUS" if not b else "ULANG: " + "; ".join(b))) for k, b in bad.items()]; K["new"] and say("Next: the best hook goes on when it has 75 % or more; under that the director weighs the reasons (agent sutradara, stage uji)." if K["mode"] == "hook" else "Next: LULUS = give it to the user. ULANG = the director weighs the viewers' reasons (agent sutradara, stage uji), rebuild, stage cek, test again. The stayed number for the user is the one of the HOOK test.")
+    say(""); [say(f"{k}: " + ("LULUS" if not b else "ULANG: " + "; ".join(b))) for k, b in bad.items()]; K["new"] and say("Next: the best hook goes on when it has 75 % or more; under that the director weighs the reasons (agent sutradara, stage uji)." if K["mode"] == "hook" else "Next: LULUS = give it to the user. ULANG = their shared reasons go into the one joint revision with the director's second look (sutradara_cek2.md); no third round. The stayed number for the user is the one of the HOOK test.")
     open(f"{OUT}/hasil_{K['mode']}.txt", "w").write("\n".join(out) + "\n"); json.dump({"mode": K["mode"], "viewers": N, "lulus": {k: not b for k, b in bad.items()}, "faults": bad}, open(f"{OUT}/putusan_{K['mode']}.json", "w"), indent=1); print("\n".join(out))
 def kamera(p):   # how the lens moves: flights and rests, next to the numbers of six strong shorts
     try: import cv2

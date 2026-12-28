@@ -18,7 +18,7 @@ F.play("346692", 451, db=-20, b=.4)
 F.play("334683", 504, hit=.82, a=.78, b=1.2, db=-14, rate=.96); F.play("273979", 511, a=1.35, b=2.5, db=-27, fin=.06, fout=.12, shelf=3)
 # helmet off again, the air leaves the suit, the chest jumps
 F.play("334683", 579, hit=.82, a=.78, b=1.15, db=-15, rate=1.05); F.play("367125", 599, a=0, b=1.2, db=-26, fout=.5, rate=.94, shelf=2, wide=.6)
-F.play("405407", 626, hit=.1, a=.08, b=.7, db=-23, fout=.2, rate=.9); F.play("346694", 642, db=-16, b=.5); F.play("187136", 681, hit=.3, a=.22, b=.8, db=-13, rate=1.08)
+F.play("405407", 626, hit=.1, a=.08, b=.7, db=-23, fout=.2, rate=.9); F.play("346694", 642, db=-16, b=.5); F.play("187136", 683, hit=.3, a=.22, b=.8, db=-13, rate=1.08)
 # lungs stretch like rubber; air hits the teeth; the suit fills
 F.play("235535", 739, hit=.3, a=.27, b=.46, db=-18); F.play("235535", 753, hit=.5, a=.48, b=.86, db=-16); F.play("346695", 786, db=-19, b=.4)
 F.play("235535", 820, hit=.3, a=.27, b=.6, db=-17, rate=.82); F.play("235535", 833, hit=.5, a=.48, b=.86, db=-15, rate=.8)
