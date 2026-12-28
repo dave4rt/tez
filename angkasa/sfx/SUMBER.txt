@@ -61,3 +61,29 @@ Real recordings from freesound.org, all CC0 1.0 (public domain)
 235535 | balloon rub.wav | simosco | CC0 | https://freesound.org/s/235535/
 406065 | Waterfall (Whangarei Falls, New Zealand).mp3 | laughatlantic | CC0 | https://freesound.org/s/406065/
 44880 | big_waterfall.wav | A.Deathy | CC0 | https://freesound.org/s/44880/
+54012 | Balloon pop.wav | Mart1001 | CC0 | https://freesound.org/s/54012/
+321670 | BalloonPop.wav | vacuumfan7072 | CC0 | https://freesound.org/s/321670/
+324533 | Pop Balloon 7.wav | Adam_N | CC0 | https://freesound.org/s/324533/
+245596 | Breath.wav | Nizerg | CC0 | https://freesound.org/s/245596/
+146769 | Sigh1.wav | tgfcoder | CC0 | https://freesound.org/s/146769/
+252225 | deep inhale.wav | Reitanna | CC0 | https://freesound.org/s/252225/
+83695 | Gas Stove Igniter.wav | GallerShades | CC0 | https://freesound.org/s/83695/
+48980 | Metal Door Slam_SoundSmith.wav | Lunardrive | CC0 | https://freesound.org/s/48980/
+334683 | Metal Shed Door Close 1 | Yoyodaman234 | CC0 | https://freesound.org/s/334683/
+405407 | gas_steam.wav | joseph.larralde | CC0 | https://freesound.org/s/405407/
+367125 | Air Hiss | josepharaoh99 | CC0 | https://freesound.org/s/367125/
+180005 | Shocked gasp.wav | GentlemanWalrus | CC0 | https://freesound.org/s/180005/
+137229 | Boiling water.wav | xenognosis | CC0 | https://freesound.org/s/137229/
+16584 | violentBoilingLoop.aif | tedthetrumpet | CC0 | https://freesound.org/s/16584/
+187136 | BodyFall.wav | 000600 | CC0 | https://freesound.org/s/187136/
+386380 | Torch - Ignite flame bang | ldezem | CC0 | https://freesound.org/s/386380/
+244926 | fire-whoosh.wav | hnhnh | CC0 | https://freesound.org/s/244926/
+360942 | splat.ogg | gprosser | CC0 | https://freesound.org/s/360942/
+134816 | pan 1.wav | zedkah | CC0 | https://freesound.org/s/134816/
+340984 | Exhale | SoundsAreGr8 | CC0 | https://freesound.org/s/340984/
+273979 | inhale/exhale.wav | superEGsonic | CC0 | https://freesound.org/s/273979/
+371012 | Exhale.wav | theshuggie | CC0 | https://freesound.org/s/371012/
+398944 | 151920_carroll27_exhale_mono.aif | carroll27 | CC0 | https://freesound.org/s/398944/
+418853 | clean wet gulps.wav | Wizage | CC0 | https://freesound.org/s/418853/
+324529 | Pop Balloon 3.wav | Adam_N | CC0 | https://freesound.org/s/324529/
+353111 | Boiling Water, Bubble, Saucepan | Kinoton | CC0 | https://freesound.org/s/353111/
