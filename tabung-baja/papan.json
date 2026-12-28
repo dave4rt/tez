@@ -5,19 +5,23 @@
  "lens": [
   [
    0,
-   "wajahnya di jendela dan tuas"
+   "seluruh tabung dan dia di tuas"
   ],
   [
-   0.88,
-   "tuas dan sarung tangan"
+   1.0,
+   "pintu yang terlempar terbuka"
   ],
   [
-   1.75,
-   "empat wajah di jendela"
+   1.8,
+   "empat orang di meja"
   ],
   [
-   4.66,
-   "seluruh ruang dalam"
+   4.0,
+   "wajahnya di samping pintu"
+  ],
+  [
+   4.95,
+   "tabung terpotong dari samping"
   ],
   [
    7.0,
@@ -177,29 +181,29 @@
   ],
   [
    71.5,
-   "kru, tuas, jendela"
+   "dia dan pintu"
   ],
   [
    73.4,
-   "kaleng di tangan kru"
+   "kaleng di tangannya"
   ],
   [
    75.5,
-   "wajahnya di jendela dan tuas"
+   "seluruh tabung dan dia di tuas"
   ]
  ],
  "cast": {
   "dia": {
    "from": 0,
-   "by": "start: 'kamu' dari kalimat pertama, dia di dalam tabung"
+   "by": "start: 'kamu' dari kalimat pertama, dia di luar menarik tuas"
   },
   "kru": {
-   "from": 0,
-   "by": "start: 'membuka pintu ini', orang yang memegang tuas"
+   "from": 7.1,
+   "by": "event: 7.1 kru membayar dia"
   },
   "tiga": {
-   "from": 1.54,
-   "by": "word: empat"
+   "from": 7.0,
+   "by": "word: mereka"
   },
   "uang": {
    "from": 7.1,
@@ -218,8 +222,8 @@
    "by": "event: 35.95 lampu menerangi dasar laut"
   },
   "kapal": {
-   "from": 39.5,
-   "by": "word: kapal"
+   "from": 0,
+   "by": "start: tabung berdiri di geladak"
   },
   "darah": {
    "from": 48.66,
@@ -228,115 +232,117 @@
   "kaleng": {
    "from": 17.45,
    "by": "event: 17.45 mereka minum sambil menonton film"
+  },
+  "empat": {
+   "from": 1.0,
+   "by": "event: 1.0 pintu terbuka dan mereka terlihat"
   }
  },
  "shots": [
   {
    "from": 0,
-   "to": 0.88,
-   "look": "depan pintu, jendela bundar",
+   "to": 1.35,
+   "look": "geladak terbuka, depan pintu tabung",
    "cast": [
-    "dia",
-    "kru"
+    "dia"
    ],
-   "because": "kalimat pertama di puncaknya: tangan kru sudah di tuas, orang di dalam melarang",
+   "because": "kalimat pertama: dia menarik tuas pintu, tabung terlihat utuh",
    "new": [
     [
      0,
-     "tangan kru mencengkeram tuas, dia menepuk kaca"
+     "dia menarik tuas dengan seluruh badan"
     ],
     [
-     0.6,
-     "dia menepuk kaca lagi dan menggeleng"
-    ]
-   ]
-  },
-  {
-   "from": 0.88,
-   "to": 1.75,
-   "look": "depan pintu, dekat ke tuas",
-   "cast": [
-    "dia",
-    "kru"
-   ],
-   "because": "kata 'pintu ini': tuasnya",
-   "new": [
+     0.55,
+     "tuas jatuh satu gigi lagi"
+    ],
     [
-     0.93,
-     "tuas jatuh satu gigi, matanya melebar"
+     1.0,
+     "pintu terlempar terbuka dalam 4 gambar"
     ]
    ]
   },
   {
-   "from": 1.75,
-   "to": 4.66,
-   "look": "depan pintu, jendela bundar",
+   "from": 1.35,
+   "to": 4.0,
+   "look": "di dalam tabung lewat pintu yang terbuka",
    "cast": [
-    "dia",
-    "kru",
-    "tiga"
+    "empat"
    ],
    "because": "kata 'empat orang di dalamnya akan mati'",
    "new": [
     [
      1.8,
-     "wajah kedua menyelip ke kaca"
+     "empat orang melempar kartu ke meja dan tertawa"
     ],
     [
-     2.05,
-     "wajah ketiga"
+     2.7,
+     "orang pertama ambruk ke meja, kartu beterbangan"
     ],
     [
-     2.35,
-     "wajah keempat, kaca penuh"
+     3.07,
+     "orang kedua jatuh ke lantai"
     ],
     [
-     2.72,
-     "tuas turun lagi, keempat wajah gepeng ke kaca"
+     3.17,
+     "orang ketiga terjungkal, kaki ke atas"
     ],
     [
-     3.4,
-     "tuas bergetar satu gigi sebelum habis"
-    ],
-    [
-     4.17,
-     "kru kaget dan melepas, tuas membanting naik"
-    ],
-    [
-     4.3,
-     "keempatnya melorot di kaca"
+     3.27,
+     "orang keempat merosot"
     ]
    ]
   },
   {
-   "from": 4.66,
-   "to": 7.0,
-   "look": "di dalam tabung, kosong",
-   "cast": [],
-   "because": "kata 'di balik pintu ini terdapat sebuah tabung baja': transisi akhir hook, lensa menembus jendela",
+   "from": 4.0,
+   "to": 4.95,
+   "look": "geladak terbuka, depan pintu tabung",
+   "cast": [
+    "dia",
+    "empat"
+   ],
+   "because": "kata 'satu detik': wajahnya",
    "new": [
     [
-     4.9,
-     "lensa menembus jendela bundar"
+     4.03,
+     "dia menganga dan mundur selangkah di samping pintu"
     ],
     [
-     5.5,
-     "gorden ranjang tersibak oleh lensa yang lewat"
+     4.55,
+     "dia menengok ke dalam"
+    ]
+   ]
+  },
+  {
+   "from": 4.95,
+   "to": 7.0,
+   "look": "geladak terbuka, tabung terpotong dari samping",
+   "cast": [],
+   "because": "kata 'di balik pintu ini terdapat sebuah tabung baja': transisi akhir hook, lensa memutari tabung",
+   "new": [
+    [
+     5.0,
+     "lensa memutar ke sisi tabung"
     ],
     [
-     6.2,
-     "lampu dalam menyala berurutan sampai ujung tabung"
+     5.4,
+     "setengah dinding tabung terangkat, ruang dalam terlihat"
+    ],
+    [
+     6.4,
+     "semua berputar mundur: kursi berdiri lagi, kartu terbang kembali, keempatnya bangun, dinding turun"
     ]
    ]
   },
   {
    "from": 7.0,
    "to": 8.1,
-   "look": "aula baja, meja kecil di depan tabung",
+   "look": "geladak terbuka, meja kecil di depan tabung",
    "cast": [
     "dia",
     "kru",
-    "uang"
+    "uang",
+    "tiga"
    ],
    "because": "kata 'mereka akan membayarmu': kru membayar dia",
    "new": [
@@ -353,7 +359,7 @@
   {
    "from": 8.1,
    "to": 9.85,
-   "look": "aula baja, dia dan tumpukan uang",
+   "look": "geladak terbuka, dia dan tumpukan uang",
    "cast": [
     "dia",
     "kru",
@@ -378,7 +384,7 @@
   {
    "from": 9.85,
    "to": 11.32,
-   "look": "aula baja, pintu tabung terbuka",
+   "look": "geladak terbuka, pintu tabung terbuka",
    "cast": [
     "dia",
     "uang"
@@ -387,7 +393,7 @@
    "new": [
     [
      9.9,
-     "dia melenggok masuk melewati pintu, satu tangan di pinggang"
+     "dia melenggok masuk ke kursi kosong, satu tangan di pinggang"
     ],
     [
      10.9,
@@ -398,7 +404,7 @@
   {
    "from": 11.32,
    "to": 12.8,
-   "look": "depan pintu, jendela bundar",
+   "look": "geladak terbuka, depan pintu tabung",
    "cast": [
     "dia",
     "kru"
@@ -411,7 +417,7 @@
     ],
     [
      12.1,
-     "kru mendorong tuas naik, terkunci"
+     "kru mendorong tuas naik dan menempel kertas 30 HARI di pintu"
     ]
    ]
   },
@@ -725,21 +731,21 @@
   {
    "from": 37.1,
    "to": 39.5,
-   "look": "tabung di geladak",
+   "look": "geladak terbuka, seluruh tabung dan pagar",
    "cast": [],
-   "because": "kata 'ternyata tabung itu selama ini berada di atas': dinding aula pergi",
+   "because": "kata 'ternyata tabung itu selama ini berada di atas': lensa mundur dari tabung",
    "new": [
     [
      37.15,
-     "dinding baja aula roboh ke luar satu per satu"
+     "di balik jendela samping, tiga orang main kartu dan semua kartu meluncur ke satu sisi meja"
     ],
     [
      38.0,
-     "atap terangkat, langit dan ombak terlihat"
+     "lensa mundur, geladak miring"
     ],
     [
      38.9,
-     "ombak menghantam pagar, air terbang"
+     "ombak menghantam pagar"
     ]
    ]
   },
@@ -1117,22 +1123,26 @@
   {
    "from": 71.5,
    "to": 73.4,
-   "look": "geladak terbuka, pintu tabung dan kru",
+   "look": "geladak terbuka, depan pintu tabung",
    "cast": [
-    "kru",
     "dia",
-    "tiga",
-    "kaleng"
+    "empat",
+    "kaleng",
+    "uang"
    ],
-   "because": "kata 'dan jika seseorang membuka pintu itu'",
+   "because": "kata 'dan jika seseorang membuka pintu itu': dia berdiri di luar seperti di hook",
    "new": [
     [
      71.6,
-     "kru melangkah santai ke pintu, kaleng soda di satu tangan"
+     "dia melenggok ke pintu, satu tangan membawa kaleng, uang di ketiak"
     ],
     [
-     72.35,
-     "tangan bebasnya mencengkeram tuas dan tetap di situ"
+     72.1,
+     "dia merobek kertas 30 HARI, kertasnya terbang"
+    ],
+    [
+     72.5,
+     "tangan yang sama mencengkeram tuas"
     ],
     [
      73.0,
@@ -1143,43 +1153,42 @@
   {
    "from": 73.4,
    "to": 75.5,
-   "look": "kaleng soda utuh di tangan kru",
+   "look": "kaleng soda utuh di tangannya, di depan pintu",
    "cast": [
-    "kru",
+    "dia",
     "kaleng"
    ],
    "because": "kata 'seperti membuka kaleng soda'",
    "new": [
     [
      73.45,
-     "kru mengocok kaleng sodanya"
+     "dia mengocok kaleng sodanya"
     ],
     [
      74.35,
-     "jempol tangan yang sama mengungkit cincin kaleng, busa menyembur ke wajahnya"
+     "cincin kaleng terbuka, busa menyembur ke wajahnya"
     ]
    ]
   },
   {
    "from": 75.5,
    "to": 76.4,
-   "look": "depan pintu, jendela bundar",
+   "look": "geladak terbuka, depan pintu tabung",
    "cast": [
-    "dia",
-    "kru"
+    "dia"
    ],
    "because": "kata 'yang sudah dikocok', kembali ke gambar pertama",
    "new": [
     [
      75.55,
-     "busa menutup lensa lalu meluncur turun di kaca jendela"
+     "busa menutup lensa lalu meluncur turun"
     ],
     [
      75.95,
-     "dia menyeka busa di kaca dan menepuk kaca, tangan kru sudah di tuas"
+     "dia sudah menarik tuas lagi dengan kaki bertumpu"
     ]
    ],
-   "into_0": "busa meluncur turun dari kaca dan wajahnya di jendela, tangan kru di tuas = gambar 0"
+   "into_0": "busa meluncur turun dari lensa: tabung utuh, dia di tuas = gambar 0"
   }
  ]
 }

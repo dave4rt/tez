@@ -153,3 +153,13 @@ Real recordings from freesound.org, all CC0 1.0 (public domain)
 344415 | Male Gasp 4.wav | jawbutch | CC0 | https://freesound.org/s/344415/
 346693 | Body fall_03.wav | Adam_N | CC0 | https://freesound.org/s/346693/
 187136 | BodyFall.wav | 000600 | CC0 | https://freesound.org/s/187136/
+420716 | ship horn very close | (author: see page) | CC0 | https://freesound.org/s/420716/
+164591 | Water splash 4.wav | Adam_N | CC0 | https://freesound.org/s/164591/
+164593 | Water splash 2.wav | Adam_N | CC0 | https://freesound.org/s/164593/
+90801 | Ripping Paper.wav | fotoshop | CC0 | https://freesound.org/s/90801/
+427911 | Ripping Paper | ervintracks | CC0 | https://freesound.org/s/427911/
+272453 | Ripping a Piece of Paper.wav | ryanharding95 | CC0 | https://freesound.org/s/272453/
+181634 | Tools Ratchet.wav | CapsLok | CC0 | https://freesound.org/s/181634/
+249159 | RatchetStrap_Tightening.wav | MHockett | CC0 | https://freesound.org/s/249159/
+190915 | empty_sink_fill_with_water_washbasin_faucet_hydrophone.wav | SwampCommand | CC0 | https://freesound.org/s/190915/
+190917 | emptied_sink_washbasin_faucet_hydrophone.wav | SwampCommand | CC0 | https://freesound.org/s/190917/
