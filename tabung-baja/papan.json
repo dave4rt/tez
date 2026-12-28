@@ -41,7 +41,7 @@
   ],
   [
    12.8,
-   "dia di tuas, lalu tiga kepala yang menggeleng"
+   "dia di tuas, lalu dia terduduk di antara orang mati"
   ],
   [
    14.6,
@@ -85,7 +85,7 @@
   ],
   [
    30.7,
-   "dua mata"
+   "dia dari pinggang ke atas, tangan di depan hidung"
   ],
   [
    33.18,
@@ -125,7 +125,7 @@
   ],
   [
    46.0,
-   "dua mata"
+   "dia dan pipa"
   ],
   [
    47.0,
@@ -137,7 +137,7 @@
   ],
   [
    50.08,
-   "pintu terbuka sejengkal, empat orang di jendela"
+   "kaleng di tangannya di bawah lantai bola, diremas laut"
   ],
   [
    51.65,
@@ -342,7 +342,7 @@
     "dia",
     "kru",
     "uang",
-    "tiga"
+    "empat"
    ],
    "because": "kata 'mereka akan membayarmu': kru membayar dia",
    "new": [
@@ -393,7 +393,7 @@
    "new": [
     [
      9.9,
-     "dia melenggok masuk ke kursi kosong, satu tangan di pinggang"
+     "dia melenggok masuk melewati orang mati di lantai, satu tangan di pinggang"
     ],
     [
      10.9,
@@ -427,7 +427,7 @@
    "look": "di dalam tabung, pintu dari dalam",
    "cast": [
     "dia",
-    "tiga"
+    "empat"
    ],
    "because": "kata 'tidak boleh keluar selama sebulan'",
    "new": [
@@ -441,7 +441,7 @@
     ],
     [
      13.85,
-     "tiga penghuni di karpet menggeleng bersamaan"
+     "tangannya lepas dari tuas, dia terjengkang dan terduduk bersandar pada orang mati, tuas tidak bergerak"
     ]
    ]
   },
@@ -640,7 +640,7 @@
     ],
     [
      29.9,
-     "lampu berkedip lalu padam"
+     "lampu berkedip lalu padam, bola jadi remang biru"
     ]
    ]
   },
@@ -655,15 +655,15 @@
    "new": [
     [
      30.75,
-     "dua mata berkedip dalam gelap"
+     "dia menggerayang dengan satu tangan tepat di depan hidungnya"
     ],
     [
      31.6,
-     "mata melirik kiri dan kanan mencari tangannya"
+     "dia melirik kiri dan kanan mencari tangannya"
     ],
     [
      32.4,
-     "terdengar tamparan, mata terpejam: tangannya menemukan wajahnya"
+     "tamparan: tangannya menemukan wajahnya"
     ]
    ]
   },
@@ -850,13 +850,14 @@
    "to": 47.0,
    "look": "dasar laut remang biru tanpa lampu, dia masih terlihat",
    "cast": [
-    "dia"
+    "dia",
+    "pipa"
    ],
    "because": "kata 'dalam kegelapan total': lampu helmnya mati",
    "new": [
     [
      46.1,
-     "lampu helm yang tertutup minyak padam, sisa dua mata"
+     "lampu helm padam, dia meraba-raba di samping pipa dalam remang biru"
     ]
    ]
   },
@@ -1164,12 +1165,16 @@
      "tuas turun, pintu melonjak terbuka hanya sejengkal"
     ],
     [
-     74.35,
-     "busa soda menyembur dari celah dan menghantam keempat orang di balik kaca"
+     73.78,
+     "busa soda naik di dalam tabung di belakang keempat orang dan mendorong mereka ke kaca, sekaligus menyembur dari celah"
+    ],
+    [
+     74.1,
+     "mereka terkulai mati satu per satu, kepala merosot di kaca"
     ],
     [
      74.8,
-     "mereka terkulai mati satu per satu dan tenggelam dalam busa"
+     "kaca penuh busa, lalu busa menutup lensa"
     ]
    ]
   },

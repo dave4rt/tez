@@ -22,7 +22,7 @@ def langkah(fr, db=-14, pan=0.): [P("405114", f, hit=JEJAK[i % 4], a=max(0, JEJA
 langkah((296, 305, 314, 323, 332))
 P("48980", 345, hit=.12, a=.03, b=.9, db=-8, near=.5); balik(357); P("146977", 368, hit=.165, a=.13, b=.4, db=-14, near=.7, pan=.1)
 # ---- he pulls at the lever, first night
-[takik(f, -17, 0, r) for f, r in ((389, 1.), (398, .9))]; erang(400, 4.1, 4.4, -13)
+[takik(f, -17, 0, r) for f, r in ((389, 1.), (398, .9))]; erang(400, 4.1, 4.4, -13); gedebuk(420, -8, 1.05); erang(422, 5.55, 5.9, -14, .95)
 langkah((444, 452, 460), -17); gedebuk(484, -11, .9); P("429130", 489, a=3.0, b=3.6, db=-20, near=.6); [P("383742", f, hit=h, a=h - .12, b=h + .35, db=-9, near=.8, shelf=5, pan=p) for f, h, p in ((534, 3.45, -.3), (542, 6.02, .3))]
 P("146977", 571, hit=.165, a=.13, b=.45, db=-13, near=.7, rate=.9)
 # ---- morning: his head against the bunk; the hatch
@@ -57,8 +57,8 @@ P("429130", 2035, a=3.0, b=3.7, db=-17, near=.5, rate=.85); P("104003", 2055, hi
 # ---- two tins; the door; paper; faces
 kreot(2085, -19, 1.1); P("426363", 2094, hit=.17, a=.14, b=.35, db=-19, near=.7, rate=1.2); kreot(2106, -15); kreot(2112, -11, .9); kreot(2116, -11, 1.05); P("318077", 2131, a=.45, b=.85, db=-16, near=.5)
 langkah((2145, 2154), -15, .4); P("90801", 2163, a=.95, b=1.25, db=-11, near=.6); takik(2175, -14); [P("146977", f, hit=.165, a=.13, b=.32, db=-19, near=.6, rate=r, pan=-.2) for f, r in ((2189, 1.05), (2196, .95))]
-takik(2218, -11); P("48980", 2222, hit=.12, a=.03, b=.7, db=-10, near=.5, pan=.2); P("367125", 2223, a=.2, b=1.5, db=-19, near=.3, pan=.25, fin=.05, fout=.4)
-P("109355", 2230, hit=.06, a=0, b=1.15, db=-10, near=.6, fout=.3); erang(2233, 4.1, 4.4, -13); erang(2238, 5.55, 5.9, -14, 1.08); [P("426363", f, hit=.17, a=.13, b=.35, db=-15, near=.6, rate=r, pan=-.2) for f, r in ((2241, .95), (2245, .85))]
-P("382634", 2256, a=3.6, b=4.6, db=-15, near=.8, fin=.1, fout=.4, wide=.7)
+takik(2207, -11); P("48980", 2209, hit=.12, a=.03, b=.7, db=-10, near=.5, pan=.2); P("367125", 2210, a=.2, b=1.5, db=-19, near=.3, pan=.25, fin=.05, fout=.4)
+P("109355", 2213, hit=.06, a=0, b=1.15, db=-10, near=.6, fout=.3); erang(2216, 4.1, 4.4, -13); erang(2224, 5.55, 5.9, -14, 1.08); [P("426363", f, hit=.17, a=.13, b=.35, db=-15, near=.6, rate=r, pan=-.2) for f, r in ((2227, .95), (2233, .85))]
+P("382634", 2248, a=3.6, b=4.75, db=-15, near=.8, fin=.1, fout=.4, wide=.7)
 F.save("out/film_sfx.wav")
 if __name__ == "__main__" and len(sys.argv) > 1: F.phone("out/voice_mix.wav" if len(sys.argv) < 3 else sys.argv[2])
