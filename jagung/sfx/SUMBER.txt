@@ -85,3 +85,11 @@ Real recordings from freesound.org, all CC0 1.0 (public domain)
 223154 | dirt/gravel footstep 3 | Yoyodaman234 | CC0 | https://freesound.org/s/223154/
 17923 | bicycle gravel.wav | cognito perceptu | CC0 | https://freesound.org/s/17923/
 267903 | bike_brake_gravel.aif | ChemiCatz | CC0 | https://freesound.org/s/267903/
+131171 | Truck Brakes | bretbernhoft | CC0 | https://freesound.org/s/131171/
+333917 | Parked truck.mp3 | thearxx08 | CC0 | https://freesound.org/s/333917/
+52303 | truck reverse.aif | trip2000 | CC0 | https://freesound.org/s/52303/
+360743 | bus arrival.wav | vacuumfan7072 | CC0 | https://freesound.org/s/360743/
+389170 | Fabric Flap.wav | akennedybrewer | CC0 | https://freesound.org/s/389170/
+10420 | rustle.paper_Tear_11.aif | batchku | CC0 | https://freesound.org/s/10420/
+137743 | 12_runner_gravel.aiff | helupema | CC0 | https://freesound.org/s/137743/
+267499 | Footsteps_On_Rough_Gravel.wav | purplewalrus23 | CC0 | https://freesound.org/s/267499/
