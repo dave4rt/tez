@@ -1,6 +1,62 @@
 # Tombol hijau dan menara jagung: catatan naskah
 
-Naskah untuk dibaca ada di `jagung.txt`.
+- Versi terbaru: `jagung_v2.txt` (tombol benar-benar ditekan, akhirnya tidak selamat).
+- Versi lama: `jagung.txt` (hook 22 detik, "kamu" selamat). Catatannya ada di bagian bawah file ini.
+
+# VERSI 2
+
+## Durasi (diukur dengan `durasi.py`, bahasa Indonesia)
+- Perkiraan 65,0 detik, bisa 59 sampai 72 detik. 202 kata, 7 titik.
+- Hook selesai di 5,8 detik (18 kata).
+- Tombol ditekan di detik 38,0-39,5.
+- Kata "jagung" hanya muncul sekali, sebagai kata terakhir, di detik 64,0-65,0.
+- Ini perkiraan dari kecepatan bicaramu, belum dari rekaman.
+- Saat membaca: suara tetap naik di setiap koma. Beri jeda sebelum "Di atas sana", lalu baca kalimat terakhir pelan.
+
+## Hook baru
+"Beberapa detik" dipilih pengguna, dan angka 22 tidak dipakai di mana pun. Jujurnya: 4-5 detik adalah waktu sampai terjebak, tertimbun seluruhnya sekitar 20 detik atau 22 detik (OSHA). Di badan cerita, "dalam beberapa detik" hanya dipakai untuk kaki yang terjepit. Di hook, "tenggelam dalam beberapa detik" agak longgar: benar untuk mulai tenggelam dan terjebak, tidak untuk tertimbun seluruhnya.
+
+## Fakta baru dan sumbernya
+| Di naskah | Sumber | Dibaca |
+|---|---|---|
+| Orang di luar menyalakan mesin tanpa tahu ada orang di dalam, lalu truk diisi | Iowa, NIOSH FACE 01IA017: seorang anak mengisi truk dari menara jagung dan tidak tahu ayahnya (82 tahun) ada di dalam. Baru sadar setelah kembali, karena ayahnya tidak ketemu: https://stacks.cdc.gov/view/cdc/166782 | hanya ringkasan resminya, lewat alat baca |
+| Kejadian yang mirip | Indiana, NIOSH FACE 87-49: seorang anak selesai mengisi truk lalu pergi, mesin masih menyala, ayahnya ternyata tertimbun: https://stacks.cdc.gov/view/cdc/164551 | hanya ringkasan resminya, lewat alat baca |
+| Mesin harus dikunci dulu sebelum ada yang masuk | Saran di laporan Iowa; aturan OSHA 1910.272: https://www.law.cornell.edu/cfr/text/29/1910.272 | bagian terkait |
+| Suara kalah oleh mesin | Purdue S-77, "Equipment noise may block your calls for help": https://www.extension.purdue.edu/extmedia/ABE/S-77.pdf | penuh |
+| 4-5 detik terjebak | OSHA: https://labor.arkansas.gov/wp-content/uploads/grainstorageFACTSHEET.pdf ; Purdue | penuh |
+| Mesin menarik dari dasar, pijakan mengalir turun | Penn State: https://extension.psu.edu/hazards-of-flowing-grain ; Purdue | penuh |
+| Tangan tidak cukup kuat, mesin mati tidak mengeluarkannya | Minnesota (orang yang tertimbun bisa butuh lebih dari 2.000 pon): https://extension.umn.edu/farm-safety/grain-bin-safety ; Penn State | penuh |
+| Jagung lembap menggumpal, orang masuk untuk memecahkannya | NDSU: https://www.ndsu.edu/agriculture/sites/default/files/2021-05/ae1102.pdf ; Minnesota | penuh |
+
+## Karangan
+- Dua teman, joget, topi yang jatuh dan tertinggal, sepeda, sore hari, warna tombol. Di kasus nyata, orang yang di luar adalah anak dari korban.
+- "Kotak tidak terkunci, jadi kosong" adalah cara pikir "kamu" di cerita, bukan kutipan laporan.
+- Topi yang tetap di atas jagung. Di menara asli topi itu bisa ikut tertarik.
+- Yang disederhanakan: aliran listrik mesin harus diputus dan dikunci, bukan tombolnya saja.
+
+## Untuk gambar
+- Orang yang tertimbun tidak ditunjukkan. Setelah kakinya terjepit, pindah ke truk, lalu topi.
+- Sebelum tombol ditekan, isi menara tetap gelap dan berupa gumpalan. Butiran kuning baru terlihat jelas di akhir.
+
+## Peta pertanyaan
+| Bagian | Membuka | Menjawab | Bisa menebak jawaban besar? |
+|---|---|---|---|
+| Hook | kenapa bisa tenggelam tanpa air? | - | tidak |
+| Kerja gampang, joget, aturan kotak | gumpalan apa? kenapa harus dikunci? | - | tidak |
+| Topi tertinggal, masuk lagi | kapan kamu tahu dia di dalam? | - | tidak |
+| Truk, tombol ditekan | apa yang terjadi di dalam? | kenapa "kamu" menekan | tidak |
+| Pijakan mengalir turun, terjepit | selamat atau tidak? | kerja tombol itu | **separuh**: tenggelam di butiran |
+| Sepeda, mesin mati, tidak bisa ditarik | - | tidak selamat | separuh |
+| Topi, lautan jagung | - | nama isinya, tanpa air | ya |
+
+## Kelemahan
+- Kata "jagung" baru muncul di akhir, tapi "isi menara" dan "jam pasir" membuat sebagian penonton menebak lebih awal.
+- Kalimat kedua panjang (8 bagian). Kalau terasa berat saat direkam, beri titik sebelum "tapi siapa pun".
+- Larangan di Amerika tidak lagi disebut, supaya durasinya cukup. Bisa ditulis di keterangan video.
+
+---
+
+# VERSI 1 (`jagung.txt`)
 
 ## Durasi (diukur dengan `durasi.py`, bahasa Indonesia)
 - Perkiraan 68,1 detik, bisa 61 sampai 75 detik. 209 kata, 6 titik.
