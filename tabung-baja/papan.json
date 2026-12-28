@@ -137,7 +137,7 @@
   ],
   [
    50.08,
-   "kaleng di tangannya"
+   "pintu terbuka sejengkal, empat orang di jendela"
   ],
   [
    51.65,
@@ -185,7 +185,7 @@
   ],
   [
    73.4,
-   "kaleng di tangannya"
+   "pintu terbuka sejengkal, empat orang di jendela"
   ],
   [
    75.5,
@@ -330,7 +330,7 @@
     ],
     [
      6.4,
-     "semua berputar mundur: kursi berdiri lagi, kartu terbang kembali, keempatnya bangun, dinding turun"
+     "keempatnya tetap tergeletak mati, lensa mendekat, dinding tabung turun menutup"
     ]
    ]
   },
@@ -647,7 +647,7 @@
   {
    "from": 30.7,
    "to": 33.18,
-   "look": "gelap total, hanya sepasang mata",
+   "look": "bola tanpa lampu, remang biru, dia dan ruangannya masih terlihat",
    "cast": [
     "dia"
    ],
@@ -848,7 +848,7 @@
   {
    "from": 46.0,
    "to": 47.0,
-   "look": "gelap total, hanya sepasang mata",
+   "look": "dasar laut remang biru tanpa lampu, dia masih terlihat",
    "cast": [
     "dia"
    ],
@@ -1127,14 +1127,13 @@
    "cast": [
     "dia",
     "empat",
-    "kaleng",
     "uang"
    ],
    "because": "kata 'dan jika seseorang membuka pintu itu': dia berdiri di luar seperti di hook",
    "new": [
     [
      71.6,
-     "dia melenggok ke pintu, satu tangan membawa kaleng, uang di ketiak"
+     "dia melenggok ke pintu, uang di ketiak"
     ],
     [
      72.1,
@@ -1146,27 +1145,31 @@
     ],
     [
      73.0,
-     "empat wajah berebut ke jendela dan menggeleng"
+     "empat wajah muncul di jendela dan menggeleng"
     ]
    ]
   },
   {
    "from": 73.4,
    "to": 75.5,
-   "look": "kaleng soda utuh di tangannya, di depan pintu",
+   "look": "pintu tabung yang baru terbuka sedikit, empat orang di jendelanya",
    "cast": [
     "dia",
-    "kaleng"
+    "empat"
    ],
    "because": "kata 'seperti membuka kaleng soda'",
    "new": [
     [
-     73.45,
-     "dia mengocok kaleng sodanya"
+     73.6,
+     "tuas turun, pintu melonjak terbuka hanya sejengkal"
     ],
     [
      74.35,
-     "cincin kaleng terbuka, busa menyembur ke wajahnya"
+     "busa soda menyembur dari celah dan menghantam keempat orang di balik kaca"
+    ],
+    [
+     74.8,
+     "mereka terkulai mati satu per satu dan tenggelam dalam busa"
     ]
    ]
   },

@@ -41,7 +41,7 @@ cebur(1227, -5); P("423959", 1240, a=1.0, b=2.0, db=-17, near=.6, wide=.5, fin=.
 # ---- helmet, spanner, bolt, oil lands on him
 air(1227, 1438); P("426363", 1273, hit=.17, a=.13, b=.4, db=-17, near=.6); P("146977", 1281, hit=.165, a=.13, b=.5, db=-9, near=.7, rate=1.15, shelf=5); cebur(1322, -13)
 [P("181634", f, a=a, b=b, db=-12, near=.7, pan=.3) for f, a, b in ((1346, .15, .5), (1355, 1.25, 1.6), (1362, 2.3, 2.6))]; P("79390", 1367, a=.3, b=.75, db=-18, near=.8, shelf=2)
-P("249931", 1390, hit=.72, a=.69, b=.9, db=-15, near=.9, shelf=4); P("249931", 1411, hit=1.06, a=1.03, b=1.25, db=-14, near=.9, shelf=4); P("164593", 1436, hit=.14, a=.1, b=.75, db=-12, near=.7); P("214232", 1439, hit=1.52, a=1.46, b=1.9, db=-14, near=.5)
+P("249931", 1390, hit=.72, a=.69, b=.9, db=-15, near=.9, shelf=4); P("249931", 1411, hit=1.06, a=1.03, b=1.25, db=-14, near=.9, shelf=4); P("164593", 1436, hit=.14, a=.1, b=.75, db=-12, near=.7); takik(1449, -15); takik(1459, -17, .3); P("214232", 1439, hit=1.52, a=1.46, b=1.9, db=-14, near=.5)
 # ---- gas in the blood, the tin on the string
 air(1438, 1856); P("423959", 1486, a=3., b=3.5, db=-19, near=.7, fin=.05, fout=.15); P("164593", 1512, hit=.14, a=.1, b=.5, db=-14, near=.7, rate=1.1); kreot(1520, -15); kreot(1528, -14, .88); kreot(1532, -17, 1.05)
 P("423959", 1566, a=5., b=5.9, db=-20, near=.7, fin=.1, fout=.3)
@@ -49,15 +49,16 @@ P("109355", 1630, hit=.06, a=.0, b=.75, db=-15, near=.6, fout=.35); P("382634", 
 P("369924", 1735, hit=6.15, a=6.1, b=6.8, db=-10, near=.5)
 [P("193058", f, a=.05, b=.28, db=-16, near=.7, pan=-.4, rate=r) for f, r in ((1750, .9), (1758, .85))]; P("234782", 1754, a=.3, b=1.3, db=-19, near=.4, pan=-.4, fin=.1, fout=.3); P("367125", 1792, a=.3, b=1.2, db=-23, near=.3, pan=-.3, fin=.1, fout=.4)
 # ---- the ball docks, bolts, cork out of the bottle
-cebur(1838, -14); P("369924", 1857, hit=2.28, a=2.24, b=3.1, db=-7, near=.4); [P("181634", f, a=a, b=b, db=-14, near=.7, pan=p) for f, a, b, p in ((1884, 3.15, 3.35, -.4), (1890, 3.7, 3.9, .3), (1896, 4.3, 4.5, 0))]
+cebur(1838, -14); P("369924", 1857, hit=2.28, a=2.24, b=3.1, db=-7, near=.4)
 P("209533", 1905, hit=.27, a=.15, b=.6, db=-13, near=.5); P("330247", 1916, a=.85, b=1.25, db=-14, near=.8, rate=.85); erang(1920, 7.0, 7.35, -13, .92); P("165600", 1930, a=0, b=.3, db=-14, near=.4); gedebuk(1941, -9, .95)
 # ---- the wall lifts, gas pours in, the tyre is kicked
-P("48980", 1953, hit=.12, a=.03, b=.8, db=-13, near=.5, wide=.5); P("367125", 1989, a=0, b=1.9, db=-17, near=.3, wide=.7, fin=.05, fout=.3)
+P("48980", 1953, hit=.12, a=.03, b=.8, db=-13, near=.5, wide=.5); P("367125", 1961, a=0, b=1.9, db=-17, near=.3, wide=.7, fin=.05, fout=.3)
 P("429130", 2035, a=3.0, b=3.7, db=-17, near=.5, rate=.85); P("104003", 2055, hit=.25, a=.22, b=.8, db=-11, near=.5, pan=.3)
 # ---- two tins; the door; paper; faces
 kreot(2085, -19, 1.1); P("426363", 2094, hit=.17, a=.14, b=.35, db=-19, near=.7, rate=1.2); kreot(2106, -15); kreot(2112, -11, .9); kreot(2116, -11, 1.05); P("318077", 2131, a=.45, b=.85, db=-16, near=.5)
 langkah((2145, 2154), -15, .4); P("90801", 2163, a=.95, b=1.25, db=-11, near=.6); takik(2175, -14); [P("146977", f, hit=.165, a=.13, b=.32, db=-19, near=.6, rate=r, pan=-.2) for f, r in ((2189, 1.05), (2196, .95))]
-[P("138073", f, a=a, b=a + .13, db=-20, near=.8, pan=.2) for f, a in ((2204, 1.6), (2209, 2.05), (2214, 2.3), (2219, 2.6))]
-P("109355", 2231, hit=.06, a=0, b=1.15, db=-12, near=.6, fout=.3); P("382634", 2256, a=3.6, b=4.6, db=-15, near=.8, fin=.1, fout=.4, wide=.7)
+takik(2218, -11); P("48980", 2222, hit=.12, a=.03, b=.7, db=-10, near=.5, pan=.2); P("367125", 2223, a=.2, b=1.5, db=-19, near=.3, pan=.25, fin=.05, fout=.4)
+P("109355", 2230, hit=.06, a=0, b=1.15, db=-10, near=.6, fout=.3); erang(2233, 4.1, 4.4, -13); erang(2238, 5.55, 5.9, -14, 1.08); [P("426363", f, hit=.17, a=.13, b=.35, db=-15, near=.6, rate=r, pan=-.2) for f, r in ((2241, .95), (2245, .85))]
+P("382634", 2256, a=3.6, b=4.6, db=-15, near=.8, fin=.1, fout=.4, wide=.7)
 F.save("out/film_sfx.wav")
 if __name__ == "__main__" and len(sys.argv) > 1: F.phone("out/voice_mix.wav" if len(sys.argv) < 3 else sys.argv[2])
