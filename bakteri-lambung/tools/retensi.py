@@ -3,6 +3,7 @@
   python3 tools/retensi.py hook A=a.mp4 B=folder_with_stills C=c.mp4         first 3 seconds of three hooks, mixed with the user's films with real numbers -> tasks of ten viewers; goal 75 % stayed (TARGET), only then the full film is built
   python3 tools/retensi.py film X=draft.mp4:words.json [Y=...]               the whole film against the user's film with real numbers -> tasks of ten viewers
   python3 tools/retensi.py setel                                             tests the viewers themselves: only films with real numbers, is the simulation close to YouTube?
+  python3 tools/retensi.py ujung [words.json]                                where the hook ends: the first full stop of the narration (user's rule), never a second
   python3 tools/retensi.py hitung                                            counts the ten answers, says LULUS or ULANG -> out/uji/hasil_hook.txt / hasil_film.txt
   python3 tools/retensi.py ukur film.mp4 [words.json]                        dull seconds, looks, hard cuts. Also for any short with good numbers, to learn its rhythm
   python3 tools/retensi.py kamera film.mp4                                   how the lens moves: flights and rests, next to six strong shorts (needs opencv-python-headless)
@@ -228,6 +229,12 @@ def kamera(p):   # how the lens moves: flights and rests, next to the numbers of
     print(f"{os.path.basename(p)}: {len(g)} fast stretches, median {np.median(fl):.0f} frames, over 20 frames {100*np.mean(np.array(fl) > 20):.0f} %, rests median {np.median(rest):.2f} s, longest {max(rest):.1f} s, slow drift {100*np.median([z for i, z in zs if w[i] < .6] or [0]):.0f} % closer per second")
     print("  six strong shorts:  median 14 frames, over 20 frames 28 %, rests 1.0 s (story films 0.5-0.95 s, demonstrations 2-6 s), drift 3-12 %. A long fast stretch = the camera swims and nobody knows where to look (a subject that fills the picture and moves counts too)")
     print("  " + "  ".join(f"{a/30:.1f}-{b/30:.1f}" + ("!" if b - a > 25 else "") for a, b in g))
+def titik(W):   # number of the word that carries the first full stop, or None
+    return next((i for i, w in enumerate(W) if re.search(r"[.!?][\"'\u201d\u2019)]*$", w["w"]) and not re.match(r"(?i)(dr|mr|mrs|ms|prof|st|vs|no|jl)\.$", w["w"])), None)
+def ujung(words="public/words.json"):
+    W = json.load(open(words)); i = titik(W)
+    if i is None: print("no full stop in the words: read the script, put the stop behind the right word in words.json"); return
+    print(f"the hook ends with '{W[i]['w']}' (second {W[i]['e']:.2f}, frame {round(W[i]['e']*30)}): " + " ".join(w["w"] for w in W[:i+1])); print("Is this really the first full stop of the script? Up to there: at least 4 actions, at most 1 joke, at most 1 change of clip, dynamic cinematic camera, a shake, a close-up")
 def papan(p="papan.json", words="public/words.json"):
     W = json.load(open(words)); T = W[-1]["e"]; ph = phrases(W, 6)
     if p == "baru":
@@ -253,6 +260,12 @@ def papan(p="papan.json", words="public/words.json"):
             if not any(abs(t - e[0]) < .06 for e in ev) or f < t - .05: bad.append(f"'{c}': no event at {t} s that brings it in")
         elif how != "start" or len(why.split()) < 3 or f > .05: bad.append(f"'{c}': say why it is there (start: / word: / event:)")
     if not ev or ev[0][0] > .1: bad.append("nothing happens in frame 0")
+    k = titik(W)   # the user's rules for the hook: it ends at the first full stop
+    if k is None: bad.append("the narration has no full stop, so nobody knows where the hook ends: put it into words.json as in the script")
+    else:
+        E = W[k]["e"]; n = sum(e[0] < E for e in ev); c = sum(.05 < s["from"] < E - .3 and not s.get("link") for s in S); lines += ["", f"HOOK up to the first full stop ('{W[k]['w']}', {E:.1f} s): {n} actions, {c} changes of clip"]
+        if n < 4: bad.append(f"hook: {n} actions up to the first full stop at {E:.1f} s (at least 4)")
+        if c > 1: bad.append(f"hook: {c} changes of clip up to {E:.1f} s (at most 1; \"link\": true for a shot that the same take flies into)")
     if not any(.7 <= e[0] <= 1.6 for e in ev): bad.append("no second blow between 0.7 and 1.6 s")
     for a, b in zip(ev, ev[1:] + [(T, "", 0)]):
         lim = 1.05 if a[0] < 5 else 2.05
@@ -283,4 +296,4 @@ def catat(name, sec, stay, watch, views=0, likes=0):
     for r in csv.DictReader(open(p)): print(f"{r['film']:28s} {r['seconds']:>5s} s  stayed {r['stayed']} % ({float(r['stayed'])-GOAL[0]:+.0f})  watched {r['watched']} % ({float(r['watched'])-GOAL[1]:+.0f})  = {ws(r):.1f} s per viewer, {ws(r)*float(r['stayed'])/100:.1f} s each time it is shown  views {r['views']}  likes {r['likes']}")
     print(f"goal: {GOAL[0]} % stayed, {GOAL[1]} % watched, and the seconds per viewer must not fall (a shorter film with a better percentage can lose watch time). Stayed too low = first second and first sentence. Watched too low = length, dull seconds, late answer, no loop sentence")
 if __name__ == "__main__":
-    a = sys.argv[1:]; {"papan": lambda: papan(*a[1:]), "hook": lambda: undang("hook", a[1:]), "film": lambda: undang("film", a[1:]), "setel": lambda: undang("setel", []), "hitung": hitung, "naskah": lambda: naskah(" ".join(a[1:])), "ukur": lambda: ukur(*a[1:]), "kamera": lambda: kamera(a[1]), "sketsa": lambda: sketsa(a[1]), "catat": lambda: catat(*a[1:])}.get(a[0] if a else "", lambda: print(__doc__))()
+    a = sys.argv[1:]; {"papan": lambda: papan(*a[1:]), "hook": lambda: undang("hook", a[1:]), "film": lambda: undang("film", a[1:]), "setel": lambda: undang("setel", []), "ujung": lambda: ujung(*a[1:]), "hitung": hitung, "naskah": lambda: naskah(" ".join(a[1:])), "ukur": lambda: ukur(*a[1:]), "kamera": lambda: kamera(a[1]), "sketsa": lambda: sketsa(a[1]), "catat": lambda: catat(*a[1:])}.get(a[0] if a else "", lambda: print(__doc__))()
