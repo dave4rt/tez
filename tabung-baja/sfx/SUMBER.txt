@@ -145,3 +145,11 @@ Real recordings from freesound.org, all CC0 1.0 (public domain)
 176226 | Clanks.wav | markgia | CC0 | https://freesound.org/s/176226/
 125343 | wood stove latch.wav | adeluc4 | CC0 | https://freesound.org/s/125343/
 399449 | cemeterygate16.aif | celadon_noise | CC0 | https://freesound.org/s/399449/
+166124 | Groan_male.wav | Adam_N | CC0 | https://freesound.org/s/166124/
+256603 | Male Grunts | Kodack | CC0 | https://freesound.org/s/256603/
+128227 | Injured Grunts | trettfilms | CC0 | https://freesound.org/s/128227/
+399626 | Male grunt.MP3 | SoundsForHim | CC0 | https://freesound.org/s/399626/
+318077 | Whimper_Gasp_1_Male | Drkvixn91 | CC0 | https://freesound.org/s/318077/
+344415 | Male Gasp 4.wav | jawbutch | CC0 | https://freesound.org/s/344415/
+346693 | Body fall_03.wav | Adam_N | CC0 | https://freesound.org/s/346693/
+187136 | BodyFall.wav | 000600 | CC0 | https://freesound.org/s/187136/
