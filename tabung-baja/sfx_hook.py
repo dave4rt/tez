@@ -1,0 +1,18 @@
+# python3 sfx_hook.py A|B|C|D -> out/hook_<v>_sfx.wav. Real CC0 recordings only (sfx/SUMBER.txt), one clear sound per action. 190 frames at 30 per second
+import sys; sys.path.insert(0, "tools"); from foley import Foley
+v = sys.argv[1]; F = Foley(190); P = F.play; F.space("262659", "262660", wet=-17); F.bed("219247", 0, 190, 1.0, 5.0, db=-48)
+def takik(f, db=-12, pan=.3, rate=1.): P("334683", f, hit=.82, a=.78, b=1.3, db=db, near=.6, pan=pan, rate=rate)      # lever falls into its next notch
+def balik(f, pan=.3): P("214232", f, hit=1.52, a=1.46, b=2.3, db=-10, near=.5, pan=pan)                                # lever slams back: door locked
+def desis(f, pan=.2, db=-24): P("234782", f, a=.3, b=1.3, db=db, near=.4, pan=pan, fin=.05, fout=.3)                    # air squeezes at the seal
+def tepuk(f, db=-17, rate=1., pan=0.): P("146977", f, hit=.165, a=.13, b=.4, db=db, near=.7, rate=rate, pan=pan)        # palm or face against thick glass
+if v == "A":
+    tepuk(3, -14, 1.1, .3); tepuk(18, -13, .95, .3); takik(27); [tepuk(f, -19, r, p) for f, r, p in ((48, 1.05, -.4), (57, .9, .4), (66, 1.15, 0))]; takik(82, -13, rate=.92); desis(86); balik(126); P("330247", 131, a=.75, b=1.25, db=-19, near=.8, fin=.04)
+if v == "B":
+    takik(27, -12, -.2); [tepuk(f, -20, r, p) for f, r, p in ((48, .9, .4), (57, 1.05, -.4), (66, .95, 0))]; takik(82, -11, -.2, .9); desis(86, -.2); balik(127, -.2)
+    P("346692", 137, hit=None, a=0, b=.7, db=-13, near=.5); P("346694", 141, a=0, b=.6, db=-17, near=.5, pan=.3)
+if v == "C":
+    takik(27); [tepuk(f, -20, r, p) for f, r, p in ((47, 1.05, .1), (55, .9, .3), (63, 1.15, .45), (71, 1., .6))]; [P("249931", f, a=0, b=.3, db=-17, near=.8, pan=p) for f, p in ((86, .1), (96, .3), (106, .45), (116, .6))]; balik(126, -.2)
+if v == "D":
+    takik(5, -13, .35); takik(16, -12, .35, .93); balik(27, .3); P("234782", 31, a=.3, b=1.1, db=-15, near=.4, wide=.6, fin=.01, fout=.3); P("48980", 35, a=0, b=.9, db=-13, near=.5, pan=-.4)
+    P("346692", 89, hit=.5, a=.4, b=.9, db=-12, near=.6, pan=-.3); P("346694", 92, hit=.48, a=.4, b=.95, db=-13, near=.6, pan=.35); P("346695", 95, hit=.65, a=.55, b=1.0, db=-17, near=.6)
+F.save(f"out/hook_{v}_sfx.wav")

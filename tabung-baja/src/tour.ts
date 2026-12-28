@@ -1,0 +1,20 @@
+// The camera that goes to what the words name: fly there in 10-16 frames, stay about a second with a slow drift, fly to the next thing. Measured on six strong shorts, see reference/HOOK.md
+import * as THREE from "three";
+import { CamKey, film, ROOM, Shot, shotAt, V } from "./camera";
+/** on = frame on which the lens has arrived = the word that names the thing begins (words.json: s * 30). at = the thing, whole in the picture (a function when it moves). go = length of the flight to it. drift = how much closer per second while it stays. held = the danger is open all the time here, a long stay is right */
+export type Stop = { on: number; at: V | ((f: number) => V); dist: number; yaw?: number; pitch?: number; fov?: number; roll?: number; go?: number; drift?: number; held?: boolean; what?: string };
+const GO = 13, p = (a: Stop["at"], f: number) => (typeof a === "function" ? a(f) : a), end = (s: Stop[], i: number, to: number) => (s[i + 1] ? s[i + 1].on - (s[i + 1].go ?? GO) : to);
+/** one take from the first stop to frame `to`. const S = tour([...], 150, { needs: "none", kicks: [[92, 0.08]] }) */
+export const tour = (stops: Stop[], to: number, more: Partial<Shot> = {}): Shot => { const keys: CamKey[] = [];
+  stops.forEach((s, i) => { const b = end(stops, i, to), t = (b - s.on) / 30, w = i % 2 ? -1 : 1, k = (f: number, d: number, y: number): CamKey => [f, ...p(s.at, f), d, (s.yaw ?? 0) + y, s.pitch ?? 5, s.fov ?? 50, s.roll ?? 0]; keys.push(k(s.on, s.dist, 0)); if (typeof s.at === "function") for (let f = s.on + 5; f < b - 3; f += 5) keys.push(k(f, s.dist * (1 - (s.drift ?? 0.08) * ((f - s.on) / 30)), (w * 3 * (f - s.on)) / 30)); if (b - s.on >= 3) keys.push(k(b, s.dist * (1 - (s.drift ?? 0.08) * t), w * 3 * t)); });
+  return { from: stops[0].on, to, move: "path", at: p(stops[0].at, stops[0].on), dist: stops[0].dist, keys, ...more }; };
+/** what is wrong with a list of stops; print it next to lint() */
+export const lintTour = (stops: Stop[], to: number): string[] => { const w: string[] = [], n = (i: number) => `stop ${i + 1} (${stops[i].what ?? "frame " + stops[i].on})`;
+  const first = stops.filter((s) => s.on < stops[0].on + 90).length; if (stops[0].on === 0 && first < 3 && !stops[0].held) w.push(`hook: only ${first} things to look at in the first 3 s (3-5, or one danger that stays open: held)`);
+  stops.forEach((s, i) => { const stay = end(stops, i, to) - s.on, go = s.go ?? GO; if (i && go < 8) w.push(`${n(i)}: flight of ${go} frames, nobody can follow`); if (i && go > 20) w.push(`${n(i)}: flight of ${go} frames, the camera swims instead of arriving`); if (stay < 12) w.push(`${n(i)}: stays only ${stay} frames, at least 12`); if (stay > 90 && !s.held) w.push(`${n(i)}: stays ${(stay / 30).toFixed(1)} s`);
+    const a = stops[i - 1], b = stops[i + 1]; if (a && b && s.dist > a.dist * 1.6 && b.dist < s.dist / 1.6 && stay < 20) w.push(`${n(i)}: out and in again after ${stay} frames makes dizzy, stay at least 20`); if (a && Math.abs((s.yaw ?? 0) - (a.yaw ?? 0)) > 110) w.push(`${n(i)}: turns ${Math.abs((s.yaw ?? 0) - (a.yaw ?? 0))} degrees around it, check that nothing is in the way`); });
+  return w; };
+const A = new THREE.PerspectiveCamera(50, 9 / 16), B = new THREE.PerspectiveCamera(50, 9 / 16);
+/** NOT while a face is in the picture (a face that goes soft and sharp again looks like a glitch). Motion blur for the flights only: [x, y] in pixels of the 540x960 stage. In a scene:  blur = (f: number) => flightBlur(SHOTS, f, room);  the Stage does the rest */
+export const flightBlur = (shots: Shot[], f: number, room = ROOM, before?: Shot): [number, number] => { const s = shotAt(shots, f); if (f - 0.5 < s.from || f + 0.5 >= s.to) return [0, 0]; film(s, f - 0.5, A, room, before); film(s, f + 0.5, B, room, before);
+  const q = new THREE.Vector3(0, 0, -B.userData.dist * 1.3).applyMatrix4(B.matrixWorld), a = q.clone().project(A), b = q.clone().project(B), c = (x: number) => { const v = Math.abs(x) * 0.144; return v < 1 ? 0 : Math.min(9, v); }; return [c((a.x - b.x) * 270), c((a.y - b.y) * 480)]; };

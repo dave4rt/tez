@@ -1,0 +1,2 @@
+kucing.jpg  : "Cat staring into the camera", CC0, https://www.rawpixel.com/image/3370623/free-photo-image-cat-animal-cc0
+harimau.jpg : Panthera tigris, CC0, https://www.inaturalist.org/observations/368498398 (photo 673051213)

@@ -1,0 +1,1185 @@
+{
+ "film": "tabung baja (Indonesia, CuktawTv)",
+ "question": "mengapa empat orang mati dalam satu detik kalau pintu ini dibuka?",
+ "answer_at": 73.4,
+ "lens": [
+  [
+   0,
+   "wajahnya di jendela dan tuas"
+  ],
+  [
+   0.88,
+   "tuas dan sarung tangan"
+  ],
+  [
+   1.75,
+   "empat wajah di jendela"
+  ],
+  [
+   4.66,
+   "seluruh ruang dalam"
+  ],
+  [
+   7.0,
+   "uang di tangannya"
+  ],
+  [
+   8.1,
+   "wajah datar di atas tumpukan uang"
+  ],
+  [
+   9.85,
+   "dia dari samping depan, seluruh badan"
+  ],
+  [
+   11.32,
+   "pintu menutup di belakangnya"
+  ],
+  [
+   12.8,
+   "dia di tuas, lalu tiga kepala yang menggeleng"
+  ],
+  [
+   14.6,
+   "tempat tidur"
+  ],
+  [
+   17.4,
+   "empat wajah yang diterangi layar"
+  ],
+  [
+   18.3,
+   "dia di bawah selimut uang"
+  ],
+  [
+   19.7,
+   "kepalanya dan ranjang atas"
+  ],
+  [
+   21.26,
+   "tutup bundar di lantai, dekat"
+  ],
+  [
+   22.76,
+   "empat wajah di tepi lubang"
+  ],
+  [
+   23.7,
+   "tabung di atas dan bola logam di bawah, utuh"
+  ],
+  [
+   25.7,
+   "wajahnya dan tutup bola"
+  ],
+  [
+   27.5,
+   "bola dari samping, lensa ikut turun"
+  ],
+  [
+   28.9,
+   "dia yang melayang dari bangku"
+  ],
+  [
+   30.7,
+   "dua mata"
+  ],
+  [
+   33.18,
+   "dia dengan helm bening, kupluk di dalamnya"
+  ],
+  [
+   34.55,
+   "lantai yang terbuka di antara kakinya"
+  ],
+  [
+   35.5,
+   "dasar laut luas, bola menggantung"
+  ],
+  [
+   37.1,
+   "tabung jingga, lensa mundur"
+  ],
+  [
+   39.5,
+   "kapal utuh dari udara"
+  ],
+  [
+   40.5,
+   "pipa dan semburan minyak"
+  ],
+  [
+   42.4,
+   "wajahnya di helm dan kunci pas"
+  ],
+  [
+   43.5,
+   "dia berenang, bola di belakangnya"
+  ],
+  [
+   44.8,
+   "kunci pas di klem pipa"
+  ],
+  [
+   46.0,
+   "dua mata"
+  ],
+  [
+   47.0,
+   "bola yang terangkat"
+  ],
+  [
+   48.66,
+   "lengannya, jendela ke pembuluh"
+  ],
+  [
+   50.08,
+   "kaleng di tangannya"
+  ],
+  [
+   51.65,
+   "dinding pembuluh"
+  ],
+  [
+   53.3,
+   "kaleng soda, isi terlihat"
+  ],
+  [
+   55.1,
+   "kaleng yang menyembur, lalu jempolnya"
+  ],
+  [
+   57.2,
+   "kakinya dan lantai bola yang menutup"
+  ],
+  [
+   58.26,
+   "wajahnya yang makin gepeng"
+  ],
+  [
+   60.7,
+   "bola dan tabung bertemu"
+  ],
+  [
+   63.4,
+   "lubang di lantai dan empat orang"
+  ],
+  [
+   65.05,
+   "tabung terbuka dari samping, gas masuk"
+  ],
+  [
+   67.8,
+   "tabung yang menggembung dan kru"
+  ],
+  [
+   69.1,
+   "kaleng di karpet, empat orang"
+  ],
+  [
+   71.5,
+   "kru, tuas, jendela"
+  ],
+  [
+   73.4,
+   "kaleng di tangan kru"
+  ],
+  [
+   75.5,
+   "wajahnya di jendela dan tuas"
+  ]
+ ],
+ "cast": {
+  "dia": {
+   "from": 0,
+   "by": "start: 'kamu' dari kalimat pertama, dia di dalam tabung"
+  },
+  "kru": {
+   "from": 0,
+   "by": "start: 'membuka pintu ini', orang yang memegang tuas"
+  },
+  "tiga": {
+   "from": 1.54,
+   "by": "word: empat"
+  },
+  "uang": {
+   "from": 7.1,
+   "by": "event: 7.1 mereka membayarnya"
+  },
+  "bola": {
+   "from": 25.1,
+   "by": "event: 25.1 dia mendarat di dalamnya"
+  },
+  "helm": {
+   "from": 25.75,
+   "by": "event: 25.75 tergantung di dinding bola"
+  },
+  "pipa": {
+   "from": 35.95,
+   "by": "event: 35.95 lampu menerangi dasar laut"
+  },
+  "kapal": {
+   "from": 39.5,
+   "by": "word: kapal"
+  },
+  "darah": {
+   "from": 48.66,
+   "by": "word: darahmu"
+  },
+  "kaleng": {
+   "from": 17.45,
+   "by": "event: 17.45 mereka minum sambil menonton film"
+  }
+ },
+ "shots": [
+  {
+   "from": 0,
+   "to": 0.88,
+   "look": "depan pintu, jendela bundar",
+   "cast": [
+    "dia",
+    "kru"
+   ],
+   "because": "kalimat pertama di puncaknya: tangan kru sudah di tuas, orang di dalam melarang",
+   "new": [
+    [
+     0,
+     "tangan kru mencengkeram tuas, dia menepuk kaca"
+    ],
+    [
+     0.6,
+     "dia menepuk kaca lagi dan menggeleng"
+    ]
+   ]
+  },
+  {
+   "from": 0.88,
+   "to": 1.75,
+   "look": "depan pintu, dekat ke tuas",
+   "cast": [
+    "dia",
+    "kru"
+   ],
+   "because": "kata 'pintu ini': tuasnya",
+   "new": [
+    [
+     0.93,
+     "tuas jatuh satu gigi, matanya melebar"
+    ]
+   ]
+  },
+  {
+   "from": 1.75,
+   "to": 4.66,
+   "look": "depan pintu, jendela bundar",
+   "cast": [
+    "dia",
+    "kru",
+    "tiga"
+   ],
+   "because": "kata 'empat orang di dalamnya akan mati'",
+   "new": [
+    [
+     1.8,
+     "wajah kedua menyelip ke kaca"
+    ],
+    [
+     2.05,
+     "wajah ketiga"
+    ],
+    [
+     2.35,
+     "wajah keempat, kaca penuh"
+    ],
+    [
+     2.72,
+     "tuas turun lagi, keempat wajah gepeng ke kaca"
+    ],
+    [
+     3.4,
+     "tuas bergetar satu gigi sebelum habis"
+    ],
+    [
+     4.17,
+     "kru kaget dan melepas, tuas membanting naik"
+    ],
+    [
+     4.3,
+     "keempatnya melorot di kaca"
+    ]
+   ]
+  },
+  {
+   "from": 4.66,
+   "to": 7.0,
+   "look": "di dalam tabung, kosong",
+   "cast": [],
+   "because": "kata 'di balik pintu ini terdapat sebuah tabung baja': transisi akhir hook, lensa menembus jendela",
+   "new": [
+    [
+     4.9,
+     "lensa menembus jendela bundar"
+    ],
+    [
+     5.5,
+     "gorden ranjang tersibak oleh lensa yang lewat"
+    ],
+    [
+     6.2,
+     "lampu dalam menyala berurutan sampai ujung tabung"
+    ]
+   ]
+  },
+  {
+   "from": 7.0,
+   "to": 8.1,
+   "look": "aula baja, meja kecil di depan tabung",
+   "cast": [
+    "dia",
+    "kru",
+    "uang"
+   ],
+   "because": "kata 'mereka akan membayarmu': kru membayar dia",
+   "new": [
+    [
+     7.1,
+     "kru membanting satu ikat uang ke telapak tangannya"
+    ],
+    [
+     7.65,
+     "ikat kedua"
+    ]
+   ]
+  },
+  {
+   "from": 8.1,
+   "to": 9.85,
+   "look": "aula baja, dia dan tumpukan uang",
+   "cast": [
+    "dia",
+    "kru",
+    "uang"
+   ],
+   "because": "kata 'lebih dari $1000 per hari'",
+   "new": [
+    [
+     8.15,
+     "tumpukan mencapai dadanya"
+    ],
+    [
+     8.75,
+     "tumpukan mencapai dagunya, dia menahannya dengan dagu"
+    ],
+    [
+     9.5,
+     "ikat terakhir mendarat di pompom kupluknya, wajah tetap datar"
+    ]
+   ]
+  },
+  {
+   "from": 9.85,
+   "to": 11.32,
+   "look": "aula baja, pintu tabung terbuka",
+   "cast": [
+    "dia",
+    "uang"
+   ],
+   "because": "kata 'hanya untuk tinggal di dalamnya': dia masuk, jalan lenggok",
+   "new": [
+    [
+     9.9,
+     "dia melenggok masuk melewati pintu, satu tangan di pinggang"
+    ],
+    [
+     10.9,
+     "langkah terakhir melewati ambang, uang di bawah lengan"
+    ]
+   ]
+  },
+  {
+   "from": 11.32,
+   "to": 12.8,
+   "look": "depan pintu, jendela bundar",
+   "cast": [
+    "dia",
+    "kru"
+   ],
+   "because": "kata 'satu-satunya aturan': pintu dikunci di belakangnya",
+   "new": [
+    [
+     11.35,
+     "kru membanting pintu tertutup"
+    ],
+    [
+     12.1,
+     "kru mendorong tuas naik, terkunci"
+    ]
+   ]
+  },
+  {
+   "from": 12.8,
+   "to": 14.6,
+   "look": "di dalam tabung, pintu dari dalam",
+   "cast": [
+    "dia",
+    "tiga"
+   ],
+   "because": "kata 'tidak boleh keluar selama sebulan'",
+   "new": [
+    [
+     12.85,
+     "dia menarik tuas dalam, tidak bergerak"
+    ],
+    [
+     13.5,
+     "kakinya naik ke pintu, menarik sekuat tenaga"
+    ],
+    [
+     13.85,
+     "tiga penghuni di karpet menggeleng bersamaan"
+    ]
+   ]
+  },
+  {
+   "from": 14.6,
+   "to": 17.4,
+   "look": "di dalam tabung, malam, tempat tidur",
+   "cast": [
+    "dia",
+    "tiga"
+   ],
+   "because": "kata 'malam pertama kamu berbaring di tempat tidur'",
+   "new": [
+    [
+     14.65,
+     "lampu padam satu per satu, cahaya jadi biru"
+    ],
+    [
+     16.05,
+     "dia menjatuhkan diri ke ranjang bawah"
+    ],
+    [
+     16.75,
+     "ranjang atas ikut melambung bersama penghuninya"
+    ]
+   ]
+  },
+  {
+   "from": 17.4,
+   "to": 18.3,
+   "look": "di dalam tabung, malam, cahaya film",
+   "cast": [
+    "dia",
+    "tiga",
+    "kaleng"
+   ],
+   "because": "kata 'menonton film'",
+   "new": [
+    [
+     17.45,
+     "layar menyala, keempatnya menyeruput kaleng soda serentak di ranjang"
+    ]
+   ]
+  },
+  {
+   "from": 18.3,
+   "to": 19.7,
+   "look": "di dalam tabung, malam, tempat tidur",
+   "cast": [
+    "dia",
+    "uang"
+   ],
+   "because": "kata 'menghasilkan $1000': uang datang sambil tidur",
+   "new": [
+    [
+     18.35,
+     "dia menarik selimut sampai dagu: selimutnya dari uang"
+    ],
+    [
+     19.0,
+     "satu ikat uang jatuh dari ranjang atas ke perutnya"
+    ]
+   ]
+  },
+  {
+   "from": 19.7,
+   "to": 21.26,
+   "look": "di dalam tabung, pagi, tempat tidur",
+   "cast": [
+    "dia"
+   ],
+   "because": "kata 'keesokan paginya'",
+   "new": [
+    [
+     19.75,
+     "lampu menyala terang"
+    ],
+    [
+     20.25,
+     "dia bangun tegak dan kepalanya menghantam ranjang atas"
+    ]
+   ]
+  },
+  {
+   "from": 21.26,
+   "to": 22.76,
+   "look": "di dalam tabung, karpet di lantai",
+   "cast": [],
+   "because": "kata 'sebuah pintu kecil terbuka di lantai'",
+   "new": [
+    [
+     21.3,
+     "karpet terangkat di tengah"
+    ],
+    [
+     22.1,
+     "tutup bundar terbanting terbuka, kartu jatuh ke lubang"
+    ]
+   ]
+  },
+  {
+   "from": 22.76,
+   "to": 23.7,
+   "look": "dari dalam lubang, ke atas",
+   "cast": [
+    "dia",
+    "tiga"
+   ],
+   "because": "kata 'dan kamu harus': semua menengok, tiga menunjuk dia",
+   "new": [
+    [
+     22.8,
+     "empat wajah muncul di tepi lubang"
+    ],
+    [
+     23.3,
+     "tiga yang lain serentak menoleh kepadanya"
+    ]
+   ]
+  },
+  {
+   "from": 23.7,
+   "to": 25.7,
+   "look": "potongan samping: tabung, lubang, bola di bawahnya",
+   "cast": [
+    "dia",
+    "tiga",
+    "bola"
+   ],
+   "because": "kata 'turun masuk ke dalam sebuah bola logam': sebab dan akibat dalam satu gambar",
+   "new": [
+    [
+     23.75,
+     "tiga orang menekan kepalanya, dia turun lewat lubang"
+    ],
+    [
+     25.1,
+     "dia mendarat di dalam bola, bola bergoyang"
+    ]
+   ]
+  },
+  {
+   "from": 25.7,
+   "to": 27.5,
+   "look": "di dalam bola",
+   "cast": [
+    "dia",
+    "bola",
+    "kaleng",
+    "helm"
+   ],
+   "because": "kata 'begitu kamu masuk bola itu langsung'",
+   "new": [
+    [
+     25.75,
+     "tutup membanting tertutup, jaring kaleng, kunci pas, baju selam dan helm di dinding bergoyang"
+    ],
+    [
+     26.7,
+     "penjepit terbuka, bola tersentak"
+    ]
+   ]
+  },
+  {
+   "from": 27.5,
+   "to": 28.9,
+   "look": "terowongan gelap berlampu, bola meluncur",
+   "cast": [
+    "bola"
+   ],
+   "because": "kata 'meluncur turun semakin dalam'",
+   "new": [
+    [
+     27.5,
+     "bola jatuh melewati lampu cincin"
+    ],
+    [
+     28.2,
+     "lampu cincin makin jarang, bola makin cepat"
+    ]
+   ]
+  },
+  {
+   "from": 28.9,
+   "to": 30.7,
+   "look": "di dalam bola",
+   "cast": [
+    "dia",
+    "bola"
+   ],
+   "because": "kata 'keadaan menjadi begitu gelap'",
+   "new": [
+    [
+     28.95,
+     "dia terangkat dari bangku, baju selam kosong dan helm melayang di sebelahnya"
+    ],
+    [
+     29.9,
+     "lampu berkedip lalu padam"
+    ]
+   ]
+  },
+  {
+   "from": 30.7,
+   "to": 33.18,
+   "look": "gelap total, hanya sepasang mata",
+   "cast": [
+    "dia"
+   ],
+   "because": "kata 'tidak bisa melihat tanganmu sendiri'",
+   "new": [
+    [
+     30.75,
+     "dua mata berkedip dalam gelap"
+    ],
+    [
+     31.6,
+     "mata melirik kiri dan kanan mencari tangannya"
+    ],
+    [
+     32.4,
+     "terdengar tamparan, mata terpejam: tangannya menemukan wajahnya"
+    ]
+   ]
+  },
+  {
+   "from": 33.18,
+   "to": 34.55,
+   "look": "di dalam bola, lampu kerja",
+   "cast": [
+    "dia",
+    "bola",
+    "helm"
+   ],
+   "because": "kata 'lalu bola itu berhenti'",
+   "new": [
+    [
+     33.2,
+     "kedua mata terbanting ke bawah: bola mengerem"
+    ],
+    [
+     33.95,
+     "lampu menyala, dia sudah di dalam baju selam yang miring dan helm jatuh ke kepalanya"
+    ]
+   ]
+  },
+  {
+   "from": 34.55,
+   "to": 35.5,
+   "look": "di dalam bola, lantai",
+   "cast": [
+    "dia",
+    "bola"
+   ],
+   "because": "kata 'lantainya terbuka'",
+   "new": [
+    [
+     34.6,
+     "dua daun lantai terbanting terbuka di antara kedua kakinya"
+    ]
+   ]
+  },
+  {
+   "from": 35.5,
+   "to": 37.1,
+   "look": "dasar laut",
+   "cast": [
+    "bola",
+    "pipa"
+   ],
+   "because": "kata 'dasar lautan'",
+   "new": [
+    [
+     35.95,
+     "cahaya lampu jatuh ke pasir di bawah"
+    ],
+    [
+     36.3,
+     "lensa turun menembus lubang, pasir dan karang terlihat"
+    ],
+    [
+     36.8,
+     "pasir mengepul saat bola menggantung di atasnya"
+    ]
+   ]
+  },
+  {
+   "from": 37.1,
+   "to": 39.5,
+   "look": "tabung di geladak",
+   "cast": [],
+   "because": "kata 'ternyata tabung itu selama ini berada di atas': dinding aula pergi",
+   "new": [
+    [
+     37.15,
+     "dinding baja aula roboh ke luar satu per satu"
+    ],
+    [
+     38.0,
+     "atap terangkat, langit dan ombak terlihat"
+    ],
+    [
+     38.9,
+     "ombak menghantam pagar, air terbang"
+    ]
+   ]
+  },
+  {
+   "from": 39.5,
+   "to": 40.5,
+   "look": "seluruh kapal di laut",
+   "cast": [
+    "kapal"
+   ],
+   "because": "kata 'sebuah kapal'",
+   "new": [
+    [
+     39.72,
+     "kapal utuh menanjak di ombak"
+    ]
+   ]
+  },
+  {
+   "from": 40.5,
+   "to": 42.4,
+   "look": "dasar laut",
+   "cast": [
+    "pipa",
+    "bola"
+   ],
+   "because": "kata 'pipa minyak yang rusak di dasar laut': lensa turun mengikuti kabel",
+   "new": [
+    [
+     40.55,
+     "lensa menyelam di sepanjang kabel dari kapal"
+    ],
+    [
+     41.3,
+     "pipa retak dan minyak hitam menyembur"
+    ]
+   ]
+  },
+  {
+   "from": 42.4,
+   "to": 43.5,
+   "look": "di dalam bola, lampu kerja",
+   "cast": [
+    "dia",
+    "bola"
+   ],
+   "because": "kata 'yang harus kamu perbaiki'",
+   "new": [
+    [
+     42.45,
+     "semburan minyak mendorong bola, kunci pas lepas dari kaitnya dan mengetuk helmnya"
+    ],
+    [
+     43.05,
+     "dia melirik ke lensa, wajah datar"
+    ]
+   ]
+  },
+  {
+   "from": 43.5,
+   "to": 44.8,
+   "look": "dasar laut",
+   "cast": [
+    "dia",
+    "bola",
+    "pipa"
+   ],
+   "because": "kata 'jadi kamu berenang keluar'",
+   "new": [
+    [
+     43.55,
+     "dia meluncur keluar dari lantai bola, kaki dulu"
+    ],
+    [
+     44.2,
+     "dia berenang gaya katak ke arah pipa"
+    ]
+   ]
+  },
+  {
+   "from": 44.8,
+   "to": 46.0,
+   "look": "dasar laut, dekat ke pipa",
+   "cast": [
+    "dia",
+    "pipa"
+   ],
+   "because": "kata 'memperbaikinya': kerja di pipa",
+   "new": [
+    [
+     44.85,
+     "kunci pas menggigit baut klem"
+    ],
+    [
+     45.4,
+     "dia memutar, semburan mengecil, semprotan terakhir mengenai lampu helmnya"
+    ]
+   ]
+  },
+  {
+   "from": 46.0,
+   "to": 47.0,
+   "look": "gelap total, hanya sepasang mata",
+   "cast": [
+    "dia"
+   ],
+   "because": "kata 'dalam kegelapan total': lampu helmnya mati",
+   "new": [
+    [
+     46.1,
+     "lampu helm yang tertutup minyak padam, sisa dua mata"
+    ]
+   ]
+  },
+  {
+   "from": 47.0,
+   "to": 48.66,
+   "look": "dasar laut",
+   "cast": [
+    "dia",
+    "bola"
+   ],
+   "because": "kata 'saat kamu kembali naik'",
+   "new": [
+    [
+     47.05,
+     "lampu bola menyala dan dia berenang masuk lewat lantai"
+    ],
+    [
+     47.95,
+     "kabel menegang, bola tersentak naik"
+    ]
+   ]
+  },
+  {
+   "from": 48.66,
+   "to": 50.08,
+   "look": "lengan dengan jendela ke pembuluh",
+   "cast": [
+    "dia",
+    "darah"
+   ],
+   "because": "kata 'darahmu sudah dipenuhi gas'",
+   "new": [
+    [
+     48.7,
+     "jendela bundar terbuka di lengannya, darah mengalir"
+    ],
+    [
+     49.6,
+     "gelembung putih memenuhi pembuluh"
+    ]
+   ]
+  },
+  {
+   "from": 50.08,
+   "to": 51.65,
+   "look": "air biru gelap, bola tergantung di kabel",
+   "cast": [
+    "dia",
+    "kaleng"
+   ],
+   "because": "kata 'karena tekanan laut begitu kuat'",
+   "new": [
+    [
+     50.1,
+     "dia mengambil kaleng kosong dari jaring dan mengulurkannya keluar lantai bola"
+    ],
+    [
+     50.95,
+     "laut meremas kaleng itu sampai gepeng di tangannya"
+    ]
+   ]
+  },
+  {
+   "from": 51.65,
+   "to": 53.3,
+   "look": "lengan dengan jendela ke pembuluh",
+   "cast": [
+    "dia",
+    "darah"
+   ],
+   "because": "kata 'gas masuk ke dalam darahmu'",
+   "new": [
+    [
+     51.9,
+     "butir gas baru menembus dinding pembuluh satu per satu"
+    ],
+    [
+     52.8,
+     "butir gas mengecil dan bersembunyi dalam darah"
+    ]
+   ]
+  },
+  {
+   "from": 53.3,
+   "to": 55.1,
+   "look": "kaleng soda yang terbuka sisinya",
+   "cast": [
+    "kaleng"
+   ],
+   "because": "kata 'seperti gelembung dalam kaleng soda'",
+   "new": [
+    [
+     53.35,
+     "sisi kaleng terbuka, soda di dalamnya tenang"
+    ],
+    [
+     54.3,
+     "cincin kaleng ditarik, gelembung meledak naik"
+    ]
+   ]
+  },
+  {
+   "from": 55.1,
+   "to": 58.26,
+   "look": "di dalam bola, lampu kerja",
+   "cast": [
+    "dia",
+    "bola",
+    "kaleng"
+   ],
+   "because": "kata 'satu-satunya cara agar gas tetap berada di dalam tubuhmu'",
+   "new": [
+    [
+     55.15,
+     "busa menyembur dari kaleng ke wajahnya"
+    ],
+    [
+     56.1,
+     "dia menutup lubang kaleng dengan jempol, busa berhenti"
+    ],
+    [
+     57.7,
+     "kakinya menendang lantai bola sampai tertutup rapat"
+    ]
+   ]
+  },
+  {
+   "from": 58.26,
+   "to": 60.7,
+   "look": "di dalam bola, dekat ke wajahnya",
+   "cast": [
+    "dia",
+    "bola"
+   ],
+   "because": "kata 'terus memberikan tekanan yang sama': udara menekan wajahnya",
+   "new": [
+    [
+     58.3,
+     "dia memutar keran, udara mendesis masuk"
+    ],
+    [
+     59.0,
+     "pipinya mulai tertekan"
+    ],
+    [
+     59.75,
+     "wajahnya gepeng di balik helm, mata tetap datar"
+    ]
+   ]
+  },
+  {
+   "from": 60.7,
+   "to": 63.4,
+   "look": "potongan samping di geladak: laut, bola, tabung",
+   "cast": [
+    "bola",
+    "dia"
+   ],
+   "because": "kata 'bola logam itu mengunci dirinya di sisi tabung'",
+   "new": [
+    [
+     60.75,
+     "bola naik dari bawah"
+    ],
+    [
+     61.85,
+     "cincin penjepit membanting menutup"
+    ],
+    [
+     62.8,
+     "baut pengunci berputar masuk satu per satu"
+    ]
+   ]
+  },
+  {
+   "from": 63.4,
+   "to": 65.05,
+   "look": "di dalam tabung, karpet di lantai",
+   "cast": [
+    "dia",
+    "tiga"
+   ],
+   "because": "kata 'lalu kamu merangkak masuk kembali'",
+   "new": [
+    [
+     63.45,
+     "tutup lantai terdorong naik oleh helmnya"
+    ],
+    [
+     64.1,
+     "tiga orang menarik helmnya, dia keluar seperti gabus"
+    ]
+   ]
+  },
+  {
+   "from": 65.05,
+   "to": 67.8,
+   "look": "potongan samping: tabung penuh gas",
+   "cast": [
+    "dia",
+    "tiga"
+   ],
+   "because": "kata 'tabung tersebut telah dipenuhi gas bertekanan tinggi'",
+   "new": [
+    [
+     65.1,
+     "dinding samping terangkat, semua terlihat"
+    ],
+    [
+     66.3,
+     "gas menyembur dari pipa dan memenuhi ruangan"
+    ],
+    [
+     66.95,
+     "rambut dan karpet tertiup, dia menahan kupluknya"
+    ]
+   ]
+  },
+  {
+   "from": 67.8,
+   "to": 69.1,
+   "look": "geladak terbuka, tabung dari luar, laut di belakang",
+   "cast": [
+    "kru"
+   ],
+   "because": "kata 'seperti ban raksasa'",
+   "new": [
+    [
+     67.85,
+     "tabung menggembung seperti ban"
+    ],
+    [
+     68.5,
+     "kru menendangnya seperti ban, kakinya terpental"
+    ]
+   ]
+  },
+  {
+   "from": 69.1,
+   "to": 71.5,
+   "look": "di dalam tabung, karpet di lantai",
+   "cast": [
+    "dia",
+    "tiga",
+    "kaleng"
+   ],
+   "because": "kata 'tekanannya sama kuat dengan tekanan laut tadi'",
+   "new": [
+    [
+     69.3,
+     "dia menaruh kaleng gepeng dari laut dan kaleng utuh berdampingan di karpet"
+    ],
+    [
+     70.4,
+     "kaleng utuh gepeng sendiri, bentuknya sama"
+    ],
+    [
+     71.0,
+     "keempatnya mundur serentak dari kaleng"
+    ]
+   ]
+  },
+  {
+   "from": 71.5,
+   "to": 73.4,
+   "look": "geladak terbuka, pintu tabung dan kru",
+   "cast": [
+    "kru",
+    "dia",
+    "tiga",
+    "kaleng"
+   ],
+   "because": "kata 'dan jika seseorang membuka pintu itu'",
+   "new": [
+    [
+     71.6,
+     "kru melangkah santai ke pintu, kaleng soda di satu tangan"
+    ],
+    [
+     72.35,
+     "tangan bebasnya mencengkeram tuas dan tetap di situ"
+    ],
+    [
+     73.0,
+     "empat wajah berebut ke jendela dan menggeleng"
+    ]
+   ]
+  },
+  {
+   "from": 73.4,
+   "to": 75.5,
+   "look": "kaleng soda utuh di tangan kru",
+   "cast": [
+    "kru",
+    "kaleng"
+   ],
+   "because": "kata 'seperti membuka kaleng soda'",
+   "new": [
+    [
+     73.45,
+     "kru mengocok kaleng sodanya"
+    ],
+    [
+     74.35,
+     "jempol tangan yang sama mengungkit cincin kaleng, busa menyembur ke wajahnya"
+    ]
+   ]
+  },
+  {
+   "from": 75.5,
+   "to": 76.4,
+   "look": "depan pintu, jendela bundar",
+   "cast": [
+    "dia",
+    "kru"
+   ],
+   "because": "kata 'yang sudah dikocok', kembali ke gambar pertama",
+   "new": [
+    [
+     75.55,
+     "busa menutup lensa lalu meluncur turun di kaca jendela"
+    ],
+    [
+     75.95,
+     "dia menyeka busa di kaca dan menepuk kaca, tangan kru sudah di tuas"
+    ]
+   ],
+   "into_0": "busa meluncur turun dari kaca dan wajahnya di jendela, tangan kru di tuas = gambar 0"
+  }
+ ]
+}
