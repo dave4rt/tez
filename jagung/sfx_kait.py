@@ -11,3 +11,6 @@ pecah(F, 54); butir(F, 62, 148); F.play("104035", 72, a=.1, b=1.3, db=-15, fout=
 F = Foley(190); F.play("166510", 2, hit=.04, a=.01, b=.3, db=-17, pan=-.2); klik(F, 8, .4); F.play("223154", 13, hit=.04, a=.01, b=.3, db=-18); F.play("125169", 0, a=.3, b=2.0, db=-28, fin=.02, fout=.05, wide=.6); F.play("119436", 12, a=.02, b=1.3, db=-23, fout=.05, pan=.3)
 butir(F, 16, 49, -20); F.play("346694", 38, hit=.52, a=.46, b=1.0, db=-11, shelf=5, pan=-.3); F.play("59317", 60, hit=1.75, a=1.7, b=2.2, db=-16); pecah(F, 66); butir(F, 74, 150); F.play("104038", 77, a=.25, b=1.5, db=-15, fout=.35, wide=.6)
 F.play("119436", 50, a=1, b=4.7, db=-30, fout=.3, lp=700); F.play("59317", 173, hit=4.5, a=4.45, b=4.9, db=-18); F.save("out/sfx_K3.wav")
+F = Foley(190); klik(F, 5, -.4); F.play("119436", 7, a=.05, b=1.1, db=-23, fin=.05, fout=.3, wide=.5); F.play("119436", 28, a=1, b=5.6, db=-30, fout=.3, lp=700)
+F.play("346694", 30, hit=.52, a=.46, b=.9, db=-15, shelf=5); pecah(F, 40); butir(F, 46, 150); F.play("59317", 56, hit=1.75, a=1.7, b=2.2, db=-17, pan=-.4); F.play("59317", 83, hit=4.5, a=4.45, b=4.9, db=-16, pan=-.4)
+F.play("104035", 86, a=.1, b=1.1, db=-15, fout=.35, wide=.6); F.play("245681", 159, a=.2, b=.7, db=-23, fout=.2); F.play("17923", 178, a=1, b=1.4, db=-24, fin=.05); F.save("out/sfx_K4.wav")
