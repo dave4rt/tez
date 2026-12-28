@@ -32,19 +32,23 @@
    "you, brushing off dust"
   ],
   [
-   5.8,
-   "the red bicycle and the friend"
+   5.85,
+   "the rolling bicycle"
   ],
   [
-   7.6,
-   "your bib pocket, then the ladder"
+   7.0,
+   "lid and padlock"
   ],
   [
-   9.0,
-   "the yard from above"
+   7.75,
+   "your banknotes"
   ],
   [
-   9.8,
+   8.6,
+   "you on the ladder"
+  ],
+  [
+   9.6,
    "the dark hole"
   ],
   [
@@ -56,151 +60,151 @@
    "the breaking slab"
   ],
   [
-   13.8,
+   13.9,
    "the dancing friend"
   ],
   [
-   16.3,
+   15.5,
+   "you climbing out behind him"
+  ],
+  [
+   16.4,
    "the flying cap"
   ],
   [
-   17.3,
-   "the lid and the padlock"
+   17.4,
+   "you and the box"
   ],
   [
-   19.3,
-   "your finger at the locked lid"
+   18.6,
+   "the padlock"
   ],
   [
-   20.7,
+   19.5,
+   "you fighting with the lid"
+  ],
+  [
+   20.8,
    "the iron wall"
   ],
   [
-   21.6,
-   "the friend behind the iron"
+   21.8,
+   "the friend in the round hole"
   ],
   [
-   23.6,
-   "the open padlock"
+   23.5,
+   "the box in late light"
   ],
   [
-   24.9,
+   24.5,
    "his bare head"
   ],
   [
-   25.7,
+   25.4,
    "the cap at the wall"
   ],
   [
    27.1,
-   "the friend at the ladder"
+   "green button and the friend"
   ],
   [
-   28.3,
-   "the open box"
+   29.0,
+   "the swinging padlock"
   ],
   [
    29.9,
    "you and the empty road"
   ],
   [
-   31.95,
+   32.2,
    "the truck"
   ],
   [
-   33.9,
-   "the pipe over the truck"
+   33.6,
+   "the sleeve over the truck"
   ],
   [
-   34.7,
+   34.8,
    "the dangling padlock"
   ],
   [
-   35.7,
-   "your ear at the wall"
+   36.4,
+   "the friend in the round hole"
   ],
   [
-   36.65,
-   "the friend with his cap"
-  ],
-  [
-   37.7,
+   37.8,
    "your finger on the button"
   ],
   [
-   39.2,
+   39.3,
    "the screw"
   ],
   [
    41.1,
-   "the filling that slides"
+   "the friend behind the slabs"
   ],
   [
-   42.5,
+   42.6,
    "his boots"
   ],
   [
-   44.0,
-   "the funnel"
-  ],
-  [
-   45.2,
+   45.0,
    "the whole hourglass"
   ],
   [
    46.4,
+   "him on the slope"
+  ],
+  [
+   47.5,
    "his trapped legs"
   ],
   [
-   48.6,
+   48.7,
    "his screaming face"
   ],
   [
+   49.5,
+   "the clump on the wall"
+  ],
+  [
    50.4,
-   "the roaring pipe"
+   "you with your hands on your ears"
   ],
   [
-   51.3,
-   "you, hearing nothing"
-  ],
-  [
-   52.4,
+   52.6,
    "the sagging truck"
   ],
   [
-   54.3,
-   "the bicycle"
-  ],
-  [
-   55.3,
-   "your face"
+   54.5,
+   "the bicycle and you"
   ],
   [
    56.9,
    "the red button"
   ],
   [
-   57.8,
+   57.9,
    "you on the ladder"
   ],
   [
    59.6,
-   "the friend up to the chest"
+   "his face and the hole"
   ],
   [
-   61.6,
+   61.0,
    "the two hands"
   ],
   [
-   62.8,
-   "your fall"
+   62.7,
+   "the fingertips"
   ],
   [
-   63.6,
+   63.5,
    "the cap"
   ],
   [
-   65.55,
+   65.5,
    "the grey around the cap"
   ],
   [
@@ -234,8 +238,8 @@
    "by": "start: the metal tower they work in"
   },
   "bicycle": {
-   "from": 5.75,
-   "by": "event: 5.75 the friend brings it"
+   "from": 5.9,
+   "by": "event: 5.9 the friend brings it"
   },
   "truck": {
    "from": 31.9,
@@ -354,7 +358,7 @@
   },
   {
    "from": 5.75,
-   "to": 7.55,
+   "to": 7.6,
    "look": "halaman pagi, matahari cerah, kaki menara",
    "cast": [
     "you",
@@ -367,67 +371,70 @@
    "because": "the first working day: same tower, both alive, 'at first the job seemed easy'",
    "new": [
     [
-     5.75,
-     "the friend pushes his red bicycle against the tower"
+     5.9,
+     "the friend pushes the red bicycle, it rolls off alone past you, you pull your boot back"
     ],
     [
      6.7,
-     "he sets the red cap straight and grins at you"
+     "the bicycle bumps against the post of the pipe and leans there"
     ],
     [
-     7.2,
-     "you strut past him to the ladder"
+     7.0,
+     "the friend swings the yellow lid over the green button and snaps the padlock shut"
     ]
-   ]
+   ],
+   "cut": "new day, the dust has closed the lens"
   },
   {
-   "from": 7.55,
-   "to": 9.6,
+   "from": 7.6,
+   "to": 9.5,
    "look": "halaman pagi, lensa naik di tangga",
    "cast": [
     "you",
     "friend",
     "hat",
+    "box",
     "tower",
     "bicycle"
    ],
-   "because": "words 'paid just to climb a metal tower': the lens follows your walk to the ladder",
+   "because": "words 'paid just to climb a metal tower': the lens goes up with you",
    "new": [
     [
      7.6,
-     "you stuff two banknotes into your bib pocket"
+     "you pull two banknotes out of your bib pocket and fan yourself"
     ],
     [
-     8.45,
-     "you climb the ladder, rung by rung"
+     8.4,
+     "you climb the ladder, the friend behind you"
     ],
     [
      9.1,
-     "the bicycle shrinks below, the friend climbs behind you"
+     "the bicycle shrinks below"
     ]
    ],
    "link": true
   },
   {
-   "from": 9.6,
+   "from": 9.5,
    "to": 11.0,
-   "look": "atap menara, langit biru, di atas lubang",
+   "look": "atap menara, langit biru, di atas lubang gelap",
    "cast": [
     "you",
     "tower",
     "ladder"
    ],
-   "because": "word 'enter through a hole in the roof': the ladder ends here, seen from above",
+   "because": "word 'enter through a hole in the roof': the ladder ends here",
    "new": [
     [
-     9.65,
+     9.6,
      "you swing a leg over the rim of the dark hole"
     ],
     [
      10.3,
-     "you climb down the ladder inside, the lens dives after you"
+     "you climb down the inside ladder, the lens dives after you"
     ]
-   ]
+   ],
+   "link": true
   },
   {
    "from": 11.0,
@@ -478,11 +485,11 @@
     ],
     [
      14.7,
-     "he spins his hips lower, you look sideways"
+     "he turns with his hips low, you look sideways"
     ],
     [
-     15.5,
-     "the slab cracks at his heel, he dances on"
+     15.4,
+     "behind him you pull your boots out and climb out of the hole"
     ],
     [
      16.35,
@@ -490,7 +497,7 @@
     ],
     [
      16.9,
-     "the cap lands near the iron wall, he dances on without it"
+     "the cap lands at the iron wall"
     ]
    ],
    "link": true
@@ -501,59 +508,63 @@
    "look": "halaman siang, kotak kuning dekat",
    "cast": [
     "you",
-    "friend",
     "box",
     "bicycle",
-    "tower"
+    "tower",
+    "ladder"
    ],
-   "because": "word 'but anyone who entered had to lock': the rule is played at the box outside",
+   "because": "word 'but anyone who entered had to lock': you have climbed out, the button is locked",
    "new": [
     [
      17.3,
-     "the friend slams the yellow lid over the green button"
+     "you jump off the last rung and strut to the box, finger out"
     ],
     [
-     18.4,
-     "he snaps the padlock shut"
+     18.2,
+     "your finger crashes into the shut yellow lid, you shake it"
     ],
     [
-     19.2,
-     "he climbs the ladder"
+     18.7,
+     "the padlock jerks and holds, red lamp"
     ],
     [
-     19.9,
-     "your finger wants the green button and bumps into the locked lid"
+     19.3,
+     "you tear at the lid with both hands, one boot on the wall"
+    ],
+    [
+     20.1,
+     "your hands slip off, you land on your bottom"
     ]
-   ]
+   ],
+   "cut": "from inside the tower to the box outside"
   },
   {
    "from": 20.6,
    "to": 23.5,
-   "look": "halaman siang, dinding menara tembus pandang",
+   "look": "halaman siang, dinding menara dari bawah",
    "cast": [
     "you",
     "friend",
     "tower",
-    "box",
-    "bicycle"
+    "box"
    ],
-   "because": "words 'from the bottom you couldn't see': the lens follows your look up the iron wall",
+   "because": "words 'from the bottom you couldn't see': the lens tips up with your look",
    "new": [
     [
      20.65,
-     "you tip your head back, only iron, no window"
+     "you tip your head back, the lens tips up the steel with you, no window"
     ],
     [
-     21.6,
-     "the wall turns to glass for the viewer: the friend dances up there"
+     21.7,
+     "for the viewer a round hole opens in the steel: the friend stomps up there"
     ],
     [
-     22.5,
-     "you wave, he does not see you"
+     22.6,
+     "dust falls from the seam into your face, you wipe it off"
     ],
     [
-     23.1,
-     "the iron closes again"
+     23.2,
+     "the hole closes, only steel"
     ]
    ],
    "link": true
@@ -566,22 +577,22 @@
     "you",
     "friend",
     "box",
-    "bicycle",
-    "tower"
+    "tower",
+    "ladder"
    ],
-   "because": "word 'that afternoon': same box, the light is late, the lock is opened again",
+   "because": "word 'that afternoon': the shadow of the ladder sweeps over the steel, same place, late light",
    "new": [
     [
      23.55,
-     "the friend jumps off the last rung"
+     "the shadow sweeps by, the friend jumps off the last rung, you start up"
     ],
     [
      24.2,
-     "he pulls the padlock off, the lid swings up, the button is free"
+     "he takes the padlock off, the lid goes up, the button is free, you strut off round the tower"
     ],
     [
      24.9,
-     "he feels his head: bare hair"
+     "he scratches his head: bare hair"
     ]
    ],
    "link": true
@@ -599,324 +610,395 @@
    "new": [
     [
      25.35,
-     "the shaft of light finds the red cap at the iron wall"
+     "the shaft of light lies on the red cap at the iron wall"
     ],
     [
      26.3,
-     "crumbs trickle off the slab onto the cap"
+     "the edge of the slab breaks off, the cap slips a little and stops"
     ]
-   ]
+   ],
+   "cut": "from the yard into the tower"
   },
   {
    "from": 27.0,
    "to": 29.8,
-   "look": "halaman sore, kotak terbuka besar di depan",
+   "look": "halaman sore, tombol hijau besar di depan, tangga di belakang",
    "cast": [
     "friend",
     "box",
-    "bicycle",
-    "tower"
+    "tower",
+    "ladder"
    ],
    "because": "word 'so he went back in': same box, now nobody locks it",
    "new": [
     [
-     27.05,
-     "the friend turns on his heel and grabs the ladder"
+     27.1,
+     "the friend struts past the button to the ladder"
     ],
     [
      28.2,
-     "the open lid swings and squeaks, the padlock dangles"
+     "he stops, reaches back and takes the padlock"
+    ],
+    [
+     28.6,
+     "he waves it off, lets go and jumps on the ladder"
     ],
     [
      29.2,
-     "his boots vanish over the edge of the roof"
+     "his boots run up out of the picture, the padlock swings"
     ]
-   ]
+   ],
+   "cut": "from the tower back to the yard"
   },
   {
    "from": 29.8,
    "to": 31.9,
-   "look": "halaman sore, jalan kosong dan kamu",
+   "look": "halaman sore, jalan kosong, kamu besar di depan",
    "cast": [
     "you",
     "box",
     "bicycle",
     "tower"
    ],
-   "because": "word 'while you': the lens slides from the open box to you, who were not there",
+   "because": "word 'while you': the lens turns to you, who were not there",
    "new": [
     [
-     29.85,
-     "you strut round the tower to the box"
+     29.9,
+     "you strut in and stop at the box, the bicycle stands far behind your back"
     ],
     [
-     30.8,
-     "your shoulders go up at the empty road: he went home"
+     30.5,
+     "you turn your head to the empty road"
     ],
     [
-     31.4,
-     "behind your back the bicycle bell glints, you do not turn round"
+     31.2,
+     "your shoulders go up: he went home"
     ]
    ],
-   "link": true
+   "cut": "reverse angle, a glide would turn 130 degrees"
   },
   {
    "from": 31.9,
-   "to": 34.55,
-   "look": "jalan masuk, truk biru dari depan",
+   "to": 34.5,
+   "look": "halaman sore, truk biru menutupi sepeda",
    "cast": [
     "you",
     "truck",
     "tower",
-    "bicycle"
+    "bicycle",
+    "box"
    ],
-   "because": "the empty road he looks at brings the truck",
+   "because": "word 'a truck arrived': it comes from the end of the yard behind you",
    "new": [
     [
      31.95,
-     "the blue truck rolls out of the road at the lens"
+     "the blue truck rolls up behind your back"
+    ],
+    [
+     32.5,
+     "its cab slides over the bicycle, it is gone"
     ],
     [
      33.0,
-     "it brakes, dust jumps, it stands right in front of the bicycle"
+     "it brakes, dust, you spin round"
     ],
     [
      33.9,
-     "the loading pipe swings over its bed"
+     "the cloth sleeve drops into the opening on its top"
     ]
    ],
    "link": true
   },
   {
-   "from": 34.55,
-   "to": 36.6,
+   "from": 34.5,
+   "to": 36.2,
    "look": "halaman sore, kotak dan wajahmu",
    "cast": [
     "you",
     "box",
-    "tower",
-    "truck"
+    "tower"
    ],
-   "because": "word 'since the box wasn't locked': he does what the rule says, he looks at the lock",
+   "because": "word 'since the box wasn't locked': you do what the rule says, you look at the lock",
    "new": [
     [
      34.6,
-     "you flick the dangling padlock with a finger"
+     "you turn to the box with one runway step"
     ],
     [
      35.5,
-     "you knock on the iron wall and listen"
-    ],
-    [
-     36.2,
-     "you nod: empty"
+     "your finger flicks the dangling open padlock, it swings"
     ]
    ],
    "link": true
   },
   {
-   "from": 36.6,
-   "to": 37.65,
-   "look": "di dalam menara, sinar dingin, teman dan topi",
+   "from": 36.2,
+   "to": 37.6,
+   "look": "halaman sore, menara dari depan, lubang bulat di baja",
    "cast": [
+    "you",
     "friend",
     "hat",
-    "tower",
-    "ladder"
+    "box",
+    "tower"
    ],
-   "because": "word 'empty' is refuted in the same second",
+   "because": "word 'the tower was empty' is refuted in the same picture",
    "new": [
     [
-     36.65,
-     "the friend picks up his cap and puts it on"
+     36.2,
+     "a round hole opens in the steel above you, the friend is in there"
     ],
     [
-     37.3,
-     "he starts to dance again"
+     36.65,
+     "he picks up his cap and puts it on"
+    ],
+    [
+     37.2,
+     "he dances one step, dust falls on your pompom, you brush it off without looking up"
     ]
-   ]
+   ],
+   "link": true
   },
   {
-   "from": 37.65,
-   "to": 39.15,
-   "look": "halaman sore, tombol hijau sangat dekat",
+   "from": 37.6,
+   "to": 39.1,
+   "look": "kotak dari samping, jari dan gembok sangat dekat",
    "cast": [
     "you",
     "box"
    ],
-   "because": "word 'so you pressed': the two actions meet",
+   "because": "word 'so you pressed': the lens dives to the button",
    "new": [
     [
      37.7,
-     "your hand comes down to the green button"
+     "one finger comes in from the right"
     ],
     [
      38.6,
-     "the button clicks in and lights up green"
+     "click, the green light goes on"
     ]
-   ]
+   ],
+   "link": true
   },
   {
-   "from": 39.15,
-   "to": 42.4,
-   "look": "ruang mesin di bawah lantai, sekrup besar",
+   "from": 39.1,
+   "to": 41.0,
+   "look": "kaki menara, lubang bulat, sekrup besar",
    "cast": [
     "machine",
-    "tower"
+    "tower",
+    "you"
    ],
-   "because": "the click runs along the cable to the machine at the bottom",
+   "because": "the lens sinks along the cable from the button to the machine",
    "new": [
     [
-     39.2,
-     "the big steel screw jerks and turns"
+     39.3,
+     "a round hole opens at the foot of the wall"
+    ],
+    [
+     39.6,
+     "the big orange screw jerks and turns, everything shakes"
     ],
     [
      40.2,
-     "grit rains through the slot onto the screw"
-    ],
-    [
-     41.1,
-     "the lens climbs through the cut wall, the whole filling slides down"
-    ],
-    [
-     41.95,
-     "the grey crust above bends"
+     "grey crumbs rain onto the screw and are carried off"
     ]
-   ]
+   ],
+   "link": true
   },
   {
-   "from": 42.4,
-   "to": 46.25,
-   "look": "menara dibelah, corong seperti jam pasir",
+   "from": 41.0,
+   "to": 43.0,
+   "look": "di dalam menara, sangat rendah di atas kerak",
    "cast": [
     "friend",
     "hat",
     "tower",
     "ladder"
    ],
-   "because": "word 'causing the ground beneath your friend': the lens arrives at his boots",
+   "because": "words 'pulling the filling down': the same shaking, one floor up",
    "new": [
     [
+     41.0,
+     "the friend dances far behind large slabs, back to the lens"
+    ],
+    [
+     41.4,
+     "crumbs in front of the lens roll away towards him"
+    ],
+    [
+     41.9,
+     "a slab tips and slides, he does not notice"
+    ],
+    [
      42.45,
-     "the friend dances one more step"
+     "one more dance step, boots large"
+    ]
+   ],
+   "cut": "from the machine below into the tower above"
+  },
+  {
+   "from": 43.0,
+   "to": 44.9,
+   "look": "di dalam menara, sepatunya sangat dekat",
+   "cast": [
+    "friend",
+    "tower"
+   ],
+   "because": "word 'the ground beneath your friend': close to his boots",
+   "new": [
+    [
+     43.1,
+     "between his boots a hole like a plate opens, dry crumbs run in"
     ],
     [
-     43.0,
-     "the crust breaks under his boots, he drops to the shins"
+     43.5,
+     "the edge breaks under his heel, he drops to the shins"
     ],
     [
-     44.0,
-     "the ground runs away to the middle like a funnel"
+     44.3,
+     "the lens draws straight back"
+    ]
+   ],
+   "link": true
+  },
+  {
+   "from": 44.9,
+   "to": 46.25,
+   "look": "menara dibelah, jam pasir",
+   "cast": [
+    "friend",
+    "hat",
+    "tower",
+    "machine"
+   ],
+   "because": "words 'like sand in an hourglass'",
+   "new": [
+    [
+     44.9,
+     "the open tower runs like an hourglass: a thin stream falls on the screw below him"
     ],
     [
-     45.0,
-     "in the cut wall the whole tower runs like an hourglass"
-    ],
-    [
-     45.6,
-     "he throws his hand to the lowest rung of the ladder and misses it"
+     45.7,
+     "he drops to the knees while the ground pulls him to the middle"
     ]
    ],
    "link": true
   },
   {
    "from": 46.25,
-   "to": 48.45,
-   "look": "di dalam menara, dekat, kakinya",
+   "to": 48.5,
+   "look": "di dalam menara, rendah dari samping, kakinya",
    "cast": [
     "friend",
     "hat",
     "tower",
     "ladder"
    ],
-   "because": "word 'his legs were trapped': close to the thing the words name",
+   "because": "words 'within seconds his legs were trapped'",
    "new": [
     [
-     46.4,
-     "the grit closes round his thighs"
+     46.3,
+     "he runs up the slope on hands and boots, the ground carries him back"
     ],
     [
      47.2,
-     "he pulls at his thigh with both hands, it does not move"
+     "he sinks to the thighs"
     ],
     [
-     47.9,
-     "he sinks to the belt, the rung hangs above his fingers"
+     47.5,
+     "both hands pull at one knee, it does not move"
+    ],
+    [
+     48.0,
+     "up to the belt"
     ]
    ],
    "link": true
   },
   {
-   "from": 48.45,
+   "from": 48.5,
    "to": 50.3,
-   "look": "di dalam menara, wajahnya sangat dekat",
+   "look": "di dalam menara, wajahnya ke atas",
    "cast": [
     "friend",
     "hat",
-    "tower",
-    "ladder"
+    "tower"
    ],
    "because": "he cannot get out, so he calls",
    "new": [
     [
      48.6,
-     "he screams up at the hole in the roof"
+     "he screams up at the bright hole"
     ],
     [
-     49.6,
-     "he beats on the iron wall with his fist"
+     49.5,
+     "he throws a hard clump"
+    ],
+    [
+     49.9,
+     "it bursts on the steel wall with a bang"
     ]
    ],
    "link": true
   },
   {
    "from": 50.3,
-   "to": 52.3,
-   "look": "samping truk, pipa bergetar, kamu",
+   "to": 52.4,
+   "look": "samping truk, cahaya jingga, pipa bergetar",
    "cast": [
     "you",
     "truck",
     "tower"
    ],
-   "because": "his scream has to pass the iron wall and the machine",
+   "because": "his scream and his clump have to pass the iron wall and the machine",
    "new": [
     [
      50.35,
-     "the pipe rattles and roars, the sleeve swells over the truck"
+     "the pipe shakes, the sleeve swells, both your hands press on your ears"
     ],
     [
-     51.2,
-     "your finger drills in your ear, you hear only the machine"
+     51.3,
+     "behind you dust jumps from the rivets high on the wall: the next clump, you do not turn"
     ]
-   ]
+   ],
+   "cut": "from inside the tower to the yard"
   },
   {
-   "from": 52.3,
+   "from": 52.4,
    "to": 56.15,
-   "look": "samping truk, langit jingga, truk berangkat",
+   "look": "samping truk, truk mundur, sepeda merah",
    "cast": [
     "you",
     "truck",
     "bicycle",
     "tower"
    ],
-   "because": "words 'after the truck was full': the light is later, the load is in",
+   "because": "words 'after the truck was full'",
    "new": [
     [
-     52.4,
-     "the full truck sags on its springs"
+     52.5,
+     "the full truck sinks on its springs"
     ],
     [
      53.2,
-     "you slap its side, it drives off"
+     "you pull the cord, the sleeve closes and lifts"
     ],
     [
-     54.35,
-     "behind the truck the red bicycle appears"
+     53.7,
+     "the truck reverses out like a curtain"
     ],
     [
-     55.3,
-     "your face freezes"
+     54.5,
+     "the cab uncovers the whole red bicycle"
+    ],
+    [
+     54.9,
+     "your waving hand stops in the air"
+    ],
+    [
+     55.5,
+     "your head jerks up to the top of the tower"
     ]
    ],
    "link": true
@@ -936,8 +1018,8 @@
      "you run to the box"
     ],
     [
-     56.95,
-     "your fist hits the red button, the green light dies"
+     57.0,
+     "your fist hits the red button, the green light dies, all shaking stops"
     ]
    ],
    "link": true
@@ -953,12 +1035,12 @@
    "because": "words 'climbed up as fast as you could'",
    "new": [
     [
-     57.65,
-     "you race up the ladder"
+     57.7,
+     "you race up the ladder two rungs at a time"
     ],
     [
-     58.8,
-     "you pull yourself over the rim of the roof"
+     58.9,
+     "you reach the edge of the roof"
     ]
    ],
    "link": true
@@ -966,7 +1048,7 @@
   {
    "from": 59.5,
    "to": 63.45,
-   "look": "di dalam menara, lampu dingin, kamu dan teman",
+   "look": "di dalam menara, wajahnya besar, lubang terang di atas",
    "cast": [
     "you",
     "friend",
@@ -978,21 +1060,30 @@
    "new": [
     [
      59.6,
-     "you slide down to him, he stands in it to the chest"
+     "your shape darkens the hole and comes down the ladder"
     ],
     [
-     60.6,
-     "you pull at his arm with both hands"
+     60.3,
+     "hanging on the lowest rung you grip his wrist"
+    ],
+    [
+     60.9,
+     "you pull, the ladder bends, he does not rise"
     ],
     [
      61.7,
-     "you brace your boots on a slab and pull again, he does not move"
+     "you step on a slab, both hands round his arm, your boots sink in too"
     ],
     [
-     62.8,
-     "your hands slip off his wrist, you fall back"
+     62.7,
+     "your fingers slide to his fingertips"
+    ],
+    [
+     63.0,
+     "the cap slides off his head and stays"
     ]
-   ]
+   ],
+   "cut": "from the ladder outside into the tower"
   },
   {
    "from": 63.45,
@@ -1002,11 +1093,11 @@
     "hat",
     "tower"
    ],
-   "because": "word 'all that remained was his hat': time has passed, nobody is there",
+   "because": "word 'all that remained was his hat': same picture, only he is gone",
    "new": [
     [
-     63.55,
-     "dust sinks through the light shaft onto the red cap"
+     63.6,
+     "the beam of light wanders over the wall, time passes"
     ],
     [
      64.8,
@@ -1017,7 +1108,7 @@
   },
   {
    "from": 65.5,
-   "to": 67.3,
+   "to": 67.2,
    "look": "menara dari atas, cahaya kuning",
    "cast": [
     "hat",
@@ -1027,12 +1118,12 @@
    "because": "word 'surrounded by': the lens draws back from the cap",
    "new": [
     [
-     65.6,
-     "the lens tears back from the cap, grey as far as the wall"
+     65.55,
+     "the lens draws back low, grey from wall to wall"
     ],
     [
      66.4,
-     "sunlight runs over the grit"
+     "morning light runs from the cap outwards"
     ],
     [
      66.85,
@@ -1040,7 +1131,7 @@
     ]
    ],
    "link": true,
-   "into_0": "the yellow sea is seen through the hole of the roof, the lens glides out and down the steel wall in the same golden afternoon light to the box: your hand rises over the green button as in frame 0"
+   "into_0": "the round red cap lies exactly where the round green button is in frame 0, yellow corn around it where the yellow box is: red round becomes green round and the hand falls on it"
   }
  ]
 }
