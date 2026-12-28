@@ -1,0 +1,16 @@
+Semua dari polyhaven.com, CC0
+b_lantai = granite_tile
+b_plester = white_plaster_02
+b_kain = rough_linen
+b_kayu = wood_table_001
+b_karpet = dirty_carpet
+b_beludru = velour_velvet
+b_marmer = marble_01
+b_ubin = stone_tile_wall
+b_lemari = wood_cabinet_worn_long
+b_laminat = laminate_floor_02
+b_lino = linoleum_brown
+b_wol = poly_wool_herringbone
+b_cat = painted_plaster_wall
+b_krem = beige_wall_001
+b_teddy = curly_teddy_natural

@@ -1,0 +1,1134 @@
+{
+ "film": "dokter yang minum bakteri (versi Indonesia, channel kedua)",
+ "question": "apa yang terjadi pada dokter yang menyedot dan minum bakteri pasiennya, dan apakah dia benar?",
+ "answer_at": 48.1,
+ "lens": [
+  [
+   0,
+   "selang, perut, wajahnya"
+  ],
+  [
+   1.0,
+   "tangannya yang menekan selang ke perut"
+  ],
+  [
+   1.95,
+   "tonjolan di selang, lalu mulutnya"
+  ],
+  [
+   3.4,
+   "gelas"
+  ],
+  [
+   5.2,
+   "wajahnya dan gelas"
+  ],
+  [
+   6.5,
+   "ia di mimbar"
+  ],
+  [
+   7.9,
+   "lemparan kertas dari belakang bangku"
+  ],
+  [
+   9.2,
+   "wajah para dokter, tangan naik"
+  ],
+  [
+   11.1,
+   "lubang di perut"
+  ],
+  [
+   12.05,
+   "berkas dan asam"
+  ],
+  [
+   13.7,
+   "ia dan rambu"
+  ],
+  [
+   15.3,
+   "tiga tersangka"
+  ],
+  [
+   16.1,
+   "telunjuknya, lalu bakteri"
+  ],
+  [
+   17.3,
+   "ia di kursi beroda"
+  ],
+  [
+   18.4,
+   "bakteri di pinset"
+  ],
+  [
+   19.75,
+   "bakteri di dalam asam"
+  ],
+  [
+   20.6,
+   "bakteri yang melesat ke atas"
+  ],
+  [
+   21.5,
+   "tiga hewan"
+  ],
+  [
+   23,
+   "tikus di gelas"
+  ],
+  [
+   23.8,
+   "kaki kelinci di wajahnya"
+  ],
+  [
+   24.65,
+   "moncong babi di gelas"
+  ],
+  [
+   25.5,
+   "tarian tiga hewan"
+  ],
+  [
+   27.1,
+   "tiga hewan lari dari roda"
+  ],
+  [
+   27.9,
+   "telinga di jerami"
+  ],
+  [
+   29.6,
+   "ia di roda"
+  ],
+  [
+   30.7,
+   "botol dan mulutnya"
+  ],
+  [
+   32,
+   "formulir di mulut"
+  ],
+  [
+   33.3,
+   "formulir di hidung, istri di belakang"
+  ],
+  [
+   34.8,
+   "jendela dan ranjang"
+  ],
+  [
+   35.9,
+   "napas dan bunga"
+  ],
+  [
+   37.1,
+   "celah pintu"
+  ],
+  [
+   38.9,
+   "perut dan pintu"
+  ],
+  [
+   40,
+   "ember"
+  ],
+  [
+   41.6,
+   "kalender"
+  ],
+  [
+   42.5,
+   "kamera dan mulut"
+  ],
+  [
+   43.7,
+   "tenggorokan"
+  ],
+  [
+   44.55,
+   "tiga wajah, lalu luka"
+  ],
+  [
+   46.4,
+   "monitor"
+  ],
+  [
+   48.1,
+   "kertas di mulut mereka"
+  ],
+  [
+   49.3,
+   "pil, gelas dan lubang di perut"
+  ],
+  [
+   51.1,
+   "janggut"
+  ],
+  [
+   52.8,
+   "medali"
+  ]
+ ],
+ "cast": {
+  "dia": {
+   "from": 0,
+   "by": "start: dokter dari kalimat pertama"
+  },
+  "pasien": {
+   "from": 0,
+   "by": "start: kalimat pertama tentang pasiennya"
+  },
+  "selang": {
+   "from": 0,
+   "by": "start: kalimat pertama menyebut selang"
+  },
+  "bakteri": {
+   "from": 0,
+   "by": "start: ada di perut yang ditusuk selang"
+  },
+  "gelas": {
+   "from": 3.4,
+   "by": "event: 3.4 ia menaruhnya untuk mencampur"
+  },
+  "dokter": {
+   "from": 6.55,
+   "by": "event: 6.55 ia berbicara kepada mereka di ruang kuliah"
+  },
+  "kertas": {
+   "from": 7.6,
+   "by": "event: 7.6 mereka tidak percaya padanya"
+  },
+  "kantoran": {
+   "from": 11.12,
+   "by": "event: 11.12 orang yang mendapat luka lambung"
+  },
+  "luka": {
+   "from": 11.12,
+   "by": "event: 11.12 luka yang disebut narasi"
+  },
+  "berkas": {
+   "from": 12.1,
+   "by": "event: 12.1 pekerjaan yang membuat stres"
+  },
+  "asam": {
+   "from": 12.75,
+   "by": "event: 12.75 asam lambung"
+  },
+  "kursi": {
+   "from": 15.35,
+   "by": "event: 15.35 tempat duduknya di kantor polisi"
+  },
+  "rambu": {
+   "from": 13.7,
+   "by": "event: 13.7 Australia"
+  },
+  "tikus": {
+   "from": 21.55,
+   "by": "event: 21.55 ia mencari yang bisa ditulari"
+  },
+  "kelinci": {
+   "from": 21.55,
+   "by": "event: 21.55 ia mencari yang bisa ditulari"
+  },
+  "babi": {
+   "from": 21.55,
+   "by": "event: 21.55 ia mencari yang bisa ditulari"
+  },
+  "telinga": {
+   "from": 27.9,
+   "by": "event: 27.9 kelinci percobaan terakhir"
+  },
+  "roda": {
+   "from": 27.15,
+   "by": "event: 27.15 mainan hewan percobaan"
+  },
+  "botol": {
+   "from": 27.15,
+   "by": "event: 27.15 tempat minum hewan di kandang"
+  },
+  "formulir": {
+   "from": 32.05,
+   "by": "event: 32.05 izin yang tidak ia minta"
+  },
+  "istri": {
+   "from": 33.4,
+   "by": "event: 33.4 ia tidak diberi tahu"
+  },
+  "bunga": {
+   "from": 34.85,
+   "by": "event: 34.85 berdiri di samping ranjang"
+  },
+  "ibu": {
+   "from": 37.95,
+   "by": "event: 37.95 ibunya"
+  },
+  "ember": {
+   "from": 40.05,
+   "by": "event: 40.05 muntah setiap pagi"
+  },
+  "kalender": {
+   "from": 40.05,
+   "by": "event: 40.05 menghitung hari, dibutuhkan pada hari ke-10"
+  },
+  "kamera": {
+   "from": 42.5,
+   "by": "event: 42.5 kamera yang disebut"
+  },
+  "monitor": {
+   "from": 46.45,
+   "by": "event: 46.45 menunjukkan isi lambung"
+  },
+  "pil": {
+   "from": 49.35,
+   "by": "event: 49.35 antibiotik"
+  },
+  "janggut": {
+   "from": 51.15,
+   "by": "event: 51.15 21 tahun berlalu"
+  },
+  "penyaji": {
+   "from": 52.85,
+   "by": "event: 52.85 menyerahkan hadiah"
+  },
+  "medali": {
+   "from": 52.85,
+   "by": "event: 52.85 hadiah Nobel"
+  }
+ },
+ "shots": [
+  {
+   "from": 0,
+   "to": 1.9,
+   "look": "bangsal rumah sakit, dari sisi kaki pasien: dokter, perut terbuka, selang",
+   "cast": [
+    "dia",
+    "pasien",
+    "selang",
+    "bakteri"
+   ],
+   "because": "kalimat pertama di puncaknya: selang dimasukkan ke perut pasien, ujung lain sudah di mulutnya",
+   "new": [
+    [
+     0,
+     "ujung selang di bibirnya, tangannya mendorong ujung lain ke perut yang terbuka"
+    ],
+    [
+     1.0,
+     "isapan kecil: tonjolan kecil naik lalu merosot"
+    ],
+    [
+     1.4,
+     "dorongan kedua lebih dalam, lendir membengkak"
+    ]
+   ]
+  },
+  {
+   "from": 1.9,
+   "to": 3.4,
+   "look": "bangsal, lensa mengikuti tonjolan ke mulutnya",
+   "cast": [
+    "dia",
+    "pasien",
+    "selang",
+    "bakteri"
+   ],
+   "because": "kata 'untuk mengambil bakteri': ia mengisap seperti orang menyedot bensin",
+   "new": [
+    [
+     1.95,
+     "ia menarik napas panjang lewat selang"
+    ],
+    [
+     2.2,
+     "tonjolan hijau naik di dalam selang"
+    ],
+    [
+     2.8,
+     "tonjolan berhenti tepat di depan bibirnya, matanya membesar"
+    ]
+   ]
+  },
+  {
+   "from": 3.4,
+   "to": 5.2,
+   "look": "bangsal, dekat ke gelas di atas pasien",
+   "cast": [
+    "dia",
+    "pasien",
+    "selang",
+    "bakteri",
+    "gelas"
+   ],
+   "because": "kata 'mencampurnya ke dalam segelas kaldu'",
+   "new": [
+    [
+     3.4,
+     "ia mengangkat gelas kaldu berwortel dan mengarahkan ujung selang dari mulutnya ke dalamnya"
+    ],
+    [
+     3.62,
+     "gumpalan jatuh ke kaldu, cipratan terbang"
+    ],
+    [
+     4.3,
+     "ia mengaduk dengan selang, kaldu berubah hijau"
+    ]
+   ]
+  },
+  {
+   "from": 5.2,
+   "to": 6.5,
+   "look": "bangsal, dari bawah: ia minum",
+   "cast": [
+    "dia",
+    "pasien",
+    "selang",
+    "gelas"
+   ],
+   "because": "kata 'untuk dia minum', lalu transisi di akhir hook",
+   "new": [
+    [
+     5.24,
+     "ia mengangkat gelas dan meneguknya"
+    ],
+    [
+     6.1,
+     "ia membanting gelas kosong ke bawah, lensa ikut turun, gelas mendarat di mimbar ruang kuliah"
+    ]
+   ]
+  },
+  {
+   "from": 6.5,
+   "to": 7.9,
+   "look": "ruang kuliah, dari depan mimbar",
+   "cast": [
+    "dia",
+    "gelas",
+    "dokter",
+    "kertas"
+   ],
+   "because": "'semua itu dia lakukan karena': ia menjelaskan di depan para dokter, gelas yang sama masih di tangannya",
+   "new": [
+    [
+     6.55,
+     "gelas berdentum di mimbar dan bergoyang, ia menunjuk papan bergambar bakteri"
+    ],
+    [
+     7.6,
+     "bola kertas pertama mengenai topinya dan memantul"
+    ]
+   ]
+  },
+  {
+   "from": 7.9,
+   "to": 9.2,
+   "look": "ruang kuliah, dari belakang para dokter",
+   "cast": [
+    "dia",
+    "dokter",
+    "kertas"
+   ],
+   "because": "'tidak ada yang percaya padanya'",
+   "new": [
+    [
+     7.95,
+     "tiga dokter di bangku melempar bola kertas serentak"
+    ],
+    [
+     8.45,
+     "hujan kertas menghantamnya, ia tetap datar"
+    ],
+    [
+     8.95,
+     "satu bola masuk tepat ke gelas di mimbar"
+    ]
+   ]
+  },
+  {
+   "from": 9.2,
+   "to": 11.1,
+   "look": "ruang kuliah, wajah para dokter di bangku",
+   "cast": [
+    "dokter"
+   ],
+   "because": "'hampir semua dokter yakin'",
+   "new": [
+    [
+     9.3,
+     "dokter pertama menyentak tangannya ke atas, sangat yakin"
+    ],
+    [
+     9.6,
+     "dokter kedua ikut, dokter di ujung hanya melirik"
+    ],
+    [
+     10.1,
+     "keduanya menoleh tajam kepadanya"
+    ],
+    [
+     10.35,
+     "tetangganya mencengkeram pergelangan tangannya dan menariknya ke atas"
+    ]
+   ]
+  },
+  {
+   "from": 11.1,
+   "to": 12.05,
+   "look": "kantor malam, orang yang tertekan di meja",
+   "cast": [
+    "kantoran",
+    "luka"
+   ],
+   "because": "'luka lambung muncul'",
+   "new": [
+    [
+     11.15,
+     "lubang bundar terbuka dengan sentakan di perutnya, ia membungkuk"
+    ],
+    [
+     11.7,
+     "luka membengkak, kancing kemeja terbang melewati lensa"
+    ]
+   ]
+  },
+  {
+   "from": 12.05,
+   "to": 13.7,
+   "look": "kantor malam, dekat ke meja",
+   "cast": [
+    "kantoran",
+    "luka",
+    "berkas",
+    "asam"
+   ],
+   "because": "'karena stres dan asam lambung'",
+   "new": [
+    [
+     12.15,
+     "satu tumpukan berkas menghantam meja di depannya"
+    ],
+    [
+     12.45,
+     "tumpukan kedua menimpa yang pertama, tinggal mata dan rambutnya terlihat"
+    ],
+    [
+     12.8,
+     "asam kuning naik di dalam lubang di perutnya"
+    ],
+    [
+     13.1,
+     "ia bersendawa, asam menyembur dan melubangi tumpukan berkas"
+    ],
+    [
+     13.4,
+     "wajahnya yang kaget terlihat melalui lubang itu"
+    ]
+   ]
+  },
+  {
+   "from": 13.7,
+   "to": 15.3,
+   "look": "jalan di Australia, siang terik, dari samping bawah",
+   "cast": [
+    "dia",
+    "rambu"
+   ],
+   "because": "'dokter asal Australia ini'",
+   "new": [
+    [
+     13.7,
+     "ia berlenggak-lenggok ke arah rambu kanguru, satu tangan di pinggang"
+    ],
+    [
+     14.6,
+     "pinggulnya menghantam tiang, tiang miring menjauh"
+    ],
+    [
+     14.85,
+     "rambu membal kembali dan menamparnya, ia terlempar keluar gambar"
+    ]
+   ]
+  },
+  {
+   "from": 15.3,
+   "to": 17.3,
+   "look": "kantor polisi, dinding pengukur tinggi",
+   "cast": [
+    "dia",
+    "dokter",
+    "bakteri",
+    "berkas",
+    "asam",
+    "kursi"
+   ],
+   "because": "'menuduh bakteri sebagai pelakunya': barisan tersangka di tiga bangku tinggi: berkas stres, stoples asam, bakteri sebesar kepalan; rambu melemparnya ke kursi ini",
+   "new": [
+    [
+     15.35,
+     "ia mendarat di kursi beroda dan meluncur"
+    ],
+    [
+     15.7,
+     "kursinya menyenggol bangku, tiga tersangka bergoyang"
+    ],
+    [
+     16.15,
+     "jarinya menyodok bakteri"
+    ],
+    [
+     16.6,
+     "bakteri menunjuk stoples asam dengan ekornya"
+    ],
+    [
+     16.95,
+     "kilat foto pucat"
+    ]
+   ]
+  },
+  {
+   "from": 17.3,
+   "to": 18.4,
+   "look": "lorong rumah sakit",
+   "cast": [
+    "dia",
+    "dokter",
+    "kursi"
+   ],
+   "because": "'dokter lain menolaknya': mereka benar-benar menolaknya keluar",
+   "new": [
+    [
+     17.4,
+     "dua dokter menendang kursinya keluar lewat pintu, kursi berputar sekali"
+    ],
+    [
+     17.85,
+     "daun pintu membal dan memukul kursi, ia terlempar melewati lensa"
+    ]
+   ]
+  },
+  {
+   "from": 18.4,
+   "to": 21.5,
+   "look": "kantor polisi, sejajar stoples asam",
+   "cast": [
+    "dokter",
+    "bakteri",
+    "asam",
+    "berkas"
+   ],
+   "because": "'menurut mereka bakteri pasti mati di dalam asam lambung': tersangka yang sama, stoples yang sama",
+   "new": [
+    [
+     18.6,
+     "pinset terbuka, bakteri jatuh ke asam di depan tiga wajah dokter"
+    ],
+    [
+     18.75,
+     "cipratan asam, ketiganya tersentak"
+    ],
+    [
+     19.5,
+     "bakteri menjadi cokelat dan kaku"
+    ],
+    [
+     20.0,
+     "seorang dokter menutup stoples dengan map seperti tutup peti, semua mengangguk"
+    ],
+    [
+     20.6,
+     "bakteri hijau lagi"
+    ],
+    [
+     20.85,
+     "bakteri melesat ke atas, map menampar wajah dokter"
+    ]
+   ]
+  },
+  {
+   "from": 21.5,
+   "to": 23.0,
+   "look": "laboratorium hewan, meja panjang",
+   "cast": [
+    "dia",
+    "tikus",
+    "gelas",
+    "kelinci",
+    "babi"
+   ],
+   "because": "'dia mencoba menulari'; bakteri yang selamat dari asam jatuh ke gelasnya",
+   "new": [
+    [
+     21.5,
+     "bakteri yang sama jatuh ke gelas kaldunya"
+    ],
+    [
+     22.5,
+     "ia memegang gelas di bawah hidung mereka satu per satu"
+    ]
+   ]
+  },
+  {
+   "from": 23.0,
+   "to": 25.5,
+   "look": "laboratorium hewan, dekat ke tiap hewan",
+   "cast": [
+    "tikus",
+    "kelinci",
+    "babi",
+    "dia",
+    "gelas"
+   ],
+   "because": "'tikus, lalu kelinci, bahkan anak babi'",
+   "new": [
+    [
+     23.0,
+     "tikus terjun ke dalam gelas dan minum"
+    ],
+    [
+     23.8,
+     "kelinci menendang wajahnya dengan dua kaki belakang"
+    ],
+    [
+     24.7,
+     "anak babi memasukkan moncongnya, gelas tersangkut di moncong"
+    ]
+   ]
+  },
+  {
+   "from": 25.5,
+   "to": 27.1,
+   "look": "laboratorium hewan, lebar",
+   "cast": [
+    "dia",
+    "tikus",
+    "kelinci",
+    "babi"
+   ],
+   "because": "'semuanya gagal': tidak ada yang sakit",
+   "new": [
+    [
+     25.55,
+     "ketiga hewan menari di meja, lebih bugar dari sebelumnya"
+    ],
+    [
+     26.3,
+     "dahinya jatuh ke meja di antara mereka"
+    ]
+   ]
+  },
+  {
+   "from": 27.1,
+   "to": 29.6,
+   "look": "kandang besar dengan roda hamster raksasa, jerami dan botol minum",
+   "cast": [
+    "tikus",
+    "kelinci",
+    "babi",
+    "telinga",
+    "roda",
+    "botol"
+   ],
+   "because": "'hanya tersisa satu kelinci percobaan'",
+   "new": [
+    [
+     27.15,
+     "tikus, kelinci dan anak babi lari keluar lewat pintu kandang, roda berputar kosong"
+    ],
+    [
+     27.9,
+     "dua telinga hijau muncul dari jerami"
+    ],
+    [
+     28.9,
+     "telinga itu bergerak ke roda, roda mulai berputar lagi"
+    ]
+   ]
+  },
+  {
+   "from": 29.6,
+   "to": 30.7,
+   "look": "roda hamster raksasa, lensa turun ke dia",
+   "cast": [
+    "dia",
+    "telinga",
+    "roda",
+    "botol"
+   ],
+   "because": "'yaitu dirinya sendiri': dialah kelinci percobaannya",
+   "new": [
+    [
+     29.65,
+     "ia berlenggak-lenggok seperti di panggung mode di dalam roda yang berputar, memakai telinga kelinci"
+    ]
+   ]
+  },
+  {
+   "from": 30.7,
+   "to": 32.0,
+   "look": "kandang, dekat ke botol minum yang sama",
+   "cast": [
+    "dia",
+    "telinga",
+    "roda",
+    "botol"
+   ],
+   "because": "'dia pun meneguk bakteri itu'",
+   "new": [
+    [
+     30.75,
+     "ia mengisap botol minum kelinci berisi kaldu hijau, gelembung besar naik"
+    ],
+    [
+     31.45,
+     "tegukan kedua, isi botol turun habis"
+    ]
+   ]
+  },
+  {
+   "from": 32.0,
+   "to": 33.3,
+   "look": "pintu ruang dokter, formulir izin",
+   "cast": [
+    "dia",
+    "dokter",
+    "formulir"
+   ],
+   "because": "'tanpa izin rumah sakit'",
+   "new": [
+    [
+     32.05,
+     "seorang dokter menyodorkan formulir IZIN"
+    ],
+    [
+     32.7,
+     "ia mengelap mulut hijaunya dengan formulir itu"
+    ]
+   ]
+  },
+  {
+   "from": 33.3,
+   "to": 34.8,
+   "look": "dapur rumah, formulir izin yang sama",
+   "cast": [
+    "dia",
+    "istri",
+    "formulir"
+   ],
+   "because": "'bahkan tanpa izin istrinya': formulir itu ikut terbawa pulang",
+   "new": [
+    [
+     33.4,
+     "ia mengeluarkan formulir bernoda hijau di belakang punggung istrinya"
+    ],
+    [
+     34.0,
+     "ia membuang ingus hijau ke formulir"
+    ],
+    [
+     34.4,
+     "istrinya menoleh, ia menyembunyikan formulir di belakang punggung"
+    ]
+   ]
+  },
+  {
+   "from": 34.8,
+   "to": 37.1,
+   "look": "kamar tidur, meja samping ranjang",
+   "cast": [
+    "dia",
+    "bunga"
+   ],
+   "because": "'beberapa hari kemudian napasnya berbau busuk', bantal di sebelahnya sudah kosong",
+   "new": [
+    [
+     34.85,
+     "matahari dan bulan melesat di jendela di belakang ranjang"
+    ],
+    [
+     35.95,
+     "ia menguap, napas hijau mengalir ke bunga"
+    ],
+    [
+     36.7,
+     "bunga layu dan patah"
+    ]
+   ]
+  },
+  {
+   "from": 37.1,
+   "to": 38.9,
+   "look": "pintu kamar yang terbuka sedikit",
+   "cast": [
+    "istri",
+    "ibu"
+   ],
+   "because": "'istri dan ibunya curiga'",
+   "new": [
+    [
+     37.15,
+     "kepala istrinya muncul di celah pintu dengan jepit jemuran di hidung"
+    ],
+    [
+     37.95,
+     "kepala ibunya muncul di atasnya, juga dengan jepit"
+    ],
+    [
+     38.4,
+     "keduanya menyipitkan mata ke arahnya"
+    ]
+   ]
+  },
+  {
+   "from": 38.9,
+   "to": 40.0,
+   "look": "kamar dari samping, pintu di antara mereka",
+   "cast": [
+    "dia",
+    "istri",
+    "ibu"
+   ],
+   "because": "kata 'perutnya kembung' terlihat berlebihan: mereka masih di celah pintu",
+   "new": [
+    [
+     39.0,
+     "perutnya mengembang seperti balon ke arah pintu"
+    ],
+    [
+     39.45,
+     "perut membanting pintu tepat di depan hidung mereka, dua jepit terlempar"
+    ]
+   ]
+  },
+  {
+   "from": 40.0,
+   "to": 41.6,
+   "look": "kamar pagi, deretan ember dan kalender",
+   "cast": [
+    "dia",
+    "ember",
+    "kalender"
+   ],
+   "because": "'setiap pagi dia muntah'",
+   "new": [
+    [
+     40.05,
+     "ia membungkuk di atas ember dengan perut besar"
+    ],
+    [
+     40.8,
+     "lendir hijau menyembur ke ember, ember bergoyang"
+    ]
+   ]
+  },
+  {
+   "from": 41.6,
+   "to": 42.5,
+   "look": "kamar, kalender di dinding",
+   "cast": [
+    "dia",
+    "kalender"
+   ],
+   "because": "'di hari ke-10'",
+   "new": [
+    [
+     41.65,
+     "ia menyobek lembar 9 dan mengelap mulut hijaunya dengan lembar itu, angka 10 muncul"
+    ]
+   ]
+  },
+  {
+   "from": 42.5,
+   "to": 43.7,
+   "look": "ruang operasi, dekat ke mulutnya",
+   "cast": [
+    "dia",
+    "dokter",
+    "selang",
+    "kamera"
+   ],
+   "because": "'sebuah kamera dimasukkan', sekarang dia yang menjadi pasien",
+   "new": [
+    [
+     42.5,
+     "dokter mendorong ujung selang kuning berkamera ke mulutnya"
+    ],
+    [
+     43.1,
+     "selang masuk ke mulutnya, matanya membesar"
+    ]
+   ]
+  },
+  {
+   "from": 43.7,
+   "to": 44.55,
+   "look": "di dalam tenggorokan",
+   "cast": [
+    "selang",
+    "kamera"
+   ],
+   "because": "'ke dalam perutnya'",
+   "new": [
+    [
+     43.75,
+     "ujung selang meluncur turun di tenggorokan"
+    ]
+   ]
+  },
+  {
+   "from": 44.55,
+   "to": 45.7,
+   "look": "ruang operasi, tiga wajah dokter",
+   "cast": [
+    "dokter"
+   ],
+   "because": "'dan ternyata lambungnya'",
+   "new": [
+    [
+     44.6,
+     "cahaya layar menerangi wajah mereka, mata membesar"
+    ],
+    [
+     45.2,
+     "mulut ketiganya terbuka satu per satu"
+    ]
+   ]
+  },
+  {
+   "from": 45.7,
+   "to": 46.4,
+   "look": "layar bundar: lambung merah",
+   "cast": [
+    "luka"
+   ],
+   "because": "kata 'meradang' terlihat di layar",
+   "new": [
+    [
+     45.75,
+     "luka merah tua merekah di dinding lambung"
+    ]
+   ]
+  },
+  {
+   "from": 46.4,
+   "to": 48.1,
+   "look": "layar monitor dan perutnya",
+   "cast": [
+    "dia",
+    "dokter",
+    "bakteri",
+    "selang",
+    "monitor"
+   ],
+   "because": "'bakteri itu ada di mana-mana'",
+   "new": [
+    [
+     46.45,
+     "bakteri pertama merayap di layar"
+    ],
+    [
+     47.2,
+     "ratusan bakteri memenuhi layar, para dokter mundur"
+    ]
+   ]
+  },
+  {
+   "from": 48.1,
+   "to": 49.3,
+   "look": "ruang kuliah lagi, para dokter di bangku",
+   "cast": [
+    "dia",
+    "dokter",
+    "kertas",
+    "gelas"
+   ],
+   "because": "'artinya dia benar': balasan untuk hujan kertas",
+   "new": [
+    [
+     48.1,
+     "para dokter memasukkan bola kertas mereka sendiri ke mulut"
+    ],
+    [
+     48.75,
+     "pipi mereka menggembung oleh kertas, ia mengangkat gelas berisi air dari mimbar"
+    ]
+   ]
+  },
+  {
+   "from": 49.3,
+   "to": 51.1,
+   "look": "ruang kuliah, dekat ke dia di mimbar",
+   "cast": [
+    "dia",
+    "pil",
+    "bakteri",
+    "gelas",
+    "kertas"
+   ],
+   "because": "'minum antibiotik lalu sembuh'",
+   "new": [
+    [
+     49.35,
+     "ia melempar dua pil ke mulut dan minum air"
+    ],
+    [
+     49.95,
+     "lubang di perutnya: pil menghancurkan bakteri"
+    ],
+    [
+     50.7,
+     "perutnya mengempis dengan sentakan, bola kertas di mimbar beterbangan"
+    ]
+   ]
+  },
+  {
+   "from": 51.1,
+   "to": 52.8,
+   "look": "panggung Nobel, sorot lampu",
+   "cast": [
+    "dia",
+    "janggut"
+   ],
+   "because": "'21 tahun kemudian'",
+   "new": [
+    [
+     51.15,
+     "ia berlenggak-lenggok ke panggung dengan janggut putih sampai lutut"
+    ],
+    [
+     52.0,
+     "ia melempar janggut ke bahu seperti syal"
+    ]
+   ]
+  },
+  {
+   "from": 52.8,
+   "to": 54.8,
+   "look": "panggung Nobel, dekat ke wajahnya",
+   "cast": [
+    "dia",
+    "janggut",
+    "penyaji",
+    "medali"
+   ],
+   "because": "'akhirnya menerima hadiah Nobel'",
+   "new": [
+    [
+     52.85,
+     "penyaji mengalungkan pita di kepalanya"
+    ],
+    [
+     53.6,
+     "medali jatuh berdentum di dadanya"
+    ],
+    [
+     54.3,
+     "ia mengangkat medali dan menghunusnya ke arah lensa"
+    ]
+   ],
+   "into_0": "medali emas menutup lensa, di belakangnya sudah gambar pertama: ujung selang di bibir dokter, ujung lain di perut"
+  }
+ ]
+}

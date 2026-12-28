@@ -1,0 +1,8 @@
+node_modules
+__pycache__/
+*.pyc
+# bahan unduhan (tools/get_assets.sh) dan hasil render sementara
+assets
+**/out/*
+!bakteri-lambung/out/dokter_minum_bakteri_final.mp4
+!bakteri-indo/out/dokter_bakteri_INDO.mp4

@@ -1,0 +1,1331 @@
+{
+ "film": "the doctor who drank bacteria",
+ "question": "what happens to a doctor who drinks the bacteria of his patient, and was he right?",
+ "answer_at": 47.16,
+ "lens": [
+  [
+   0,
+   "hose, belly, his face"
+  ],
+  [
+   0.95,
+   "the slime at the hose"
+  ],
+  [
+   2.66,
+   "the green sock on the hose"
+  ],
+  [
+   4.0,
+   "the glass on the chest"
+  ],
+  [
+   5.83,
+   "the glass at his lips, then its white bottom"
+  ],
+  [
+   6.93,
+   "three faces over the rim"
+  ],
+  [
+   7.73,
+   "the palm on his forehead, the thermometer"
+  ],
+  [
+   9.08,
+   "the hip that knocks him away"
+  ],
+  [
+   10.5,
+   "the sore in the belly"
+  ],
+  [
+   11.68,
+   "files on his arms"
+  ],
+  [
+   12.46,
+   "acid out of his belly, the hole in the desk"
+  ],
+  [
+   13.34,
+   "him, strutting, post and sign"
+  ],
+  [
+   14.84,
+   "the tail in the sore"
+  ],
+  [
+   15.72,
+   "the bacterium that stretches, then the cheek"
+  ],
+  [
+   16.64,
+   "the chief, then the shove"
+  ],
+  [
+   17.62,
+   "him, sliding to the lens"
+  ],
+  [
+   18.5,
+   "three heads in the door"
+  ],
+  [
+   19.3,
+   "the bacterium in the acid"
+  ],
+  [
+   20.08,
+   "the eaten tweezers, then the bacterium on the rim"
+  ],
+  [
+   21.04,
+   "glass and animals, then the mouse in the glass"
+  ],
+  [
+   22.74,
+   "the rabbit's feet in his face"
+  ],
+  [
+   23.5,
+   "the piglet with the glass on its snout, it dances on with it, then his forehead"
+  ],
+  [
+   25.28,
+   "the animals that march out"
+  ],
+  [
+   26.86,
+   "the hands that pull the ears"
+  ],
+  [
+   27.96,
+   "his face behind the bars, then the glass at his mouth"
+  ],
+  [
+   29.44,
+   "the torch beam, then him"
+  ],
+  [
+   31.04,
+   "the fridge door, then the wife"
+  ],
+  [
+   32.06,
+   "the bed and the racing sun"
+  ],
+  [
+   32.96,
+   "breath and flower"
+  ],
+  [
+   34.32,
+   "the wife's face"
+  ],
+  [
+   35.1,
+   "the three at the table"
+  ],
+  [
+   36.44,
+   "the table, then the belly"
+  ],
+  [
+   38.24,
+   "the buckets, then the stream"
+  ],
+  [
+   40.06,
+   "him on the table, the 10"
+  ],
+  [
+   40.9,
+   "the camera, then his mouth"
+  ],
+  [
+   41.72,
+   "the light in the throat"
+  ],
+  [
+   42.48,
+   "three profiles"
+  ],
+  [
+   43.68,
+   "the red wall"
+  ],
+  [
+   44.44,
+   "the monitor"
+  ],
+  [
+   46.3,
+   "him, then the bowing doctors"
+  ],
+  [
+   47.58,
+   "pills, mouth, the hole in the belly until it is flat"
+  ],
+  [
+   49.28,
+   "him with the beard"
+  ],
+  [
+   50.34,
+   "the medal, until it is the whole picture, then the operating room"
+  ]
+ ],
+ "cast": {
+  "him": {
+   "from": 0,
+   "by": "start: he is the doctor of the first sentence"
+  },
+  "patient": {
+   "from": 0,
+   "by": "start: the first sentence is about his patient"
+  },
+  "hose": {
+   "from": 0,
+   "by": "start: the first sentence names the tube in the stomach"
+  },
+  "bacteria": {
+   "from": 0,
+   "by": "start: they sit in the belly he pushes the hose into"
+  },
+  "glass": {
+   "from": 4.0,
+   "by": "event: 4.0 he puts it down to mix the broth"
+  },
+  "doctors": {
+   "from": 6.95,
+   "by": "event: 6.95 the ones who do not believe him look into the glass"
+  },
+  "sign": {
+   "from": 13.34,
+   "by": "word: Australian"
+  },
+  "files": {
+   "from": 11.68,
+   "by": "word: stress"
+  },
+  "sore": {
+   "from": 10.87,
+   "by": "event: 10.87 the ulcer the words name"
+  },
+  "acid": {
+   "from": 9.1,
+   "by": "event: 9.1 the jar stands on the instrument table of the doctors who believe in it"
+  },
+  "mouse": {
+   "from": 21.04,
+   "by": "event: 21.04 he looks for somebody who gets ill"
+  },
+  "rabbit": {
+   "from": 21.04,
+   "by": "event: 21.04 he looks for somebody who gets ill"
+  },
+  "piglet": {
+   "from": 21.04,
+   "by": "event: 21.04 he looks for somebody who gets ill"
+  },
+  "cages": {
+   "from": 25.28,
+   "by": "event: 25.28 the animals leave them"
+  },
+  "wife": {
+   "from": 31.48,
+   "by": "event: 31.48 he is at home, behind the fridge door she waits"
+  },
+  "flower": {
+   "from": 32.96,
+   "by": "event: 33.0 it stands beside the bed and gets the breath"
+  },
+  "mother": {
+   "from": 35.1,
+   "by": "word: mother"
+  },
+  "buckets": {
+   "from": 38.3,
+   "by": "event: 38.3 one for each morning"
+  },
+  "monitor": {
+   "from": 42.48,
+   "by": "event: 42.5 it shows what the camera sees"
+  },
+  "pills": {
+   "from": 47.64,
+   "by": "word: antibiotics"
+  },
+  "beard": {
+   "from": 49.28,
+   "by": "event: 49.28 21 years have passed"
+  },
+  "presenter": {
+   "from": 50.82,
+   "by": "event: 50.82 somebody has to hand over the prize"
+  },
+  "medal": {
+   "from": 50.82,
+   "by": "event: 50.82 the prize"
+  }
+ },
+ "shots": [
+  {
+   "from": 0,
+   "to": 2.66,
+   "look": "operating room, over the patient: doctor, belly, hose",
+   "cast": [
+    "him",
+    "patient",
+    "hose",
+    "bacteria"
+   ],
+   "because": "first sentence at its peak: the doctor pushes a tube into his patient's stomach",
+   "new": [
+    [
+     0.0,
+     "he pushes a yellow garden hose into the torn belly of the sleeping patient, one hand flat on the man's chest"
+    ],
+    [
+     0.92,
+     "second thrust, green slime squirts up round the hose"
+    ],
+    [
+     1.8,
+     "he drills deeper, the slime rises over the edge"
+    ]
+   ]
+  },
+  {
+   "from": 2.66,
+   "to": 4.0,
+   "look": "operating room, low, the hose against the lamp",
+   "cast": [
+    "him",
+    "patient",
+    "hose",
+    "bacteria"
+   ],
+   "because": "the words 'to collect bacteria': he pulls out what sticks to the hose",
+   "new": [
+    [
+     2.66,
+     "he pulls, a long green sock of bacteria stretches out of the belly"
+    ],
+    [
+     3.3,
+     "the sock tears off and hangs on the hose, flagella wriggle"
+    ]
+   ]
+  },
+  {
+   "from": 4.0,
+   "to": 5.83,
+   "look": "operating room, close on the glass on the patient's chest",
+   "cast": [
+    "him",
+    "patient",
+    "hose",
+    "bacteria",
+    "glass"
+   ],
+   "because": "the words 'then mixed them into a glass of broth'",
+   "new": [
+    [
+     4.0,
+     "he puts a glass of clear broth with carrot slices on the sleeping man's chest"
+    ],
+    [
+     4.47,
+     "the lump falls into the broth, green drops fly"
+    ],
+    [
+     5.0,
+     "he stirs with the hose, the broth turns green"
+    ]
+   ]
+  },
+  {
+   "from": 5.83,
+   "to": 6.93,
+   "look": "operating room, over the sleeping patient, him with the glass, then into the glass",
+   "cast": [
+    "him",
+    "patient",
+    "hose",
+    "glass",
+    "bacteria"
+   ],
+   "because": "the words 'for him to drink', the end of the hook: he drinks it himself; on 'drink' the lens dives through the bottom of the tipped glass, the epic transition without a cut that is seen",
+   "new": [
+    [
+     5.83,
+     "he takes the full green glass off the patient's chest"
+    ],
+    [
+     6.2,
+     "he tips the glass up at his lips and gulps the green broth down"
+    ],
+    [
+     6.5,
+     "the lens flies at the tipped glass"
+    ],
+    [
+     6.85,
+     "the white bottom, then the green swallows the picture"
+    ]
+   ]
+  },
+  {
+   "from": 6.93,
+   "to": 7.73,
+   "look": "from inside the green glass, looking up at its rim, the ceiling of the operating room above",
+   "cast": [
+    "doctors",
+    "glass",
+    "bacteria"
+   ],
+   "because": "'he did this because': the lens is in the glass, those who do not believe him look into it",
+   "new": [
+    [
+     6.95,
+     "the first doctor's face pushes over the rim"
+    ],
+    [
+     7.15,
+     "the second and the third push in from the sides"
+    ],
+    [
+     7.27,
+     "their heads knock together"
+    ]
+   ]
+  },
+  {
+   "from": 7.73,
+   "to": 9.08,
+   "look": "operating room, from the front, the four of them behind the patient",
+   "cast": [
+    "him",
+    "doctors",
+    "patient",
+    "glass"
+   ],
+   "because": "'nobody believed him': they think he is ill in the head, so they examine him and not the glass",
+   "new": [
+    [
+     7.8,
+     "the chief lays his palm on his forehead"
+    ],
+    [
+     7.95,
+     "the chief shakes his head"
+    ],
+    [
+     8.4,
+     "another doctor pushes a thermometer between his lips"
+    ],
+    [
+     8.75,
+     "he turns his eyes to the chief, the thermometer wags between his lips, the full glass still in his hand"
+    ]
+   ]
+  },
+  {
+   "from": 9.08,
+   "to": 10.5,
+   "look": "operating room, wide, low, from the foot end of the table",
+   "cast": [
+    "doctors",
+    "him",
+    "glass",
+    "patient",
+    "acid"
+   ],
+   "because": "'back then, most doctors believed': the same four, nobody believed him, so they push him aside and take his patient over",
+   "new": [
+    [
+     9.1,
+     "the chief shoulders him step by step to the left, the other two stand behind them"
+    ],
+    [
+     9.73,
+     "the chief's hip knocks him out of the picture, the glass goes last, upright, the table jerks, the tongue flaps"
+    ],
+    [
+     10.0,
+     "the three bend over the open belly"
+    ]
+   ]
+  },
+  {
+   "from": 10.5,
+   "to": 11.68,
+   "look": "operating room, close from above on the open belly",
+   "cast": [
+    "doctors",
+    "patient",
+    "sore"
+   ],
+   "because": "'stomach ulcers were caused': the thing the words name, on the man we know",
+   "new": [
+    [
+     10.5,
+     "three index fingers come in from three sides"
+    ],
+    [
+     10.87,
+     "a fat red sore pops up between them, the stomach wobbles, the fingers jump back"
+    ]
+   ]
+  },
+  {
+   "from": 11.68,
+   "to": 12.46,
+   "look": "office at night, desk lamp",
+   "cast": [
+    "patient",
+    "files"
+   ],
+   "because": "the word 'stress': the first cause they believe in, shown on the same patient before his operation",
+   "new": [
+    [
+     11.86,
+     "a tower of files crashes on his forearms and nails them to the desk, papers fly"
+    ],
+    [
+     12.1,
+     "he pulls and cannot get away"
+    ]
+   ]
+  },
+  {
+   "from": 12.46,
+   "to": 13.34,
+   "look": "office at night, close on his belly",
+   "cast": [
+    "patient",
+    "acid",
+    "sore",
+    "files"
+   ],
+   "because": "'stomach acid': the second cause they believe in",
+   "new": [
+    [
+     12.46,
+     "a round hole opens in his shirt, behind it the stomach with the sore"
+    ],
+    [
+     12.8,
+     "yellow acid slops over the rim of the hole on to the desk"
+    ],
+    [
+     13.0,
+     "it eats a round hole with a dark edge through the wood"
+    ]
+   ]
+  },
+  {
+   "from": 13.34,
+   "to": 14.84,
+   "look": "red Australian road in front of the hospital, daylight",
+   "cast": [
+    "him",
+    "glass",
+    "sign"
+   ],
+   "because": "'but this Australian doctor believed': the one who disagrees comes from here",
+   "new": [
+    [
+     13.34,
+     "he struts towards us, one hand on the hip, beside him a bare post"
+    ],
+    [
+     13.63,
+     "his hip hits the post, the lens jerks back, the kangaroo plate spins into the picture"
+    ],
+    [
+     14.5,
+     "he thrusts the glass at the lens, the bacteria swarm in it"
+    ]
+   ]
+  },
+  {
+   "from": 14.84,
+   "to": 15.72,
+   "look": "operating room, close from above on the open belly",
+   "cast": [
+    "patient",
+    "sore",
+    "bacteria",
+    "him",
+    "glass"
+   ],
+   "because": "'bacteria were': he shows it where the sore is",
+   "new": [
+    [
+     14.84,
+     "a green tail sticks out of the red sore and wriggles"
+    ],
+    [
+     15.2,
+     "his thumb and index finger grab the tail"
+    ]
+   ]
+  },
+  {
+   "from": 15.72,
+   "to": 16.64,
+   "look": "operating room, from the side along the patient",
+   "cast": [
+    "him",
+    "doctors",
+    "patient",
+    "sore",
+    "bacteria",
+    "glass"
+   ],
+   "because": "'the real cause': he pulls it out and the sore is gone, that is the proof",
+   "new": [
+    [
+     15.75,
+     "the bacterium stretches out of the sore like chewing gum"
+    ],
+    [
+     16.07,
+     "it comes free and slaps on to the chief's cheek, the sore goes flat"
+    ]
+   ]
+  },
+  {
+   "from": 16.64,
+   "to": 17.62,
+   "look": "operating room, wide from the front",
+   "cast": [
+    "doctors",
+    "him",
+    "patient",
+    "glass",
+    "bacteria"
+   ],
+   "because": "'other doctors rejected': the slap is the reason for the shove",
+   "new": [
+    [
+     16.64,
+     "the chief glares with the green thing on his cheek, the other two lean away from it"
+    ],
+    [
+     16.9,
+     "he draws both arms back"
+    ],
+    [
+     17.13,
+     "he shoves him in the chest, he flies out of the picture, the glass upright"
+    ]
+   ]
+  },
+  {
+   "from": 17.62,
+   "to": 18.5,
+   "look": "hospital corridor, low, the door of the operating room",
+   "cast": [
+    "him",
+    "glass",
+    "doctors"
+   ],
+   "because": "'his idea because': idea and doctor are thrown out",
+   "new": [
+    [
+     17.62,
+     "he flies out of the open door, flat like a board"
+    ],
+    [
+     18.0,
+     "he slides on his belly up to the lens, the glass upright in his hand, not a drop spilled"
+    ]
+   ]
+  },
+  {
+   "from": 18.5,
+   "to": 19.3,
+   "look": "hospital corridor, the door frame",
+   "cast": [
+    "doctors",
+    "bacteria"
+   ],
+   "because": "'they thought': those who threw him out",
+   "new": [
+    [
+     18.5,
+     "three heads pop out of the door one above the other, the bacterium still on the chief's cheek"
+    ]
+   ]
+  },
+  {
+   "from": 19.3,
+   "to": 20.08,
+   "look": "operating room, close on the jar of acid, the chief behind it",
+   "cast": [
+    "doctors",
+    "acid",
+    "bacteria"
+   ],
+   "because": "'couldn't survive': he tests it with the bacterium from his cheek",
+   "new": [
+    [
+     19.34,
+     "he dips it into the yellow acid with long steel tweezers"
+    ],
+    [
+     19.7,
+     "it hisses, the bacterium turns grey"
+    ]
+   ]
+  },
+  {
+   "from": 20.08,
+   "to": 21.04,
+   "look": "operating room, the jar, a little closer, the chief behind it",
+   "cast": [
+    "doctors",
+    "acid",
+    "bacteria"
+   ],
+   "because": "'stomach acid': the acid that ate the desk eats steel, but not the bacterium",
+   "new": [
+    [
+     20.1,
+     "he pulls the tweezers out, their lower half is eaten away, the stump smokes, he grins at it"
+    ],
+    [
+     20.47,
+     "in front of him the bacterium turns green again and climbs over the rim, his grin drops"
+    ]
+   ]
+  },
+  {
+   "from": 21.04,
+   "to": 22.16,
+   "look": "animal lab, wide, three animals on the table",
+   "cast": [
+    "him",
+    "glass",
+    "mouse",
+    "rabbit",
+    "piglet"
+   ],
+   "because": "'so he tried infecting': nobody believes him, so he needs somebody who gets ill from it",
+   "new": [
+    [
+     21.04,
+     "he swings the glass over the heads of a mouse, a rabbit and a piglet"
+    ],
+    [
+     21.37,
+     "he bangs it on the table, all three animals hop into the air"
+    ],
+    [
+     21.75,
+     "the mouse runs to the glass"
+    ]
+   ]
+  },
+  {
+   "from": 22.16,
+   "to": 22.74,
+   "look": "animal lab, from the side through the glass",
+   "cast": [
+    "mouse",
+    "glass"
+   ],
+   "because": "the word 'mice'",
+   "new": [
+    [
+     22.2,
+     "the mouse dives in head first, only tail and hind feet stick out"
+    ]
+   ]
+  },
+  {
+   "from": 22.74,
+   "to": 23.5,
+   "look": "animal lab, along the table, his ear at the rabbit",
+   "cast": [
+    "him",
+    "rabbit",
+    "glass"
+   ],
+   "because": "the word 'rabbits': he listens whether it gets ill",
+   "new": [
+    [
+     22.75,
+     "his ear lies at the flank of the drinking rabbit"
+    ],
+    [
+     22.93,
+     "both hind feet land in his face, he goes over backwards"
+    ]
+   ]
+  },
+  {
+   "from": 23.5,
+   "to": 24.16,
+   "look": "animal lab, from the front, the glass comes close to the lens",
+   "cast": [
+    "piglet",
+    "glass"
+   ],
+   "because": "the word 'piglets'",
+   "new": [
+    [
+     23.5,
+     "the piglet pushes its whole snout in"
+    ],
+    [
+     23.8,
+     "it lifts its head, the glass stays stuck on the snout"
+    ]
+   ]
+  },
+  {
+   "from": 24.16,
+   "to": 25.28,
+   "look": "animal lab, wide, three animals dance on the table",
+   "cast": [
+    "him",
+    "mouse",
+    "rabbit",
+    "piglet"
+   ],
+   "because": "'but none of them worked': nobody gets ill, they feel better than before",
+   "new": [
+    [
+     24.2,
+     "all three hop in step, fit as never before, the piglet with the glass still on its snout"
+    ],
+    [
+     24.84,
+     "his forehead drops on the table between them"
+    ]
+   ]
+  },
+  {
+   "from": 25.28,
+   "to": 26.86,
+   "look": "animal room, along the open cages",
+   "cast": [
+    "mouse",
+    "rabbit",
+    "piglet",
+    "cages",
+    "him"
+   ],
+   "because": "'eventually, he had only one': they are healthy, so they leave, one after the other",
+   "new": [
+    [
+     25.28,
+     "the mouse marches past the lens, its backside swinging in his runway step"
+    ],
+    [
+     25.66,
+     "the rabbit marches after it"
+    ],
+    [
+     26.08,
+     "the piglet marches after it, the lens glides against them to the last cage"
+    ],
+    [
+     26.48,
+     "the straw in the last cage moves, two tips of green cloth peep out"
+    ]
+   ]
+  },
+  {
+   "from": 26.86,
+   "to": 27.96,
+   "look": "animal room, the big open cage",
+   "cast": [
+    "him",
+    "cages"
+   ],
+   "because": "'test subject left': the last one makes itself ears",
+   "new": [
+    [
+     26.9,
+     "two hands rise from the straw and pull two ears out of the green cloth of a surgical cap"
+    ],
+    [
+     27.43,
+     "they twitch them, straw falls off"
+    ]
+   ]
+  },
+  {
+   "from": 27.96,
+   "to": 28.72,
+   "look": "animal room, close, a face behind bars",
+   "cast": [
+    "him",
+    "glass",
+    "cages"
+   ],
+   "because": "'himself': the cap with the pulled ears is his",
+   "new": [
+    [
+     27.98,
+     "his flat face comes up between the two hands"
+    ],
+    [
+     28.3,
+     "he lets go, one ear of cloth flops over"
+    ]
+   ]
+  },
+  {
+   "from": 28.72,
+   "to": 29.44,
+   "look": "in the cage, close from below, glass and mouth",
+   "cast": [
+    "him",
+    "glass",
+    "bacteria"
+   ],
+   "because": "'drank the bacteria'",
+   "new": [
+    [
+     28.72,
+     "he tips the green glass up behind the bars"
+    ],
+    [
+     29.08,
+     "a thick lump of bacteria slides down the glass into his mouth"
+    ]
+   ]
+  },
+  {
+   "from": 29.44,
+   "to": 31.04,
+   "look": "dark animal room, a torch beam from the door",
+   "cast": [
+    "him",
+    "glass",
+    "doctors",
+    "cages"
+   ],
+   "because": "'without telling the hospital': the hospital comes to look and finds only a rabbit",
+   "new": [
+    [
+     29.44,
+     "the chief doctor's torch runs over the empty cages"
+    ],
+    [
+     29.87,
+     "it hits him, his hands pull the cap into ears again, he freezes"
+    ],
+    [
+     30.34,
+     "he nibbles a carrot slice from the broth, eyes on the lens"
+    ],
+    [
+     30.73,
+     "one ear flops, the beam moves on"
+    ]
+   ]
+  },
+  {
+   "from": 31.04,
+   "to": 32.06,
+   "look": "kitchen at home in the evening, the fridge door",
+   "cast": [
+    "him",
+    "glass",
+    "wife",
+    "bacteria"
+   ],
+   "because": "'or even his wife': she must not know either",
+   "new": [
+    [
+     31.04,
+     "he empties the glass behind the open fridge door and puts it inside"
+    ],
+    [
+     31.48,
+     "he pushes the door shut with his hip, his wife stands behind it, arms on her hips"
+    ],
+    [
+     31.75,
+     "the tail of one bacterium hangs from the corner of his mouth, he sucks it in like a noodle"
+    ]
+   ]
+  },
+  {
+   "from": 32.06,
+   "to": 32.96,
+   "look": "bedroom, wide, the bed under the window",
+   "cast": [
+    "him",
+    "wife"
+   ],
+   "because": "'a few days later': the nights go by",
+   "new": [
+    [
+     32.06,
+     "the sun races across the bed, both turn over"
+    ],
+    [
+     32.5,
+     "it races across a second time, they turn back"
+    ]
+   ]
+  },
+  {
+   "from": 32.96,
+   "to": 34.32,
+   "look": "bedroom, close, his mouth and a flower",
+   "cast": [
+    "him",
+    "flower"
+   ],
+   "because": "'his breath smelled so bad': so bad that it kills a flower",
+   "new": [
+    [
+     33.0,
+     "he yawns, green breath rolls out over the pillow"
+    ],
+    [
+     33.7,
+     "the flower on the bedside table goes limp and drops its petals"
+    ]
+   ]
+  },
+  {
+   "from": 34.32,
+   "to": 35.1,
+   "look": "bedroom, close on his wife",
+   "cast": [
+    "wife",
+    "him"
+   ],
+   "because": "the words 'his wife': she lies in front of that mouth",
+   "new": [
+    [
+     34.36,
+     "the breath blows her hair back, her eyes tear open"
+    ]
+   ]
+  },
+  {
+   "from": 35.1,
+   "to": 36.44,
+   "look": "kitchen by daylight, the breakfast table from the front",
+   "cast": [
+    "him",
+    "wife",
+    "mother"
+   ],
+   "because": "'mother became suspicious': the mother has come for breakfast and smells it too",
+   "new": [
+    [
+     35.12,
+     "mother left and wife right push clothes pegs on their noses, he sits stiff between them"
+    ],
+    [
+     35.6,
+     "both lean in slowly and narrow their eyes at the same time"
+    ]
+   ]
+  },
+  {
+   "from": 36.44,
+   "to": 38.24,
+   "look": "kitchen by daylight, the breakfast table from the side, wide",
+   "cast": [
+    "him",
+    "wife",
+    "mother"
+   ],
+   "because": "'his stomach started swelling': the bacteria work in there",
+   "new": [
+    [
+     36.44,
+     "the table bumps from below, the cups jump"
+    ],
+    [
+     36.92,
+     "his belly lifts the table off the floor"
+    ],
+    [
+     37.5,
+     "the table tips, the breakfast slides into the laps of mother and wife, the ball of his belly stands between them"
+    ]
+   ]
+  },
+  {
+   "from": 38.24,
+   "to": 40.06,
+   "look": "bedroom in the morning sun, buckets",
+   "cast": [
+    "him",
+    "wife",
+    "buckets"
+   ],
+   "because": "'throwing up every morning': a full bucket for every morning that has passed",
+   "new": [
+    [
+     38.3,
+     "he shoots up in bed between three full green buckets"
+    ],
+    [
+     38.7,
+     "a green stream shoots out of his mouth into the fourth bucket"
+    ],
+    [
+     39.5,
+     "the bucket runs over his wife's slippers"
+    ]
+   ]
+  },
+  {
+   "from": 40.06,
+   "to": 40.9,
+   "look": "operating room again, from above, he on the table",
+   "cast": [
+    "him",
+    "doctors"
+   ],
+   "because": "'on the 10th day': the same table as in the opening, now he lies on it",
+   "new": [
+    [
+     40.08,
+     "the operating lamp bangs on above him, a day calendar jumps to 10"
+    ]
+   ]
+  },
+  {
+   "from": 40.9,
+   "to": 41.72,
+   "look": "operating room, close on his open mouth",
+   "cast": [
+    "him",
+    "hose",
+    "doctors"
+   ],
+   "because": "'doctors put a camera': his own yellow hose, a small camera taped to its end",
+   "new": [
+    [
+     40.92,
+     "a doctor pushes the yellow hose with a small shining camera at its end past our lens"
+    ],
+    [
+     41.44,
+     "it dives into his wide open mouth, his eyes follow it"
+    ]
+   ]
+  },
+  {
+   "from": 41.72,
+   "to": 42.48,
+   "look": "down the throat, flight behind the camera light",
+   "cast": [
+    "hose"
+   ],
+   "because": "'into his stomach': we ride along with the camera",
+   "new": [
+    [
+     41.74,
+     "pink rings race past the light"
+    ]
+   ]
+  },
+  {
+   "from": 42.48,
+   "to": 43.68,
+   "look": "operating room, from the side, three profiles one behind the other",
+   "cast": [
+    "doctors",
+    "him",
+    "monitor",
+    "hose"
+   ],
+   "because": "'and found that it was': now those who laughed look at the picture",
+   "new": [
+    [
+     42.5,
+     "three doctors lean in one behind the other, the light of the monitor on their faces"
+    ],
+    [
+     43.3,
+     "their jaws drop at the same time"
+    ]
+   ]
+  },
+  {
+   "from": 43.68,
+   "to": 44.44,
+   "look": "inside his stomach, round camera picture, red and swollen",
+   "cast": [
+    "sore"
+   ],
+   "because": "the word 'inflamed': what they see",
+   "new": [
+    [
+     43.7,
+     "the red wall swells and throbs, a sore breaks open"
+    ]
+   ]
+  },
+  {
+   "from": 44.44,
+   "to": 46.3,
+   "look": "operating room, over the shoulders of the doctors, the monitor large",
+   "cast": [
+    "doctors",
+    "him",
+    "monitor",
+    "hose",
+    "bacteria",
+    "sore"
+   ],
+   "because": "'bacteria spreading all over it': what he has said all the time, on their own screen",
+   "new": [
+    [
+     44.46,
+     "on the monitor a green bacterium crawls out of the sore"
+    ],
+    [
+     44.92,
+     "the wall in the round picture fills with crawling bacteria"
+    ],
+    [
+     45.7,
+     "one slaps on to the camera glass, the three jump back"
+    ]
+   ]
+  },
+  {
+   "from": 46.3,
+   "to": 47.58,
+   "look": "operating room, wide, he sits, they bow",
+   "cast": [
+    "him",
+    "hose",
+    "doctors"
+   ],
+   "because": "'this proved he was right': the picture has proved it",
+   "new": [
+    [
+     46.32,
+     "he shoots up from the table, hose still in his mouth, and points at them"
+    ],
+    [
+     47.16,
+     "the three doctors bow down to the floor"
+    ]
+   ]
+  },
+  {
+   "from": 47.58,
+   "to": 48.3,
+   "look": "operating room, close, his face and the ball of his belly",
+   "cast": [
+    "him",
+    "pills",
+    "bacteria"
+   ],
+   "because": "'he took antibiotics': against the bacteria he drank",
+   "new": [
+    [
+     47.64,
+     "two white pills fly into his mouth"
+    ],
+    [
+     47.82,
+     "a round hole opens in the ball of his belly, the pills drop among the bacteria"
+    ]
+   ]
+  },
+  {
+   "from": 48.3,
+   "to": 49.28,
+   "look": "operating room, closer, the hole in his belly, then the flat belly",
+   "cast": [
+    "him",
+    "bacteria",
+    "pills"
+   ],
+   "because": "'and recovered': the pills work",
+   "new": [
+    [
+     48.3,
+     "the bacteria in the hole turn grey one after the other"
+    ],
+    [
+     48.72,
+     "his ball of a belly snaps flat, the hole is gone"
+    ]
+   ]
+  },
+  {
+   "from": 49.28,
+   "to": 50.34,
+   "look": "stage with a red curtain, spotlight",
+   "cast": [
+    "him",
+    "beard"
+   ],
+   "because": "'21 years later': the same man, the same gown, much older",
+   "new": [
+    [
+     49.28,
+     "he struts out of the curtain with a white beard down to his knees, one hand on the hip"
+    ],
+    [
+     49.84,
+     "he throws the beard over his shoulder like a scarf without stopping"
+    ]
+   ]
+  },
+  {
+   "from": 50.34,
+   "to": 51.28,
+   "look": "stage, close on his chest and face",
+   "cast": [
+    "him",
+    "beard",
+    "presenter",
+    "medal"
+   ],
+   "because": "'he finally won'",
+   "new": [
+    [
+     50.82,
+     "a man in a suit hangs a gold medal round his neck, it pulls his head down"
+    ]
+   ]
+  },
+  {
+   "from": 51.28,
+   "to": 52.0,
+   "look": "gold medal in front of the lens, then the operating room",
+   "cast": [
+    "medal",
+    "him",
+    "patient",
+    "hose"
+   ],
+   "because": "the words 'Nobel Prize': the medal swings across the lens and behind it the story begins again",
+   "new": [
+    [
+     51.3,
+     "the medal swings into the lens until all is gold"
+    ],
+    [
+     51.7,
+     "it swings away, he pushes the hose into the patient again"
+    ]
+   ],
+   "into_0": "the gold medal covers the lens (51.5-51.7); when it swings out of the picture he stands over the patient in the pose, the light and the camera of frame 0, the hose just above the belly, so that the first thrust of frame 0 is the next picture"
+  }
+ ]
+}
