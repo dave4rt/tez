@@ -31,7 +31,8 @@ def narasi():   # his rule of 28 Dec 2026: feedback on the words before anything
     if w[0] == "pakai" or w[:2] == ["tanpa", "vo"]: return
     if w[0] == "ganti": return "the user wants to change the narration: wait for the new recording, voice.py, agent narator, stage masukan, then his answer into " + p
     return f"the words are not decided: agent narator (stage masukan, or stage tulis for a script of ours), send it to the user, write the answer into {p} (first line: pakai, ganti or tanpa vo)"
-# the draft has TWO rounds, never more (user's rule, 28 Dec 2026): draft 1 = the director alone; draft 2 = the director (sutradara_cek2.md) and the ten viewers AT THE SAME TIME; then the director joins his orders and the viewers' reasons in ONE list (sutradara_gabungan.md), one revision, and the film goes to the user
+# ONE round (user's rule, 29 Dec 2026, replaces the two rounds below): draft 1 -> the ten viewers -> the director reads their reasons, looks at the sheets himself and writes ONE list (sutradara_gabungan.md) -> one revision -> the film goes to the user. The draft itself is sent to the user too.
+# before that: the draft had two rounds (user's rule, 28 Dec 2026): draft 1 = the director alone; draft 2 = the director (sutradara_cek2.md) and the ten viewers AT THE SAME TIME; then the director joins his orders and the viewers' reasons in ONE list (sutradara_gabungan.md), one revision, and the film goes to the user
 def cek(film=None):
     v, orders = putusan("cek"); s = f"{OUT}/sutradara_cek.md"
     if not v: return "the director has not looked for errors in draft 1: alur.py lembar draft.mp4, then agent sutradara, stage cek"
@@ -41,12 +42,11 @@ def cek(film=None):
         if v == "ULANG" and t(film) < t(s): return f"{film} is older than the director's orders: render draft 2 first"
 def hasil():   # the director, nobody else, turns the viewers' reasons into orders and joins them with his own (user's rule, 28 Dec 2026)
     p = f"{OUT}/putusan_film.json"; s = f"{OUT}/sutradara_gabungan.md"; v, orders = putusan("gabungan")
-    if not os.path.exists(p): return "draft 2 has not been before the ten viewers: retensi.py film ..., together with agent sutradara, stage cek, second round"
-    if putusan("cek")[0] == "ULANG" and not putusan("cek2")[0]: return "the second look of the director is missing: agent sutradara, stage cek, second round -> out/uji/sutradara_cek2.md"
-    if not v or t(s) < max(t(p), t(f"{OUT}/sutradara_cek2.md")): return f"the director has not weighed the viewers' reasons: the same agent sutradara, stage gabungan, reads {OUT}/hasil_film.txt and writes ONE list of his own orders and theirs -> {s}"
+    if not os.path.exists(p): return "the draft has not been before the ten viewers yet: retensi.py film ..."
+    if not v or t(s) < t(p): return f"the director has not weighed the viewers' reasons: alur.py lembar draft.mp4, then agent sutradara, stage gabungan, reads {OUT}/hasil_film.txt and writes ONE list of his own orders and theirs -> {s}"
     if (why := dijawab("gabungan", v, orders)): return why + " (the last revision, no third round)"
 G = {"hook-bangun": lambda *a: narasi() or dinilai("hook", "papan_hook.md", "the storyboards of all hooks"), "film-bangun": lambda *a: dinilai("papan", "papan.json", "the full storyboard"),
-     "film-uji": lambda *a: G["film-bangun"]() or cek(*a[:1]), "kirim": lambda *a: G["film-uji"](*a) or hasil()}
+     "film-uji": lambda *a: G["film-bangun"](), "kirim": lambda *a: G["film-uji"](*a) or hasil()}
 def gerbang(name, *a, stop=True):
     why = None if os.environ.get("ALUR") == "lewat" else G[name](*a)
     if why and stop: print(f"STOP ({name}): {why}"); sys.exit(1)
@@ -58,7 +58,7 @@ def lembar(p):
         im = Image.new("RGB", (6 * 274, 3 * 484)); d = ImageDraw.Draw(im)
         for i, a in enumerate(x[k:k + 18]): X, Y = i % 6 * 274, i // 6 * 484; im.paste(Image.fromarray(a), (X, Y)); d.text((X + 6, Y + 4), f"{(k + i) / 6:.2f}", font=f, fill="yellow", stroke_width=3, stroke_fill="black")
         im.save(f"{OUT}/cek_{k // 18 + 1}.jpg", quality=88)
-    print(f"{len(range(0, len(x), 18))} sheets {OUT}/cek_N.jpg, 6 pictures a second. Draft 1: agent sutradara, stage cek. Draft 2: sutradara (cek2) and the ten viewers in the same message")
+    print(f"{len(range(0, len(x), 18))} sheets {OUT}/cek_N.jpg, 6 pictures a second. First the ten viewers (retensi.py film), then agent sutradara, stage gabungan")
 if __name__ == "__main__":
     a = sys.argv[1:]
     if a and a[0] == "lembar": lembar(a[1])
