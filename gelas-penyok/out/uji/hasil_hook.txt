@@ -1,54 +1,27 @@
 10 viewers.
-TEST bantal: real 72 % stayed | viewers alone 73 % | set to the other films 77 %
-TEST demam: real 86 % stayed | viewers alone 75 % | set to the other films 73 %
-TEST kucing: real 70 % stayed | viewers alone 74 % | set to the other films 80 %
-HOW FAR OFF, tested on 3 films with real numbers: up to 13 points stayed. Say this next to every estimate.
+TEST bantal: real 72 % stayed | viewers alone 66 % | set to the other films 75 %
+TEST demam: real 86 % stayed | viewers alone 72 % | set to the other films 74 %
+TEST kucing: real 70 % stayed | viewers alone 71 % | set to the other films 81 %
+HOW FAR OFF, tested on 3 films with real numbers: up to 12 points stayed. Say this next to every estimate.
 
-C: best for 0 | of 100 people swiped, per viewer: 41, 37, 37, 36, 45, 35, 37, 36, 34, 33
-   Penonton  1 | 1.7 s | orang pegang gelas biasa, kelihatan seperti ember plastik, tidak ada yang bikin kaget
-   Penonton  2 | 2.4 s | cuma orang lempar gelas, tidak ada yang meledak, kelihatan kayak video sejarah
-   Penonton  3 | stays | gelas kaca kok penyok, tidak pecah; mau lihat kaisar marah atau tidak
-   Penonton  4 | stays | gelas kaca jatuh tapi malah penyok, mau tahu kenapa dan kaisar marah atau tidak
-   Penonton  5 | 1.0 s | animasi seperti game murah, orang berbaju cokelat memegang gelas, belum jelas apa menariknya
-   Penonton  6 | stays | gelas dibanting malah mantul dan penyok, mau tahu kenapa tidak pecah dan apa kata kaisar
-   Penonton  7 | stays | Gelasnya memantul seperti karet dan penyok, anggur kaisar jatuh, mau tahu gelas apa itu
-   Penonton  8 | stays | gelas jatuh di kaki kaisar dan penyok, tidak pecah, mau tahu gelas apa itu dan kaisar marah atau tidak
-   Penonton  9 | stays | gelasnya jatuh tapi tidak pecah, mau tahu kenapa dan apa reaksi kaisar
-   Penonton 10 | stays | gelas jatuh di kaki kaisar tapi cuma penyok, mau tahu kenapa tidak pecah dan apa hukumannya
-   CONCLUSION (set to bantal, demam, kucing): stayed 66 % (viewers alone 63 %), goal 75 % | cannot tell what happens: 0 | without a reason: [5] topi rajut di zaman Romawi; [2] orang pakai topi kupluk rajut di zaman Romawi; [3] topi rajut pompom di zaman Romawi; [7] Pria bertopi rajut di teras kaisar; [4] orang bertopi wol rajut di zaman kaisar; [8] orang bertopi wol di zaman kaisar; [9] pria bertopi rajut wol di zaman Romawi; [10] topi kupluk rajut di zaman kaisar
-
-A: best for 0 | of 100 people swiped, per viewer: 38, 40, 34, 34, 48, 33, 34, 40, 36, 35
-   Penonton  1 | stays | gelas jatuh di kaki kaisar tapi cuma penyok, mau tahu kenapa dan kaisar marah atau tidak
-   Penonton  2 | 1.7 s | gelas terbang di ruangan kosong, kameranya ikut lari, tidak jelas apa serunya
-   Penonton  3 | stays | gelas terbang ke arah muka lalu lewat tombak penjaga; mau tahu kenapa tidak pecah dan kaisar mau apa
-   Penonton  4 | stays | berani melempar gelas ke kaisar, mau lihat hukumannya dan kenapa gelasnya tidak pecah
-   Penonton  5 | 1.0 s | gambar animasi biasa, gelas terbang terlalu cepat dan kamera ikut berputar, tidak langsung paham
-   Penonton  6 | stays | gelas dilempar ke arah kaisar tapi cuma penyok, mau lihat kaisar marah atau tidak
-   Penonton  7 | stays | Gelas terbang lewat tombak dan kena pengawal, jatuh di kaki kaisar tapi tidak pecah, mau tahu kaisar marah atau tidak
-   Penonton  8 | 2.4 s | gelas terbang terlalu cepat, kamera ikut bergerak, mata susah mengikuti, gambar kartun
-   Penonton  9 | stays | gelas lewat di antara tombak penjaga dan jatuh penyok, mau tahu nasib orang itu
-   Penonton 10 | stays | gelas kena kepala penjaga lalu mendarat di kaki kaisar tanpa pecah, mau lihat kaisar marah atau tidak
-   CONCLUSION (set to bantal, demam, kucing): stayed 66 % (viewers alone 63 %), goal 75 % | cannot tell what happens: 0 | without a reason: [5] topi rajut di istana Romawi; [2] orang pakai topi kupluk rajut di zaman Romawi; [8] orang bertopi wol di istana kaisar; [9] pria bertopi rajut wol di istana Romawi; [10] topi kupluk rajut di zaman kaisar; [3] topi rajut pompom di istana Romawi; [4] orang bertopi wol rajut di istana Romawi; [7] Pria bertopi rajut di istana kaisar
-
-B: best for 0 | of 100 people swiped, per viewer: 34, 43, 40, 35, 44, 40, 40, 42, 39, 37
-   Penonton  1 | stays | tumpukan emas menarik mata, mau tahu kenapa gelasnya penyok dan kaisar mau apa
-   Penonton  2 | 1.4 s | cuma gelas di atas tumpukan koin, lalu layar jadi oranye dan pindah tempat, bingung
-   Penonton  3 | 2.5 s | gelas cuma jatuh di tumpukan koin, lalu layar tertutup warna emas dan jadi bingung
-   Penonton  4 | stays | tumpukan emas berkilau menarik mata, mau tahu kenapa gelasnya penyok dan tidak pecah
-   Penonton  5 | 0.9 s | animasi seperti iklan game koin, gelas di atas emas tidak jelas maksudnya, lalu layar tertutup koin
-   Penonton  6 | stays | emasnya banyak dan gelasnya penyok, mau tahu kenapa kaisar memeriksanya
-   Penonton  7 | stays | Emasnya berkilau, gelasnya penyok dan tidak pecah, mau tahu kenapa
-   Penonton  8 | 2.0 s | gelas di tumpukan koin tidak jelas maksudnya, lalu layar tertutup warna cokelat dan tempatnya berganti
-   Penonton  9 | stays | emasnya berkilau dan gelasnya penyok, mau tahu kenapa tidak pecah
-   Penonton 10 | stays | emasnya banyak dan berkilau, gelasnya penyok bukan pecah, mau lihat kaisar berbuat apa
-   CONCLUSION (set to bantal, demam, kucing): stayed 64 % (viewers alone 61 %), goal 75 % | cannot tell what happens: 0 | without a reason: [5] gelas kaca di atas tumpukan emas; [2] orang pakai topi kupluk rajut di zaman Romawi; [8] orang bertopi wol di ruang harta kaisar; [3] topi rajut pompom di ruang harta Romawi; [7] Pria bertopi rajut di ruang harta kaisar; [9] pria bertopi rajut wol di ruang harta kaisar; [10] topi kupluk rajut di zaman kaisar; [4] orang bertopi wol rajut di ruang harta kaisar
+A: best for 0 | of 100 people swiped, per viewer: 37, 36, 33, 39, 43, 34, 33, 39, 37, 29
+   Penonton  1 | stays | gelasnya jatuh tapi tidak pecah, cuma penyok, mau tahu kenapa dan kaisar marah atau tidak
+   Penonton  2 | stays | gelasnya jatuh tapi tidak pecah, mau tahu kenapa dan apa kaisarnya marah
+   Penonton  3 | stays | Gelasnya jatuh tapi tidak pecah, cuma penyok; mau tahu kenapa dan kaisar akan berbuat apa
+   Penonton  4 | 1.7 s | orang Romawi dan kaisar terasa seperti pelajaran sejarah, gambarnya seperti game
+   Penonton  5 | 1.0 s | terlihat seperti game lama, awalnya cuma orang melempar gelas
+   Penonton  6 | stays | gelas kaca jatuh tapi tidak pecah malah penyok, mau tahu kenapa dan apa reaksi kaisar
+   Penonton  7 | stays | gelas jatuh tapi tidak pecah, mau tahu kenapa dan kaisar marah atau tidak
+   Penonton  8 | 2.4 s | awalnya cuma orang dan gelas, seperti game lama, kamera cepat ikut gelas jadi bingung
+   Penonton  9 | stays | gelas jatuh di kaki kaisar tapi cuma penyok; mau tahu kenapa tidak pecah dan apa kaisar marah
+   Penonton 10 | stays | gelas jatuh di kaki kaisar tapi tidak pecah, mau tahu kenapa dan apa hukuman dari kaisar
+   CONCLUSION (set to bantal, demam, kucing): stayed 72 % (viewers alone 64 %), goal 75 % | cannot tell what happens: 0 | without a reason: [5] topi rajut abu-abu di istana Romawi; [4] topi rajut abu-abu di kepala orang zaman Romawi; [8] topi rajut abu-abu di kepala orang zaman Romawi; [1] topi rajut berpompom di kepala orang zaman Romawi; [9] topi rajut abu-abu di kepala orang zaman Romawi; [6] orang pakai topi kupluk rajut di istana Romawi; [7] orang zaman Romawi pakai topi rajut wol; [10] topi rajut berpompom di kepala orang zaman Romawi
 
 OLD AND NEW DATA (hook), show this to the user after every improvement:
-   test 1 NEW | C | stayed 66 %
-   test 1 NEW | A | stayed 66 %
-   test 1 NEW | B | stayed 64 %
+   test 1 | C | stayed 66 %
+   test 1 | A | stayed 66 %
+   test 1 | B | stayed 64 %
+   test 2 NEW | A | stayed 72 % (+6 to the best before)
 
-C: ULANG: stayed 66 %, goal 75 %; 8 ask what something is doing there
-A: ULANG: stayed 66 %, goal 75 %; 8 ask what something is doing there
-B: ULANG: stayed 64 %, goal 75 %; 8 ask what something is doing there
+A: ULANG: stayed 72 %, goal 75 %; 8 ask what something is doing there
 Next: the best hook goes on when it has 75 % or more; under that the director weighs the reasons (agent sutradara, stage uji).
