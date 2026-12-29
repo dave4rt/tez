@@ -1,0 +1,30 @@
+10 viewers.
+
+TEST bantal: real 72 % stayed, 112 % watched | viewers alone 72 % and 114 % | set to the other films 76 % and 84 %  -> off by +4 and -28 points
+
+TEST demam: real 86 % stayed, 88 % watched | viewers alone 77 % and 125 % | set to the other films 75 % and 112 %  -> off by -11 and +24 points
+
+TEST kucing: real 70 % stayed, 87 % watched | viewers alone 75 % and 110 % | set to the other films 80 % and 89 %  -> off by +10 and +2 points
+
+gelas: longest watch time for 10, best first second for 0 | knew what it is about at 4.2 s
+   Penonton  1 |   1.7 s | cuma gelas dilempar di istana, kelihatan seperti game lama, tidak langsung kelihatan apa yang aneh
+   Penonton  2 |  59.6 s (run 2) | kaget kaisar membunuh dia, lalu gelas langsung dilempar lagi dan baru sadar videonya mengulang; pergi karena ceritanya panjang dan sudah tahu akhirnya
+   Penonton  3 |  42.0 s | ceritanya panjang, gelas dipukul dan penyok berulang, lalu lama cuma dua orang ngobrol soal pasir dan siapa yang bisa membuatnya
+   Penonton  4 |  69.9 s (run 2) | akhir pria itu dibunuh bikin kaget dan mau baca komentar, tapi filmnya panjang dan ceritanya sudah tahu jadi cepat pergi
+   Penonton  5 |   1.0 s | orang kartun melempar gelas, terlihat seperti game murah dan belum jelas menariknya
+   Penonton  6 |   9.5 s | ceritanya panjang, gelas dipukul dan penyok berulang kali, lalu kaisar dan pria itu cuma berdiri mengobrol; sebagian sudah tahu cerita ini
+   Penonton  7 |  80.4 s (run 2) | Kaget pria itu dibunuh, lalu gelas dilempar lagi dan baru sadar sudah mulai ulang. Pergi karena ceritanya sudah tahu dan panjang
+   Penonton  8 |  13.2 s | gelas dipukul dan penyok berulang kali, lalu kaisar dan pria itu lama hanya bicara soal pasir dan pintu dikunci
+   Penonton  9 |  24.6 s | gelas kaca yang penyok terasa seperti dongeng, lalu tanya jawab kaisar dan pembuat gelas kepanjangan
+   Penonton 10 |   2.4 s | cuma orang lempar gelas, kelihatan seperti game lama, belum ada yang bikin kaget, jempol sudah jalan
+   CONCLUSION (set to bantal, demam, kucing): stayed 70 % | watched 81 % | average 44.4 s of 54.5 s | at the last word 43 % of those who stayed
+   dull seconds (votes): 12: 5, 13: 5, 15: 3, 16: 3, 17: 3, 31: 5, 32: 5, 33: 5, 34: 10, 35: 10, 36: 10, 37: 6, 39: 10, 40: 10, 41: 10, 42: 10, 43: 10
+   without a reason: nothing
+
+HOW FAR OFF, tested on 3 films with real numbers: up to 11 points stayed, 28 points watched. Say this next to every estimate.
+
+OLD AND NEW DATA (film), show this to the user after every improvement:
+   test 1 NEW | gelas | stayed 70 % | watched 81 % | 44.4 s
+
+gelas: ULANG: watched 81 %, under 100 %; dull for at least half of them: second 12, 13, 31, 32, 33, 34, 35, 36, 37, 39, 40, 41, 42, 43
+Next: LULUS = give it to the user. ULANG or LULUS: the director weighs the reasons and joins them with his own orders (agent sutradara, stage gabungan -> sutradara_gabungan.md); no third round. The stayed number for the user is the one of the HOOK test.
