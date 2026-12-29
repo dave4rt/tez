@@ -24,15 +24,11 @@
    "wajah dia di mulut gelas"
   ],
   [
-   6.5,
-   "palu kecil dan gelas"
+   7.0,
+   "palu kecil di dalam gelas"
   ],
   [
-   9.0,
-   "gelas utuh"
-  ],
-  [
-   9.75,
+   9.6,
    "mata raksasa kaisar"
   ],
   [
@@ -40,8 +36,8 @@
    "penjaga dengan palu besar"
   ],
   [
-   12.7,
-   "gelas biasa di anak tangga"
+   12.9,
+   "palu dan gelas biasa"
   ],
   [
    14.9,
@@ -49,10 +45,10 @@
   ],
   [
    17.6,
-   "helm dan jambul miring"
+   "helm penjaga"
   ],
   [
-   18.4,
+   18.5,
    "penyok baru"
   ],
   [
@@ -72,7 +68,7 @@
    "seluruh istana"
   ],
   [
-   25.8,
+   25.1,
    "dia berlenggok"
   ],
   [
@@ -93,51 +89,47 @@
   ],
   [
    34.8,
-   "jari kaisar"
-  ],
-  [
-   36.3,
-   "gelengan dia"
+   "jari kaisar dan pasir"
   ],
   [
    37.1,
-   "gurun gelas"
+   "kaisar tertimbun"
   ],
   [
    38.3,
    "pintu dan palang"
   ],
   [
-   39.8,
+   39.7,
    "dua muka"
   ],
   [
-   42.1,
+   42.3,
    "muka dia"
   ],
   [
    43.9,
-   "tumpukan emas"
+   "koin di tangan kaisar"
   ],
   [
-   45.6,
+   46.0,
    "jendela"
   ],
   [
-   46.9,
-   "pusaran pasir"
+   47.2,
+   "pusaran pasir dan menara"
   ],
   [
    49.2,
-   "emas dibuang"
+   "penjaga membuang emas"
   ],
   [
-   51.1,
-   "telapak tangan dan koin"
+   51.0,
+   "telapak tangan, koin dan palu"
   ],
   [
    53.2,
-   "dia dan palu di belakangnya"
+   "dia dan palu di atasnya"
   ]
  ],
  "cast": {
@@ -162,12 +154,12 @@
    "by": "word: palu"
   },
   "gelas biasa": {
-   "from": 12.6,
-   "by": "word: biasa"
+   "from": 11.2,
+   "by": "event: 11.2 the emperor points at it, it is his own"
   },
   "palu besar": {
    "from": 11.95,
-   "by": "event: 11.95 the guard drags it in, the words say palu"
+   "by": "event: 11.95 the guard drags it in, the emperor asked for proof"
   },
   "gelas emas": {
    "from": 19.9,
@@ -182,12 +174,8 @@
    "by": "event: 27.1 his daydream of being rich"
   },
   "jendela": {
-   "from": 45.7,
-   "by": "event: 45.7 the emperor pulls the curtain open"
-  },
-  "orang kota": {
-   "from": 49.2,
-   "by": "event: 49.3 they throw their gold away"
+   "from": 45.6,
+   "by": "event: 45.6 its light falls on the coin"
   }
  },
  "shots": [
@@ -274,7 +262,7 @@
   },
   {
    "from": 5.1,
-   "to": 6.5,
+   "to": 6.6,
    "look": "aula, dari dalam gelas ke atas",
    "cast": [
     "dia",
@@ -295,21 +283,20 @@
    "link": true
   },
   {
-   "from": 6.5,
-   "to": 9.5,
-   "look": "aula, setinggi lutut di antara dia dan kaisar",
+   "from": 6.6,
+   "to": 9.55,
+   "look": "aula, setinggi gelas di antara dia dan kaisar",
    "cast": [
     "dia",
     "kaisar",
     "gelas",
-    "palu kecil",
-    "penjaga"
+    "palu kecil"
    ],
-   "because": "the small hammer must reach the outside of the glass",
+   "because": "the head of the hammer drives the lens out through the dented wall",
    "new": [
     [
      7.5,
-     "ketukan pertama, sepertiga lekuk meloncat keluar"
+     "palu di dalam gelas memukul keluar sepertiga lekuk"
     ],
     [
      8.05,
@@ -323,7 +310,7 @@
    "link": true
   },
   {
-   "from": 9.5,
+   "from": 9.55,
    "to": 10.9,
    "look": "aula, mata kaisar sangat dekat menembus gelas",
    "cast": [
@@ -339,7 +326,7 @@
     ],
     [
      10.5,
-     "kaisar memutar gelas terbalik mencari triknya"
+     "kaisar membalik gelas mencari triknya"
     ]
    ],
    "link": true
@@ -347,7 +334,7 @@
   {
    "from": 10.9,
    "to": 14.6,
-   "look": "aula, rendah dari anak tangga takhta",
+   "look": "aula, dari belakang anak tangga takhta",
    "cast": [
     "kaisar",
     "penjaga",
@@ -363,11 +350,7 @@
     ],
     [
      11.95,
-     "penjaga menyeret palu besar, ujungnya berderit di marmer"
-    ],
-    [
-     12.7,
-     "gelas biasa ditaruh di anak tangga"
+     "penjaga menyeret palu besar dari balik pilar"
     ],
     [
      13.35,
@@ -375,44 +358,49 @@
     ],
     [
      14.15,
-     "gelas biasa hancur, pecahan terbang ke lensa, semua orang mundur"
+     "gelas biasa hancur, pecahan terbang ke lensa"
     ]
    ],
    "link": true
   },
   {
    "from": 14.6,
-   "to": 18.2,
-   "look": "aula, setinggi lantai di belakang gelas miliknya",
+   "to": 18.3,
+   "look": "aula, dari belakang anak tangga, 30 cm lebih dekat",
    "cast": [
     "penjaga",
+    "kaisar",
     "gelas",
     "palu besar",
     "dia"
    ],
-   "because": "the ordinary glass is gone, now his glass comes to the same step",
+   "because": "the ordinary glass is gone, now his glass comes to the same place",
    "new": [
     [
-     14.9,
-     "kaki penjaga menyapu pecahan, gelas miliknya ditaruh di tempat yang sama"
+     14.7,
+     "kepala palu menyapu pecahan ke samping"
     ],
     [
-     15.9,
-     "penjaga mengayun lebih tinggi, urat lehernya tegang"
+     15.1,
+     "kaisar meletakkan gelas miliknya di tempat yang sama"
+    ],
+    [
+     16.3,
+     "penjaga mengayun dengan gerakan yang persis sama"
     ],
     [
      17.15,
-     "palu menghantam gelas, gelas penyok dalam"
+     "palu menghantam gelas, gelas penyok dan meloncat"
     ],
     [
      17.6,
-     "palu memantul dan memukul helm penjaga sendiri, jambulnya miring (LELUCON 2)"
+     "palu memantul ke helm penjaga sendiri (LELUCON 2)"
     ]
    ],
    "link": true
   },
   {
-   "from": 18.2,
+   "from": 18.3,
    "to": 19.7,
    "look": "aula, sangat dekat pada penyok kedua",
    "cast": [
@@ -422,8 +410,8 @@
    "because": "the hammer bounced off, what did it do to the glass",
    "new": [
     [
-     18.75,
-     "gelas bergoyang lalu tegak dengan lekuk baru, tidak retak"
+     18.7,
+     "gelas mendarat di lantai dan bergoyang tegak dengan lekuk baru"
     ]
    ],
    "link": true
@@ -441,15 +429,15 @@
    "new": [
     [
      19.9,
-     "kaisar menyambar gelas emas dari lengan takhta"
+     "kaisar menyambar gelas emas dari takhta"
     ],
     [
-     20.6,
-     "kaisar melempar gelas emas ke bawah"
+     20.4,
+     "kaisar mengangkatnya di atas kepala"
     ],
     [
-     21.8,
-     "gelas emas menghantam lantai, penyok dan menggelinding"
+     21.78,
+     "gelas emas menghantam lantai dan penyok"
     ]
    ],
    "link": true
@@ -466,56 +454,38 @@
    "new": [
     [
      22.5,
-     "gelas emas berhenti membentur gelas kaca"
+     "gelas emas membentur gelas kaca"
     ],
     [
-     23.4,
-     "keduanya berputar dan memperlihatkan lekuk yang sama"
+     23.3,
+     "lensa memutar sampai dua lekuk yang sama terlihat"
     ]
    ],
    "link": true
   },
   {
    "from": 24.3,
-   "to": 25.7,
-   "look": "aula, lebar dari atas",
+   "to": 27.1,
+   "look": "aula, rendah dari depan, tepuk tangan",
    "cast": [
     "dia",
     "penjaga",
     "kaisar",
-    "gelas",
-    "gelas emas"
+    "palu besar"
    ],
    "because": "two same dents: he was right, the hall sees it",
    "new": [
     [
      24.5,
-     "penjaga melepas tombak untuk bertepuk tangan, tombaknya jatuh berdentang (LELUCON 3)"
+     "penjaga melepas palu untuk bertepuk, palu jatuh ke kakinya sendiri (LELUCON 3)"
     ],
     [
-     25.2,
-     "dia membungkuk seperti artis"
-    ]
-   ],
-   "link": true
-  },
-  {
-   "from": 25.7,
-   "to": 27.1,
-   "look": "aula, rendah dari depan, dia berjalan ke lensa",
-   "cast": [
-    "dia",
-    "penjaga"
-   ],
-   "because": "the applause carries him forward",
-   "new": [
-    [
-     25.9,
-     "dia berlenggok dengan tangan di pinggang, muka datar"
+     25.1,
+     "dia berlenggok ke lensa dengan tangan di pinggang"
     ],
     [
      26.7,
-     "dia berhenti dengan pinggul keluar dan melirik"
+     "dia berhenti dengan pinggul keluar, lensa masuk ke pupilnya"
     ]
    ],
    "link": true
@@ -523,14 +493,13 @@
   {
    "from": 27.1,
    "to": 28.9,
-   "look": "gudang emas khayalan, cahaya emas",
+   "look": "gudang emas, khayalan, cahaya hangat",
    "cast": [
     "dia",
     "kaisar",
-    "penjaga",
     "tumpukan emas"
    ],
-   "because": "the lens dives into his pupil: what he thinks",
+   "because": "the lens dived into his pupil: what he thinks",
    "new": [
     [
      27.1,
@@ -538,18 +507,20 @@
     ],
     [
      28.0,
-     "kaisar mengipasinya dengan daun palem, koin menghujani mereka (LELUCON 4)"
+     "kaisar mengipasinya dengan daun palem (LELUCON 4)"
     ]
    ]
   },
   {
    "from": 28.9,
-   "to": 30.9,
-   "look": "aula, wajah kaisar sangat dekat, cahaya dingin",
+   "to": 30.95,
+   "look": "aula, wajah kaisar sangat dekat",
    "cast": [
-    "kaisar"
+    "kaisar",
+    "gelas",
+    "gelas emas"
    ],
-   "because": "the dream bursts: the real emperor does not fan anybody",
+   "because": "the dream bursts: the real emperor holds both cups and does not fan anybody",
    "new": [
     [
      29.4,
@@ -557,14 +528,14 @@
     ],
     [
      30.4,
-     "setetes jatuh dari ujung hidungnya ke gelas emas"
+     "setetes jatuh dari hidungnya ke gelas emas"
     ]
    ]
   },
   {
-   "from": 30.9,
+   "from": 30.95,
    "to": 32.8,
-   "look": "aula, muka kaisar menempel pada gelas",
+   "look": "aula, gelas di antara dua muka",
    "cast": [
     "kaisar",
     "gelas",
@@ -585,7 +556,7 @@
   },
   {
    "from": 32.8,
-   "to": 34.4,
+   "to": 34.6,
    "look": "aula, tangan dia sangat dekat",
    "cast": [
     "dia",
@@ -595,7 +566,7 @@
    "because": "the question lands in front of him and he answers with his hands",
    "new": [
     [
-     32.95,
+     33.0,
      "dia melepas kantong kain dari sabuknya"
     ],
     [
@@ -604,162 +575,130 @@
     ],
     [
      34.05,
-     "pasir mengalir keluar di depan lensa"
+     "pasir mengalir keluar di antara mereka"
     ]
    ],
    "link": true
   },
   {
-   "from": 34.4,
-   "to": 37.1,
-   "look": "aula, dari balik aliran pasir",
+   "from": 34.6,
+   "to": 38.3,
+   "look": "aula, pasir naik di antara mereka",
    "cast": [
     "dia",
     "kaisar",
     "pasir"
    ],
-   "because": "the sand runs on while the emperor starts to count",
+   "because": "the sand runs on while the emperor asks how many",
    "new": [
     [
      34.9,
-     "kaisar mengacungkan satu jari, lalu lima, lalu sepuluh"
+     "satu jari, pasir menutup jari kaki kaisar"
+    ],
+    [
+     35.9,
+     "sepuluh jari, pasir sampai mata kaki"
     ],
     [
      36.4,
-     "dia menggeleng pada setiap angka"
+     "pasir mencapai lutut kaisar"
+    ],
+    [
+     37.2,
+     "pasir menimbun kaisar sampai sabuk, kantong kecil masih mengalir (LELUCON 5)"
     ]
    ],
    "link": true
   },
   {
-   "from": 37.1,
-   "to": 38.3,
-   "look": "gurun, tengah hari, tanpa ujung",
-   "cast": [
-    "dia",
-    "pasir",
-    "gelas"
-   ],
-   "because": "the lens falls with the sand and lands where sand has no end",
-   "new": [
-    [
-     37.2,
-     "ribuan gelas muncul dari pasir sampai cakrawala"
-    ]
-   ]
-  },
-  {
    "from": 38.3,
-   "to": 39.7,
+   "to": 39.6,
    "look": "aula, pintu besar, remang",
    "cast": [
-    "kaisar"
+    "kaisar",
+    "penjaga"
    ],
    "because": "without end: nobody else may hear this",
    "new": [
     [
-     38.4,
-     "kaisar membanting kedua daun pintu"
+     38.45,
+     "kaisar membanting pintu di depan hidung kedua penjaga"
     ],
     [
      39.0,
-     "palang kayu jatuh ke pengaitnya, debu turun, cahaya mati"
+     "palang jatuh ke pengaitnya, cahaya mati"
     ]
-   ]
+   ],
+   "cut": "the throne is 9 m away, a flight there would make dizzy"
   },
   {
-   "from": 39.7,
-   "to": 42.0,
+   "from": 39.6,
+   "to": 43.8,
    "look": "aula, dua muka hampir bersentuhan, remang",
    "cast": [
     "kaisar",
-    "dia"
+    "dia",
+    "gelas"
    ],
    "because": "the door is shut, now he can ask",
    "new": [
     [
-     39.8,
-     "kaisar mencengkeram bahu dia dan menariknya dekat"
+     39.6,
+     "kaisar berbalik dan hampir menabrak hidung dia"
     ],
     [
-     41.2,
-     "kaisar menengok ke kiri dan ke kanan"
-    ]
-   ],
-   "link": true
-  },
-  {
-   "from": 42.0,
-   "to": 43.8,
-   "look": "aula, muka dia dari depan, remang",
-   "cast": [
-    "dia",
-    "kaisar"
-   ],
-   "because": "the question is put to him alone",
-   "new": [
+     40.7,
+     "kaisar mengintip lewat bahu kiri, dia ikut condong"
+    ],
+    [
+     41.3,
+     "kaisar mengintip lewat bahu kanan, dia ikut lagi (LELUCON 6)"
+    ],
     [
      42.9,
      "dia menggeleng sekali"
     ],
     [
      43.4,
-     "jempolnya menunjuk dadanya sendiri dengan bangga"
+     "jempolnya menunjuk dadanya sendiri"
     ]
    ],
    "link": true
   },
   {
    "from": 43.8,
-   "to": 45.5,
-   "look": "aula, tumpukan emas di samping takhta, kilau",
+   "to": 46.3,
+   "look": "gudang emas, dingin dan remang, jendela di belakang",
    "cast": [
     "kaisar",
-    "tumpukan emas"
+    "tumpukan emas",
+    "jendela"
    ],
    "because": "only one man knows it: what about my gold",
    "new": [
     [
      44.0,
-     "tangan kaisar masuk ke tumpukan koin"
+     "tangan kaisar masuk ke koin"
     ],
     [
      44.9,
-     "koin meluncur dari jarinya dan berdenting"
-    ]
-   ],
-   "link": true
-  },
-  {
-   "from": 45.5,
-   "to": 46.9,
-   "look": "aula, jendela besar, sinar sore",
-   "cast": [
-    "kaisar",
-    "jendela"
-   ],
-   "because": "one coin rolls away towards the light of the window",
-   "new": [
-    [
-     45.7,
-     "kaisar menarik tirai jendela, cahaya masuk"
+     "koin mengalir dari jarinya, satu tertinggal"
     ],
     [
-     46.4,
-     "lensa terbang melewati bahunya keluar jendela"
+     45.6,
+     "cahaya jendela mengenai koin itu, kaisar berbalik"
     ]
-   ],
-   "link": true
+   ]
   },
   {
-   "from": 46.9,
+   "from": 46.3,
    "to": 49.2,
-   "look": "gurun, sore, dilihat dari jendela",
+   "look": "gurun, sore, di luar jendela",
    "cast": [
     "gelas",
     "pasir"
    ],
-   "because": "the window looks on the sand that lies in front of the city",
+   "because": "the lens flies past his shoulder out of the window",
    "new": [
     [
      47.2,
@@ -767,7 +706,7 @@
     ],
     [
      48.6,
-     "pasir jatuh dan meninggalkan menara gelas setinggi rumah"
+     "pasir jatuh dan meninggalkan menara gelas"
     ]
    ],
    "link": true
@@ -775,76 +714,86 @@
   {
    "from": 49.2,
    "to": 51.0,
-   "look": "jalan kota, sore",
+   "look": "gurun, di kaki menara gelas",
    "cast": [
-    "orang kota",
+    "penjaga",
     "gelas",
-    "gelas emas"
+    "gelas emas",
+    "pasir"
    ],
-   "because": "glasses for everybody: this is what the emperor sees coming",
+   "because": "glass for everybody: what will the people do with gold",
    "new": [
     [
-     49.3,
-     "orang kota memeluk gelas dan membuang perhiasan emas ke jalan"
+     49.2,
+     "kedua penjaga berlari masuk dengan tangan penuh emas"
     ],
     [
-     50.3,
-     "mahkota emas mendarat di tumpukan sampah, seekor pun tak menoleh (LELUCON 5)"
+     49.6,
+     "mereka melempar emas ke belakang, ke arah lensa"
+    ],
+    [
+     50.1,
+     "mereka memeluk gelas"
+    ],
+    [
+     50.6,
+     "pasir mengubur gelas emas di depan lensa"
     ]
-   ]
+   ],
+   "link": true
   },
   {
    "from": 51.0,
-   "to": 53.2,
-   "look": "aula, tangan dia menunggu bayaran, remang",
+   "to": 53.5,
+   "look": "aula, di tempat gambar pertama, remang",
    "cast": [
     "dia",
-    "kaisar"
+    "kaisar",
+    "gelas",
+    "palu besar"
    ],
    "because": "his gold would be rubbish: back to the man who can do that",
    "new": [
     [
      51.2,
-     "dia mengulurkan telapak tangan, jarinya minta uang"
+     "jari dia meminta uang, palu tersembunyi di punggung kaisar"
     ],
     [
      51.9,
-     "kaisar menurunkan sekeping koin ke telapaknya"
+     "kaisar menurunkan koin ke telapaknya"
     ],
     [
      52.6,
      "kaisar menutup kepalan dan menarik koin kembali"
+    ],
+    [
+     53.0,
+     "kaisar mengayun palu ke atas, bayangannya jatuh ke muka dia"
     ]
    ]
   },
   {
-   "from": 53.2,
+   "from": 53.5,
    "to": 54.45,
-   "look": "aula, dia dari depan seperti gambar pertama",
+   "look": "aula, kamera gambar pertama",
    "cast": [
     "dia",
-    "penjaga",
     "palu besar",
-    "gelas",
     "kaisar"
    ],
-   "because": "not paid: the hammer that could not break his glass is behind him",
+   "because": "not paid: the hammer falls",
    "new": [
     [
-     53.35,
-     "palu besar naik di belakang kepalanya"
-    ],
-    [
      53.9,
-     "palu jatuh ke arah dia dan menutup lensa"
+     "besi palu jatuh ke arah dia dan menutup lensa"
     ],
     [
-     54.2,
-     "palu lewat, di baliknya dia mengangkat gelas untuk melempar"
+     54.3,
+     "besi meluncur keluar di bawah"
     ]
    ],
    "link": true,
-   "into_0": "the iron head of the hammer covers the lens on 'membu-', leaves it on '-nuhnya', and behind it he stands in the pose of frame 0 in the same camera, the open door bright again, the glass already in his raised hand"
+   "into_0": "the iron head covers the lens from 54.0 to 54.3; only in the last five frames it slides out at the bottom, behind it is Terbang.update(0) itself in the same camera, so frame 0 goes on without a seam"
   }
  ]
 }
