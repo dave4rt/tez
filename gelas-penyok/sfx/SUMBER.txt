@@ -104,3 +104,6 @@ Real recordings from freesound.org, all CC0 1.0 (public domain)
 245674 | Pebbles On The Beach 01.aif | TicAshfield | CC0 | https://freesound.org/s/245674/
 273112 | paving_07c_leathersandals_run.wav | sturmankin | CC0 | https://freesound.org/s/273112/
 398886 | jelly beans 01.wav | Anthousai | CC0 | https://freesound.org/s/398886/
+327771 | Wind_Heulen_Wind howling_2.mp3 | Jeffreys2 | CC0 | https://freesound.org/s/327771/
+434548 | Scared Breathing 2.flac | TheCurlyOne | CC0 | https://freesound.org/s/434548/
+391767 | METAL SFX & FOLEY, Fast light metal scrapes on sand paper.wav | Alexbuk | CC0 | https://freesound.org/s/391767/
