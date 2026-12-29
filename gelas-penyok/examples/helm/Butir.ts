@@ -1,0 +1,4 @@
+import * as THREE from "three";
+/** many small round lumps, set by a function of the index */
+export class Butir { m: THREE.InstancedMesh; d = new THREE.Object3D(); constructor(par: THREE.Object3D, public n: number, mat: THREE.Material, geo: THREE.BufferGeometry = new THREE.IcosahedronGeometry(1, 2), cast = false) { this.m = new THREE.InstancedMesh(geo, mat, n); this.m.frustumCulled = false; this.m.castShadow = cast; par.add(this.m); }
+  set(fn: (i: number) => [number, number, number, number]) { for (let i = 0; i < this.n; i++) { const [x, y, z, s] = fn(i); this.d.position.set(x, y, z); this.d.scale.setScalar(Math.max(0, s)); this.d.rotation.set(i, i * 2.1, 0); this.d.updateMatrix(); this.m.setMatrixAt(i, this.d.matrix); } this.m.instanceMatrix.needsUpdate = true; this.m.visible = true; } }

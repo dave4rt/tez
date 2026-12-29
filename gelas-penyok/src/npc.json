@@ -1,0 +1,123 @@
+{
+ "budi": {
+  "nama": "Pak Budi",
+  "wanita": false,
+  "umur": 45,
+  "rambut": "short04",
+  "warna": [
+   0.075,
+   0.065,
+   0.06
+  ],
+  "rupa": "bapak kampung berkumis",
+  "kulit": [
+   0.642,
+   0.467,
+   0.434
+  ]
+ },
+ "liang": {
+  "nama": "Ko Liang",
+  "wanita": false,
+  "umur": 50,
+  "rambut": "short01",
+  "warna": [
+   0.07,
+   0.065,
+   0.065
+  ],
+  "rupa": "pria Cina gemuk, mata sangat sipit, tahi lalat",
+  "kulit": [
+   1.327,
+   1.381,
+   1.507
+  ],
+  "sipit": 0.34
+ },
+ "kofi": {
+  "nama": "Kofi",
+  "wanita": false,
+  "umur": 40,
+  "rambut": "afro01",
+  "warna": [
+   0.05,
+   0.042,
+   0.04
+  ],
+  "rupa": "pria Afrika bermata mengantuk",
+  "kulit": [
+   0.162,
+   0.122,
+   0.112
+  ]
+ },
+ "karyo": {
+  "nama": "Mbah Karyo",
+  "wanita": false,
+  "umur": 72,
+  "rambut": "short04",
+  "warna": [
+   0.6,
+   0.59,
+   0.58
+  ],
+  "rupa": "kakek petani ompong",
+  "kulit": [
+   0.294,
+   0.224,
+   0.237
+  ]
+ },
+ "viktor": {
+  "nama": "Viktor",
+  "wanita": false,
+  "umur": 50,
+  "rambut": "short02",
+  "warna": [
+   0.34,
+   0.23,
+   0.14
+  ],
+  "rupa": "bule, orang biasa berwajah polos",
+  "kulit": [
+   1.813,
+   2.033,
+   2.483
+  ]
+ },
+ "mei": {
+  "nama": "Mei",
+  "wanita": true,
+  "umur": 23,
+  "rambut": "long01",
+  "warna": [
+   0.07,
+   0.06,
+   0.06
+  ],
+  "rupa": "wanita muda Cina, cantik",
+  "kulit": [
+   2.101,
+   2.871,
+   4.173
+  ],
+  "mulus": true
+ },
+ "rina": {
+  "nama": "Nenek Rina",
+  "wanita": true,
+  "umur": 75,
+  "rambut": "ponytail01",
+  "warna": [
+   0.6,
+   0.58,
+   0.57
+  ],
+  "rupa": "nenek kampung ompong",
+  "kulit": [
+   0.713,
+   0.571,
+   0.478
+  ]
+ }
+}
