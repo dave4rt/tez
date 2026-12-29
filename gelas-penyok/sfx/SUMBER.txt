@@ -99,3 +99,8 @@ Real recordings from freesound.org, all CC0 1.0 (public domain)
 244591 | Gravel/Sand Walking 2 | Cornwallis89 | CC0 | https://freesound.org/s/244591/
 102101 | 072510_crowd_applause_02.wav | sagetyrtle | CC0 | https://freesound.org/s/102101/
 102103 | 072510_crowd_applause_04.wav | sagetyrtle | CC0 | https://freesound.org/s/102103/
+235561 | salt shaking.wav | simosco | CC0 | https://freesound.org/s/235561/
+344553 | Salt Shaker;Shaken.wav | dster777 | CC0 | https://freesound.org/s/344553/
+245674 | Pebbles On The Beach 01.aif | TicAshfield | CC0 | https://freesound.org/s/245674/
+273112 | paving_07c_leathersandals_run.wav | sturmankin | CC0 | https://freesound.org/s/273112/
+398886 | jelly beans 01.wav | Anthousai | CC0 | https://freesound.org/s/398886/
