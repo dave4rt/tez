@@ -1,0 +1,10 @@
+// node semi/jalan.mjs <entry.ts> <scale> <samples> <out prefix> <frames: 1,2 or 0-116> [lane n/of]
+import { build } from "esbuild"; import { createRequire } from "module"; import http from "http"; import fs from "fs"; import path from "path";
+const { chromium } = createRequire("/")("playwright"), D = path.dirname(new URL(import.meta.url).pathname), [, , entry, sc, n, out, fr, lane] = process.argv;
+const b = await build({ entryPoints: [path.join(D, entry)], bundle: true, write: false, format: "iife", loader: { ".json": "json" }, logLevel: "error" }), js = b.outputFiles[0].text;
+const S = http.createServer((q, r) => { const u = decodeURIComponent(q.url.split("?")[0]); if (u === "/") { r.setHeader("content-type", "text/html"); return r.end("<body style='margin:0'><script src=/a.js></script>"); } if (u === "/a.js") { r.setHeader("content-type", "text/javascript"); return r.end(js); } const p = path.join(D, "pub", u); if (!fs.existsSync(p)) { r.statusCode = 404; return r.end(); } fs.createReadStream(p).pipe(r); }); await new Promise((k) => S.listen(0, k));
+let L = fr.includes("-") ? Array.from({ length: +fr.split("-")[1] - +fr.split("-")[0] }, (_, i) => +fr.split("-")[0] + i) : fr.split(",").map(Number); if (lane) { const [a, o] = lane.split("/").map(Number); L = L.filter((_, i) => i % o === a); }
+const br = await chromium.launch({ args: ["--use-gl=angle", "--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"] }), pg = await br.newPage(); pg.setDefaultTimeout(0); pg.on("console", (m) => console.log("  ", m.text().slice(0, 600))); pg.on("pageerror", (e) => console.log("ERR", e.message));
+await pg.goto(`http://localhost:${S.address().port}/`); await pg.waitForFunction(() => window.siap || window.gagal, null, { timeout: 0 }); 
+for (const f of L) { const t = Date.now(), file = `${out}${String(f).padStart(4, "0")}.png`; if (lane && fs.existsSync(file)) continue; const d = await pg.evaluate(([f, n, s]) => window.gambar(f, n, s), [f, +n, +sc]); fs.writeFileSync(file, Buffer.from(d.split(",")[1], "base64")); console.log(f, ((Date.now() - t) / 1000).toFixed(1) + "s"); }
+await br.close(); S.close(); process.exit(0);

@@ -1,0 +1,2 @@
+// places of the tents round the stake
+export const TENDA: [number, number, number, string, string][] = [[-5.2, -8, 1.9, "#2c4672", "#d2c6a8"], [5.4, -8.6, 2.0, "#7d2620", "#d2c6a8"], [-1.6, -15, 2.1, "#a87a2c", "#d2c6a8"], [-10, -13, 2.3, "#b3a27e", "#c6b896"], [9.8, -15, 2.4, "#b9ab8a", "#c9bc9b"], [3.4, -20, 2.2, "#2c4672", "#d2c6a8"], [-9, 8, 2.3, "#2c4672", "#d2c6a8"], [9, 9, 2.3, "#7d2620", "#d2c6a8"]];
