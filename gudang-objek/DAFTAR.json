@@ -96,5 +96,58 @@
     "diubah": "dikecilkan, dipasang di tokoh"
    }
   ]
+ },
+ {
+  "nama": "tukang-cukur",
+  "judul": "Toko cukur low poly, kumis kucing yang bisa dipotong, perangkap tikus, pagar yang bisa melengkung",
+  "kata": [
+   "barber",
+   "cukur",
+   "salon",
+   "kumis",
+   "whisker",
+   "kucing",
+   "cat",
+   "gunting",
+   "scissors",
+   "clipper",
+   "sisir",
+   "comb",
+   "kursi cukur",
+   "barber pole",
+   "kaleng",
+   "tin",
+   "bedak",
+   "powder",
+   "botol",
+   "bottle",
+   "perangkap",
+   "jebakan",
+   "mouse trap",
+   "tikus",
+   "lorong",
+   "corridor",
+   "pagar",
+   "fence",
+   "celah",
+   "kain",
+   "cape",
+   "baju barber",
+   "saraf",
+   "root",
+   "nerve"
+  ],
+  "isi": "Untuk gaya low poly (skill 3d-lowpoly-by-showerthinkerz). Kumis.ts: kumis putih untuk Kucing7 (bergetar, dipotong satu-satu, terbang), gunting dan gunting rumput. contoh/KaitCukur.ts: toko cukur lengkap (tiang berputar, kursi, kain bergaris, mesin cukur, botol, kaleng bedak, awan bedak, papan lantai catur). contoh/Film.ts: kelas Jebakan (perangkap tikus yang menjepret dan tersangkut di jari), KumisBibir (kumis panjang di bibir orang, bisa terlipat), getaran menjalar di satu kumis, jendela akar dan saraf, lorong kayu dalam dinding, papan pagar yang melengkung, kain jemuran yang menutup lensa. baju/: tambalan untuk seragam barber (build_man.py dan kit.ts), modelnya dibuat ulang dengan tools/outfits.sh barber.",
+  "pakai": "Salin ke src/ proyek low poly; butuh Kucing7, Alat, kit, explain, strut, Ternak dari template skill. import { Kumis } from './Kumis'; const k = new Kumis(cat, root); tiap gambar k.set(f, (h) => frame_potong). Baju: patch -p0 tools/build_man.py < baju/build_man.patch, patch -p0 src/kit.ts < baju/kit.patch, lalu outfit='barber'.",
+  "file": [
+   "Kumis.ts",
+   "baju/kit.patch",
+   "baju/build_man.patch",
+   "contoh/Film.ts",
+   "contoh/Dasar7.ts",
+   "contoh/KaitCukur.ts",
+   "contoh/Umum.ts"
+  ],
+  "kredit": []
  }
 ]

@@ -18,3 +18,14 @@ Sumber (nama wajib ditulis di deskripsi video):
 - "Horse Run" oleh Amitesh Nandan, CC BY 4.0, https://sketchfab.com/3d-models/b7421fcc3b9b4065b2b330a3bc7e9a79. Diubah: hanya irama lari yang diukur dan dipindah, modelnya tidak dipakai
 - "Armored Guard Knight Rig" oleh DM-913, CC BY 4.0, https://sketchfab.com/3d-models/b7bba7eddb13470b88eb8b24531cb6b3. Diubah: warna, helm, pose dan genggaman
 - "Jousting Helmet" oleh The Royal Armoury (Livrustkammaren), CC BY 4.0, https://sketchfab.com/3d-models/a4eea31d9d9441af9434a7da5ae46b54. Diubah: dikecilkan, dipasang di tokoh
+
+## tukang-cukur
+Toko cukur low poly, kumis kucing yang bisa dipotong, perangkap tikus, pagar yang bisa melengkung
+
+![tukang-cukur](tukang-cukur/gambar.jpg)
+
+Untuk gaya low poly (skill 3d-lowpoly-by-showerthinkerz). Kumis.ts: kumis putih untuk Kucing7 (bergetar, dipotong satu-satu, terbang), gunting dan gunting rumput. contoh/KaitCukur.ts: toko cukur lengkap (tiang berputar, kursi, kain bergaris, mesin cukur, botol, kaleng bedak, awan bedak, papan lantai catur). contoh/Film.ts: kelas Jebakan (perangkap tikus yang menjepret dan tersangkut di jari), KumisBibir (kumis panjang di bibir orang, bisa terlipat), getaran menjalar di satu kumis, jendela akar dan saraf, lorong kayu dalam dinding, papan pagar yang melengkung, kain jemuran yang menutup lensa. baju/: tambalan untuk seragam barber (build_man.py dan kit.ts), modelnya dibuat ulang dengan tools/outfits.sh barber.
+
+**Cara pakai:** Salin ke src/ proyek low poly; butuh Kucing7, Alat, kit, explain, strut, Ternak dari template skill. import { Kumis } from './Kumis'; const k = new Kumis(cat, root); tiap gambar k.set(f, (h) => frame_potong). Baju: patch -p0 tools/build_man.py < baju/build_man.patch, patch -p0 src/kit.ts < baju/kit.patch, lalu outfit='barber'.
+
+File: `Kumis.ts`, `baju/kit.patch`, `baju/build_man.patch`, `contoh/Film.ts`, `contoh/Dasar7.ts`, `contoh/KaitCukur.ts`, `contoh/Umum.ts`

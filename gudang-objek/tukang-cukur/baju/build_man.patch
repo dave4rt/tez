@@ -1,0 +1,18 @@
+@@ -5,7 +5,7 @@
+ for n in ("body","sweater"): shutil.copy(f"{PUB}/{n}.png",OUT)
+ shutil.copy(HERE+"/foto/wajah/neutral.png",OUT+"/face_neutral.png")
+ # garment, tint (r,g,b multiply after desaturating by k) for trousers+top
+-SUITS={"sweater":("male_casualsuit02",None),"police":("male_casualsuit01",(.42,.52,.85,.8)),"doctor":("male_casualsuit05",(2.6,2.6,2.6,1)),"suit":("male_elegantsuit01",None),"worker":("male_worksuit01",None),"shirt":("male_casualsuit03",None),"denim":("male_casualsuit01",(1.5,1.1,.85,.75)),"jacket":("male_casualsuit05",None),"mandi":("male_casualsuit02",None),"pasien":("male_casualsuit06",(1,1,1,1)),"istri":("female_casualsuit01",(1,1,1,1)),"ibu":("female_elegantsuit01",(1,1,1,1))}   # mandi = bathing: bare chest, swimming shorts, barefoot
++SUITS={"sweater":("male_casualsuit02",None),"police":("male_casualsuit01",(.42,.52,.85,.8)),"doctor":("male_casualsuit05",(2.6,2.6,2.6,1)),"suit":("male_elegantsuit01",None),"worker":("male_worksuit01",None),"shirt":("male_casualsuit03",None),"denim":("male_casualsuit01",(1.5,1.1,.85,.75)),"jacket":("male_casualsuit05",None),"mandi":("male_casualsuit02",None),"pasien":("male_casualsuit06",(1,1,1,1)),"barber":("male_casualsuit06",(1,1,1,1)),"istri":("female_casualsuit01",(1,1,1,1)),"ibu":("female_elegantsuit01",(1,1,1,1))}   # mandi = bathing: bare chest, swimming shorts, barefoot
+ GARMENT,TINT=SUITS[KIND]
+ bpy.ops.wm.read_factory_settings(use_empty=True)
+ def obj(path):
+@@ -98,6 +98,8 @@
+     if KIND=="doctor": q=np.clip(.80+.9*(l-.33),.62,.93)*np.array([1,1,.98]); y,x=np.mgrid[0:n,0:n]/n; jeans=((y<.45)&(x<.6))[...,None]; q=np.where(jeans,l*np.array([.5,.55,.65]),q)
+     elif KIND=="pasien":   # hospital pyjamas: pale mint with small darker dots, top and trousers alike
+         y,x=np.mgrid[0:n,0:n]; d=(((x%16)-4)**2+((y%16)-4)**2<4)|((((x+8)%16)-4)**2+(((y+8)%16)-4)**2<4); up=(np.mgrid[0:n,0:n][0]/n>.46)[...,None]; q=np.clip(.86+.5*(np.where(up,.86,np.where(l<.72,l+.22,l))-.8),.62,.97)*np.array([.76,.93,.92]); q=np.where(d[...,None],q*np.array([.55,.78,.82]),q)
++    elif KIND=="barber":   # only the folds as grey, the colours are painted by costume() in kit.ts
++        q=np.repeat(np.clip(.5+.9*(l-np.median(l)),.2,.9),3,-1)
+     elif KIND=="istri":    # warm yellow top, jeans stay
+         y=np.mgrid[0:n,0:n][0]/n; top=(y>.572)[...,None]; x=np.mgrid[0:n,0:n][1]/n; sl=((x>.72)&(y<=.572))[...,None]; m=np.median(l[top]); q=np.where(top|sl,np.clip(.80+.35*(np.clip(l,m-.08,m+.05)-.35),.6,1)*np.array([.98,.72,.16]),a[...,:3])
+     elif KIND=="ibu":      # plum blouse with light stripes, dark skirt
