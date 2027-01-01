@@ -19,6 +19,17 @@ Sumber (nama wajib ditulis di deskripsi video):
 - "Armored Guard Knight Rig" oleh DM-913, CC BY 4.0, https://sketchfab.com/3d-models/b7bba7eddb13470b88eb8b24531cb6b3. Diubah: warna, helm, pose dan genggaman
 - "Jousting Helmet" oleh The Royal Armoury (Livrustkammaren), CC BY 4.0, https://sketchfab.com/3d-models/a4eea31d9d9441af9434a7da5ae46b54. Diubah: dikecilkan, dipasang di tokoh
 
+## lorong-tikus
+Lorong tikus di balik dinding papan, terpotong seperti rumah boneka, dengan papan yang bisa lepas dan perangkap tikus
+
+![lorong-tikus](lorong-tikus/gambar.jpg)
+
+Untuk gaya low poly. LorongTikus.ts: lorong kayu 3,45 m yang terlihat dari samping (lantai, papan bercelah, dinding ujung dengan lubang tikus, langit-langit), papan berlubang satu potong yang bisa dilepas (papanB), palang untuk perangkap (palang), kelas Jebakan (kawat menjepret 0..1). Dasar7.ts: fungsi bantu yang dipakai.
+
+**Cara pakai:** Salin ke src/; butuh Kumis.ts dan contoh/Umum.ts dari objek tukang-cukur, tekstur r7_lemari dan r7_lantai dari template skill (public/). new LorongTikus(root, (n,x,y)=>tekstur); lampu dibuat sendiri, matahari dari kanan atas.
+
+File: `LorongTikus.ts`, `Dasar7.ts`
+
 ## tukang-cukur
 Toko cukur low poly, kumis kucing yang bisa dipotong, perangkap tikus, pagar yang bisa melengkung
 

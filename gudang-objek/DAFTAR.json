@@ -98,6 +98,32 @@
   ]
  },
  {
+  "nama": "lorong-tikus",
+  "judul": "Lorong tikus di balik dinding papan, terpotong seperti rumah boneka, dengan papan yang bisa lepas dan perangkap tikus",
+  "kata": [
+   "lorong",
+   "corridor",
+   "tikus",
+   "rat",
+   "mouse",
+   "perangkap",
+   "jebakan",
+   "mouse trap",
+   "papan",
+   "plank",
+   "rumah boneka",
+   "cutaway",
+   "dinding"
+  ],
+  "isi": "Untuk gaya low poly. LorongTikus.ts: lorong kayu 3,45 m yang terlihat dari samping (lantai, papan bercelah, dinding ujung dengan lubang tikus, langit-langit), papan berlubang satu potong yang bisa dilepas (papanB), palang untuk perangkap (palang), kelas Jebakan (kawat menjepret 0..1). Dasar7.ts: fungsi bantu yang dipakai.",
+  "pakai": "Salin ke src/; butuh Kumis.ts dan contoh/Umum.ts dari objek tukang-cukur, tekstur r7_lemari dan r7_lantai dari template skill (public/). new LorongTikus(root, (n,x,y)=>tekstur); lampu dibuat sendiri, matahari dari kanan atas.",
+  "file": [
+   "LorongTikus.ts",
+   "Dasar7.ts"
+  ],
+  "kredit": []
+ },
+ {
   "nama": "tukang-cukur",
   "judul": "Toko cukur low poly, kumis kucing yang bisa dipotong, perangkap tikus, pagar yang bisa melengkung",
   "kata": [
