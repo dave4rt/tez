@@ -1,0 +1,27 @@
+10 viewers.
+TEST bantal: real 72 % stayed | viewers alone 66 % | set to the other films 75 %
+TEST demam: real 86 % stayed | viewers alone 72 % | set to the other films 74 %
+TEST kucing: real 70 % stayed | viewers alone 71 % | set to the other films 81 %
+HOW FAR OFF, tested on 3 films with real numbers: up to 12 points stayed. Say this next to every estimate.
+
+A: best for 0 | of 100 people swiped, per viewer: 37, 36, 33, 39, 43, 34, 33, 39, 37, 29
+   Penonton  1 | stays | gelasnya jatuh tapi tidak pecah, cuma penyok, mau tahu kenapa dan kaisar marah atau tidak
+   Penonton  2 | stays | gelasnya jatuh tapi tidak pecah, mau tahu kenapa dan apa kaisarnya marah
+   Penonton  3 | stays | Gelasnya jatuh tapi tidak pecah, cuma penyok; mau tahu kenapa dan kaisar akan berbuat apa
+   Penonton  4 | 1.7 s | orang Romawi dan kaisar terasa seperti pelajaran sejarah, gambarnya seperti game
+   Penonton  5 | 1.0 s | terlihat seperti game lama, awalnya cuma orang melempar gelas
+   Penonton  6 | stays | gelas kaca jatuh tapi tidak pecah malah penyok, mau tahu kenapa dan apa reaksi kaisar
+   Penonton  7 | stays | gelas jatuh tapi tidak pecah, mau tahu kenapa dan kaisar marah atau tidak
+   Penonton  8 | 2.4 s | awalnya cuma orang dan gelas, seperti game lama, kamera cepat ikut gelas jadi bingung
+   Penonton  9 | stays | gelas jatuh di kaki kaisar tapi cuma penyok; mau tahu kenapa tidak pecah dan apa kaisar marah
+   Penonton 10 | stays | gelas jatuh di kaki kaisar tapi tidak pecah, mau tahu kenapa dan apa hukuman dari kaisar
+   CONCLUSION (set to bantal, demam, kucing): stayed 72 % (viewers alone 64 %), goal 75 % | cannot tell what happens: 0 | without a reason: [5] topi rajut abu-abu di istana Romawi; [4] topi rajut abu-abu di kepala orang zaman Romawi; [8] topi rajut abu-abu di kepala orang zaman Romawi; [1] topi rajut berpompom di kepala orang zaman Romawi; [9] topi rajut abu-abu di kepala orang zaman Romawi; [6] orang pakai topi kupluk rajut di istana Romawi; [7] orang zaman Romawi pakai topi rajut wol; [10] topi rajut berpompom di kepala orang zaman Romawi
+
+OLD AND NEW DATA (hook), show this to the user after every improvement:
+   test 1 | C | stayed 66 %
+   test 1 | A | stayed 66 %
+   test 1 | B | stayed 64 %
+   test 2 NEW | A | stayed 72 % (+6 to the best before)
+
+A: ULANG: stayed 72 %, goal 75 %; 8 ask what something is doing there
+Next: the best hook goes on when it has 75 % or more; under that the director weighs the reasons (agent sutradara, stage uji).

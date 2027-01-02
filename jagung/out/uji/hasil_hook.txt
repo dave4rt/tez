@@ -1,0 +1,27 @@
+10 viewers.
+TEST bantal: real 72 % stayed | viewers alone 63 % | set to the other films 75 %
+TEST demam: real 86 % stayed | viewers alone 70 % | set to the other films 75 %
+TEST kucing: real 70 % stayed | viewers alone 67 % | set to the other films 80 %
+HOW FAR OFF, tested on 3 films with real numbers: up to 11 points stayed. Say this next to every estimate.
+
+Satu: best for 5 | of 100 people swiped, per viewer: 34, 31, 24, 24, 33, 31, 31, 36, 29, 27
+   Penonton  1 | 2.2 s | awalnya cuma orang pencet tombol hijau, lalu gambar pindah cepat ke dinding dan orang lain, seperti game biasa
+   Penonton  2 | stays | orang helm merah joget lalu tersedot ke dalam lantai, mau lihat dia tenggelam atau selamat
+   Penonton  3 | stays | temannya tersedot ke dalam tanah dengan muka panik, mau tahu dia selamat atau tidak
+   Penonton  4 | stays | temannya tersedot ke dalam tanah dan panik, mau tahu apakah dia selamat
+   Penonton  5 | stays | temannya tersedot ke dalam lantai sambil panik, mau tahu dia selamat atau tidak
+   Penonton  6 | stays | temannya tersedot ke dalam lantai sampai dada, mau tahu dia selamat atau tidak dan itu tempat apa
+   Penonton  7 | stays | Orang bertopi merah tersedot ke dalam lantai dan panik, ingin tahu dia selamat atau tidak
+   Penonton  8 | 1.1 s | Awalnya cuma orang menekan tombol hijau, belum ada apa-apa. Lalu gambar loncat cepat ke dinding dan ke orang lain, tempatnya tidak jelas.
+   Penonton  9 | stays | temannya tersedot ke bawah sampai dada, mau tahu dia selamat atau tidak dan kenapa bisa begitu
+   Penonton 10 | stays | temannya tersedot ke dalam lantai dan panik, mau tahu dia selamat atau tidak
+   CONCLUSION (set to bantal, demam, kucing): stayed 79 % (viewers alone 70 %), goal 75 % | cannot tell what happens: 0 | without a reason: nothing
+
+OLD AND NEW DATA (hook), show this to the user after every improvement:
+   test 1 | DuaLantai | stayed 71 %
+   test 1 | Tombol | stayed 68 %
+   test 1 | Truk | stayed 61 %
+   test 2 NEW | Satu | stayed 79 % (+8 to the best before)
+
+Satu: LULUS
+Next: the best hook goes on when it has 75 % or more; under that the director weighs the reasons (agent sutradara, stage uji).

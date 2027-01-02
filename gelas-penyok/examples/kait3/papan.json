@@ -1,0 +1,550 @@
+{
+ "film": "kucing mandi",
+ "question": "why does the cat think he is weak?",
+ "answer_at": 21.2,
+ "lens": [
+  [
+   0.0,
+   "face of the cat"
+  ],
+  [
+   0.8,
+   "him, dancing in foam"
+  ],
+  [
+   1.97,
+   "face and pupil of the cat"
+  ],
+  [
+   2.67,
+   "his frightened face"
+  ],
+  [
+   3.3,
+   "face of the cat, it looks from him to you"
+  ],
+  [
+   4.93,
+   "the shampoo bottle"
+  ],
+  [
+   5.77,
+   "fingers in the foam, then all of him"
+  ],
+  [
+   6.53,
+   "his face under the water"
+  ],
+  [
+   7.43,
+   "the cat on the bench"
+  ],
+  [
+   8.33,
+   "the shampoo in the dark waves below the shower"
+  ],
+  [
+   9.43,
+   "the cat that jerks back"
+  ],
+  [
+   10.23,
+   "the cat and the legs that walk past"
+  ],
+  [
+   10.87,
+   "him, walking in past the lens, then the cat in the gap"
+  ],
+  [
+   12.27,
+   "the door knob, then him, dripping"
+  ],
+  [
+   13.23,
+   "the puddle, then his face"
+  ],
+  [
+   14.4,
+   "the crying mouth of the cat"
+  ],
+  [
+   16.1,
+   "the scratching paws, then the whole door"
+  ],
+  [
+   17.03,
+   "the paws under the door"
+  ],
+  [
+   17.67,
+   "his foot in the mouth of the cat, then the drag"
+  ],
+  [
+   19.23,
+   "face of the cat"
+  ],
+  [
+   19.97,
+   "him, blind with foam"
+  ],
+  [
+   21.0,
+   "his face in the water"
+  ],
+  [
+   21.97,
+   "the hand against the water, then all of him, dancing"
+  ],
+  [
+   23.2,
+   "eye of the cat in the gap"
+  ]
+ ],
+ "cast": {
+  "cat": {
+   "from": 0,
+   "by": "start: the first sentence is about the cat that sees you"
+  },
+  "him": {
+   "from": 0.73,
+   "by": "event: 0.73 the open door shows him"
+  },
+  "foam": {
+   "from": 0.73,
+   "by": "event: 0.73 he is washing himself"
+  },
+  "bottle": {
+   "from": 4.93,
+   "by": "event: 4.93 he takes shampoo"
+  },
+  "shower": {
+   "from": 0.73,
+   "by": "event: 0.73 it runs over him in the first scene and in every bathroom scene after it"
+  }
+ },
+ "shots": [
+  {
+   "from": 0.0,
+   "to": 0.73,
+   "look": "hallway door from inside, close on the cat",
+   "cast": [
+    "cat"
+   ],
+   "because": "first sentence: the cat sees you, so it opens the door",
+   "new": [
+    [
+     0.0,
+     "the cat pushes its face through the gap of the bathroom door"
+    ],
+    [
+     0.27,
+     "the door flies open and hits the wall"
+    ]
+   ]
+  },
+  {
+   "from": 0.73,
+   "to": 1.97,
+   "look": "white tiled bathroom, wide, whole body",
+   "cast": [
+    "him",
+    "cat",
+    "foam"
+   ],
+   "because": "the cat has opened the door, so we see what it sees",
+   "new": [
+    [
+     0.73,
+     "he dances in the bath, foam as hair and beard"
+    ],
+    [
+     1.27,
+     "both arms go up, he dances on, the cat stands before him"
+    ]
+   ]
+  },
+  {
+   "from": 1.97,
+   "to": 2.4,
+   "look": "hallway door from inside, close on the cat",
+   "cast": [
+    "cat"
+   ],
+   "because": "the word 'ia': what does the cat make of that",
+   "new": [
+    [
+     1.97,
+     "the lens shoots into the pupil of the cat"
+    ]
+   ]
+  },
+  {
+   "from": 2.4,
+   "to": 3.3,
+   "look": "view out of the eye of the cat, round amber rim",
+   "cast": [
+    "him",
+    "foam"
+   ],
+   "because": "the lens went through its eye, so this is its view",
+   "new": [
+    [
+     2.4,
+     "he has noticed it and throws his hands up"
+    ],
+    [
+     2.67,
+     "his knees knock, the lens crashes into his frightened face"
+    ]
+   ]
+  },
+  {
+   "from": 3.3,
+   "to": 4.93,
+   "look": "hallway door from inside, close on the cat",
+   "cast": [
+    "cat"
+   ],
+   "because": "the word 'soalnya': back to the one who does not understand",
+   "new": [
+    [
+     3.6,
+     "the cat turns its face from him to you"
+    ],
+    [
+     4.13,
+     "it tilts its head to one side"
+    ]
+   ]
+  },
+  {
+   "from": 4.93,
+   "to": 5.77,
+   "look": "white tiled bathroom, close on him",
+   "cast": [
+    "him",
+    "foam",
+    "bottle",
+    "shower"
+   ],
+   "because": "the words 'manusia perlu mandi': what a human does there",
+   "new": [
+    [
+     4.93,
+     "his hand tips the shampoo bottle over the foam"
+    ],
+    [
+     5.1,
+     "green shampoo runs into the foam, it grows"
+    ]
+   ]
+  },
+  {
+   "from": 5.77,
+   "to": 6.53,
+   "look": "white tiled bathroom, wide, whole body",
+   "cast": [
+    "him",
+    "foam",
+    "cat",
+    "shower"
+   ],
+   "because": "the words 'perlu mandi': the bath he enjoys, the same shower and dance as in the opening",
+   "new": [
+    [
+     5.77,
+     "he scrubs the foam and sways to it under the running shower"
+    ],
+    [
+     6.03,
+     "both arms go up, he dances, the cat on the bench stares (crash zoom out)"
+    ]
+   ]
+  },
+  {
+   "from": 6.53,
+   "to": 7.43,
+   "look": "white tiled bathroom, close on him",
+   "cast": [
+    "him",
+    "foam",
+    "shower"
+   ],
+   "because": "the words 'tetap bersih': foam has to come off",
+   "new": [
+    [
+     6.53,
+     "the shower head from below, water shoots out of it"
+    ],
+    [
+     6.73,
+     "the lens falls with the water to his head, the foam goes"
+    ],
+    [
+     6.97,
+     "his clean face comes out and beams"
+    ]
+   ]
+  },
+  {
+   "from": 7.43,
+   "to": 8.33,
+   "look": "bathroom, close on the cat on the bench",
+   "cast": [
+    "cat"
+   ],
+   "because": "the words 'dalam pikirannya': into the head of the cat",
+   "new": [
+    [
+     7.53,
+     "the cat lifts its face to the lens, shower drops fall before it"
+    ],
+    [
+     7.9,
+     "the shower light falls on it, it sinks its head (crash zoom to the forehead)"
+    ]
+   ]
+  },
+  {
+   "from": 8.33,
+   "to": 9.43,
+   "look": "dark sea inside the head of the cat",
+   "cast": [
+    "bottle",
+    "shower"
+   ],
+   "because": "we went into its head, so this is how it sees the water",
+   "new": [
+    [
+     8.33,
+     "the shower pours into a dark sea that fills the bathroom, the shampoo rides on it"
+    ],
+    [
+     8.8,
+     "the lens tips over into a whirl below the jets"
+    ],
+    [
+     9.1,
+     "the whirl swallows the shampoo"
+    ]
+   ]
+  },
+  {
+   "from": 9.43,
+   "to": 10.23,
+   "look": "dark flooded bathroom, close on the cat",
+   "cast": [
+    "cat"
+   ],
+   "because": "the word 'berbahaya': in its head the water has reached its paws",
+   "new": [
+    [
+     9.47,
+     "dark water runs round its paws, the cat pulls back, ears flat"
+    ]
+   ]
+  },
+  {
+   "from": 10.23,
+   "to": 12.27,
+   "look": "hallway, wide, the open bathroom door",
+   "cast": [
+    "cat",
+    "him"
+   ],
+   "because": "the words 'setiap kali kamu masuk': it happens every day",
+   "new": [
+    [
+     10.23,
+     "his bare leg lands beside the cat, it looks up"
+    ],
+    [
+     10.87,
+     "seen from inside: he struts into the bathroom past the lens"
+    ],
+    [
+     11.5,
+     "behind him stays the face of the cat in the gap"
+    ],
+    [
+     12.13,
+     "the door shuts in front of its face"
+    ]
+   ]
+  },
+  {
+   "from": 12.27,
+   "to": 14.4,
+   "look": "hallway door, knob close by, then his wet feet and face",
+   "cast": [
+    "cat",
+    "him"
+   ],
+   "because": "the words 'selalu keluar basah': the same door opens again",
+   "new": [
+    [
+     12.27,
+     "the door knob from close by"
+    ],
+    [
+     12.4,
+     "the door flies open, crash zoom out: he struts out dripping"
+    ],
+    [
+     13.23,
+     "water runs off his feet into a puddle"
+    ],
+    [
+     13.7,
+     "cut to his face, which has given up"
+    ]
+   ]
+  },
+  {
+   "from": 14.4,
+   "to": 17.03,
+   "look": "hallway, close on the crying cat, then small before the shut door",
+   "cast": [
+    "cat"
+   ],
+   "because": "the words 'terus mengeong di depan pintu': it has seen him wet every time",
+   "new": [
+    [
+     14.47,
+     "the cat cries, head thrown back"
+    ],
+    [
+     15.47,
+     "it cries again, nearer"
+    ],
+    [
+     16.1,
+     "both paws scratch at the door"
+    ],
+    [
+     16.37,
+     "the tiny cat claws up the huge door (crash zoom out)"
+    ]
+   ]
+  },
+  {
+   "from": 17.03,
+   "to": 17.67,
+   "look": "dark bathroom floor, inside, at the gap under the door",
+   "cast": [
+    "cat",
+    "him"
+   ],
+   "because": "nobody opened, so it reaches under the door",
+   "new": [
+    [
+     17.03,
+     "two paws shoot through below the door"
+    ],
+    [
+     17.2,
+     "they clap round his wet heel and pull"
+    ]
+   ]
+  },
+  {
+   "from": 17.67,
+   "to": 19.23,
+   "look": "hallway floor, low, the drag",
+   "cast": [
+    "cat",
+    "him",
+    "foam"
+   ],
+   "because": "the word 'menyelamatkanmu': it does save him. THE JOKE",
+   "new": [
+    [
+     17.67,
+     "the cat drags him by the foot, tug by tug"
+    ],
+    [
+     18.03,
+     "he slides over the floor stiff as a board and lets it happen (crash zoom out)"
+    ]
+   ]
+  },
+  {
+   "from": 19.23,
+   "to": 19.97,
+   "look": "hallway floor, close on the cat with his foot in its mouth",
+   "cast": [
+    "cat"
+   ],
+   "because": "the word 'mengira': why it does that",
+   "new": [
+    [
+     19.33,
+     "it stops pulling and lifts its eyes to you, the foot still in its mouth"
+    ],
+    [
+     19.6,
+     "the lens dives into its pupil"
+    ]
+   ]
+  },
+  {
+   "from": 19.97,
+   "to": 21.0,
+   "look": "view out of the eye of the cat, round amber rim",
+   "cast": [
+    "him",
+    "foam",
+    "shower"
+   ],
+   "because": "the word 'kesusahan': what it saw in there",
+   "new": [
+    [
+     19.97,
+     "foam over his eyes, both hands grope for the lens, the shower pours on him"
+    ]
+   ]
+  },
+  {
+   "from": 21.0,
+   "to": 23.2,
+   "look": "white tiled bathroom, close on him",
+   "cast": [
+    "him",
+    "foam",
+    "shower",
+    "cat"
+   ],
+   "because": "the words 'tidak mampu melindungi diri': the worry of the cat, then the truth",
+   "new": [
+    [
+     21.07,
+     "the shower hits him in the face, the foam goes"
+    ],
+    [
+     21.87,
+     "he holds his hand before his face, the water runs over it all the same"
+    ],
+    [
+     22.4,
+     "he throws both arms up and dances under the shower, the cat stares at you (crash zoom out)"
+    ]
+   ]
+  },
+  {
+   "from": 23.2,
+   "to": 23.73,
+   "look": "hallway door from inside, close on the cat",
+   "cast": [
+    "cat"
+   ],
+   "because": "the word 'jadi' leads into the first sentence again",
+   "new": [
+    [
+     23.2,
+     "the cat pushes its eye into the gap of the door, the film begins again"
+    ]
+   ],
+   "into_0": "the lens is already moving towards the dark gap with the eye of the cat; frame 0 is the next picture of the same move, no cut"
+  }
+ ]
+}

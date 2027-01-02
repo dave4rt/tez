@@ -1,0 +1,32 @@
+{
+ "mode": "film",
+ "names": {
+  "D6": "gelas",
+  "K7": "bantal",
+  "H8": "demam",
+  "M2": "kucing"
+ },
+ "new": [
+  "gelas"
+ ],
+ "real": {
+  "bantal": [
+   "71.6",
+   "111.6"
+  ],
+  "demam": [
+   "86",
+   "88"
+  ],
+  "kucing": [
+   "70",
+   "87"
+  ]
+ },
+ "seconds": {
+  "gelas": 54.5,
+  "bantal": 20.9,
+  "demam": 29.6,
+  "kucing": 22.7
+ }
+}

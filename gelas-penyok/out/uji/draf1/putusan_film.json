@@ -1,0 +1,13 @@
+{
+ "mode": "film",
+ "viewers": 10,
+ "lulus": {
+  "gelas": false
+ },
+ "faults": {
+  "gelas": [
+   "watched 81 %, under 100 %",
+   "dull for at least half of them: second 12, 13, 31, 32, 33, 34, 35, 36, 37, 39, 40, 41, 42, 43"
+  ]
+ }
+}

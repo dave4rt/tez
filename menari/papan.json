@@ -1,0 +1,596 @@
+{
+ "film": "Wabah Menari",
+ "question": "kenapa dia tidak bisa berhenti menari?",
+ "answer_at": 91.3,
+ "lens": [
+  [0, "telapak kaki merah di klompen pecah"],
+  [1.0, "suami di bangku"],
+  [2.2, "kaki yang menjebol batu"],
+  [3.0, "telapak bengkak"],
+  [3.8, "suami terbang"],
+  [4.95, "pintu"],
+  [6.35, "istri dan mangkuk"],
+  [8.3, "suami mencari musik"],
+  [9.25, "istri berputar"],
+  [11.1, "tangannya dan kupluk"],
+  [12.5, "tiga jendela"],
+  [13.7, "telunjuk budi di pelipisnya"],
+  [14.5, "malam, istri sendirian"],
+  [16.5, "telunjuk budi yang bergerak sendiri"],
+  [18.1, "lutut budi dan lilin"],
+  [18.95, "adonan karyo"],
+  [20.7, "rina di bak cuci, karyo besar di depannya"],
+  [22.0, "pintu-pintu"],
+  [24.2, "barisan dan istri"],
+  [25.3, "suami dan gerobak kubis"],
+  [26.4, "budi melompat"],
+  [27.2, "rina, lalu papan karyo dan suami"],
+  [28.7, "budi di tanah"],
+  [30.9, "kaki budi di udara"],
+  [31.9, "pintu-pintu dan warga"],
+  [33.0, "suami di atas kepala warga"],
+  [34.5, "bayangan panjang para penari"],
+  [36.5, "wali kota dan cangkir"],
+  [37.9, "lonceng"],
+  [39.3, "dokter"],
+  [41.0, "buku tebal"],
+  [42.0, "cap surat"],
+  [43.05, "api di bawah kaki mereka"],
+  [44.0, "dahi istri"],
+  [45.5, "telur di dahi budi"],
+  [48.0, "tepukan dokter"],
+  [49.2, "kaki suami"],
+  [50.1, "suami utuh dengan gaya jalannya"],
+  [51.1, "ember"],
+  [52.7, "gulungan perintah"],
+  [54.0, "tambur"],
+  [55.1, "papan panggung"],
+  [57.2, "penari di panggung"],
+  [58.0, "wajah istri yang tertidur"],
+  [59.4, "bangku dari rumah"],
+  [61.0, "tambur dan bangku"],
+  [62.7, "catatan dokter"],
+  [64.0, "suami di tiang"],
+  [65.5, "rina oleng"],
+  [67.6, "empat orang di lantai"],
+  [69.8, "istri berputar"],
+  [71.3, "tangan dokter di matanya"],
+  [72.7, "papan terakhir di bawah istri"],
+  [74.1, "pemukul tambur"],
+  [75.0, "tambur jebol"],
+  [76.4, "papan larangan"],
+  [77.4, "gerobak"],
+  [79.4, "sepatu merah"],
+  [81.4, "bayangan di dinding"],
+  [84.2, "sepatu merah dan lilin"],
+  [86.9, "barisan pulang dan lubang batu"],
+  [89.1, "yang berhenti satu per satu"],
+  [91.3, "klompen baru"]
+ ],
+ "cast": {
+  "istri": {
+   "from": 0,
+   "by": "start: kalimat pertama berbicara tentang dia"
+  },
+  "suami": {
+   "from": 0,
+   "by": "start: suaminya, berdiri di pintu rumah mereka sendiri"
+  },
+  "rina": {
+   "from": 12.6,
+   "by": "event: 12.6 dia membuka jendela"
+  },
+  "karyo": {
+   "from": 13.1,
+   "by": "event: 13.1 tukang roti di jendela sebelah"
+  },
+  "budi": {
+   "from": 13.9,
+   "by": "event: 13.9 tetangga yang mengejek istri dengan telunjuknya"
+  },
+  "gerobak": {
+   "from": 25.35,
+   "by": "event: 25.35 gerobak pasar di alun-alun, gerobak yang sama membawa mereka ke kapel"
+  },
+  "warga": {
+   "from": 31.6,
+   "by": "event: 31.6 semua pintu terbuka"
+  },
+  "wali kota": {
+   "from": 36.6,
+   "by": "event: 36.6 dia pemerintah kota"
+  },
+  "dokter": {
+   "from": 39.35,
+   "by": "event: 39.35 dipanggil dengan lonceng"
+  },
+  "pemusik": {
+   "from": 54.05,
+   "by": "event: 54.05 didatangkan dengan gulungan perintah"
+  },
+  "imam": {
+   "from": 79.6,
+   "by": "event: 79.6 tangannya memasang sepatu merah"
+  }
+ },
+ "shots": [
+  {
+   "from": 0,
+   "to": 2.2,
+   "look": "jalan depan rumah, siang hangat, kaki di depan lensa lalu utuh",
+   "cast": ["istri", "suami"],
+   "because": "start: kalimat pertama di puncaknya, dia sudah menari",
+   "new": [
+    [0, "istri menendang ke lensa, klompennya pecah, telapak kakinya berwarna kulit dengan tumit, bantalan dan jari yang merah, dua lepuh pipih"],
+    [0.5, "kaki telanjangnya menghantam, batu jalan retak"],
+    [1.0, "suami mundur ketakutan dan jatuh ke bangku"],
+    [1.6, "klompen kedua pecah, siang dan malam berganti"]
+   ]
+  },
+  {
+   "from": 2.2,
+   "to": 3.4,
+   "look": "jalan depan rumah, sangat dekat, lensa 35 cm di atas batu",
+   "cast": ["istri"],
+   "because": "kakinya terus menghantam titik yang sama",
+   "new": [
+    [2.33, "kakinya menjebol batu jalan dan tersangkut"],
+    [2.87, "kakinya tercabut, bengkak dan penuh lepuh"]
+   ],
+   "link": true
+  },
+  {
+   "from": 3.4,
+   "to": 5.85,
+   "look": "jalan depan rumah, lebar, lensa memutar",
+   "cast": ["istri", "suami"],
+   "because": "suami lari datang untuk menghentikannya",
+   "new": [
+    [3.73, "suami menangkap tangannya"],
+    [4.1, "suami terangkat dan terbang berputar"],
+    [4.75, "suami terlempar masuk pintu rumah"],
+    [5.13, "pintu terbanting di depan lensa"]
+   ],
+   "link": true
+  },
+  {
+   "from": 5.85,
+   "to": 8.3,
+   "look": "jalan depan rumah, pagi berkabut, batu jalan masih utuh, pintu lalu lensa mundur",
+   "cast": ["istri", "suami"],
+   "because": "pintu yang terbanting menjadi pintu yang sama di pagi pertama",
+   "new": [
+    [5.9, "cahaya siang surut jadi pagi, pintu itu terguncang dua kali dari dalam, debu rontok dari kusennya"],
+    [6.35, "istri mendobrak pintu dari dalam, mangkuk sup di tangan, klompen utuh"],
+    [7.3, "suami mengejar dengan sendok di mulut"],
+    [7.95, "hentakan pertama istri, sup dari mangkuknya tumpah ke wajah suami (LELUCON 1)"]
+   ],
+   "link": true
+  },
+  {
+   "from": 8.3,
+   "to": 9.22,
+   "look": "jalan depan rumah, dekat, wajah suami dan kaki istri",
+   "cast": ["suami", "istri"],
+   "because": "tidak ada yang memainkan apa pun, suami mencari musiknya",
+   "new": [
+    [8.45, "suami mengambil mangkuk kosong dari tangan istri dan menempelkannya ke telinga, hanya klompen yang berbunyi"]
+   ],
+   "link": true
+  },
+  {
+   "from": 9.22,
+   "to": 12.5,
+   "look": "jalan depan rumah, lensa mengitari istri setinggi pinggang",
+   "cast": ["istri", "suami"],
+   "because": "dia tidak mendengar suaminya, tubuhnya bergerak sendiri",
+   "new": [
+    [9.3, "istri berputar, kepang dan rok melayang, tangannya menyapu mangkuk dari telinga suami"],
+    [10.07, "istri melompati bangku"],
+    [11.15, "ayunan tangan kanannya menampar kupluk suami sampai menutup mata"],
+    [11.9, "ayunan kirinya mendorong suami yang tidak bisa melihat ke tiang rumah, papan nama di atasnya berdentang"]
+   ],
+   "link": true
+  },
+  {
+   "from": 12.5,
+   "to": 14.48,
+   "look": "jendela tetangga, siang, lensa naik melewati papan nama, tiga jendela dalam satu gambar",
+   "cast": ["rina", "budi", "karyo"],
+   "because": "papan nama yang berdentang membangunkan tetangga di atasnya",
+   "new": [
+    [12.6, "rina membuka jendela"],
+    [13.1, "karyo membuka jendela di sebelahnya, tepung di tangan"],
+    [13.9, "budi mengetuk pelipisnya dengan telunjuk dan tertawa mengejek istri"]
+   ],
+   "link": true
+  },
+  {
+   "from": 14.48,
+   "to": 16.5,
+   "look": "jalan depan rumah, malam, dari sisi bahu budi di jendela menunduk ke jalan",
+   "cast": ["budi", "istri", "suami"],
+   "because": "budi masih tertawa, tetapi hari sudah gelap dan istri belum berhenti",
+   "new": [
+    [14.8, "langit menggelap, lampu jendela padam satu per satu, tawa budi hilang"],
+    [15.9, "istri menari sendirian di bawah bulan, hentakannya meretakkan batu, suami yang tertidur di bangku terlonjak"]
+   ],
+   "link": true
+  },
+  {
+   "from": 16.5,
+   "to": 18.76,
+   "look": "jendela tetangga, malam, sangat dekat telunjuk dan wajah budi",
+   "cast": ["budi"],
+   "because": "irama dari bawah sampai ke telunjuk yang tadi mengejek",
+   "new": [
+    [16.55, "telunjuk budi naik sendiri dan mengetuk pelipisnya seirama klompen di bawah"],
+    [17.3, "budi menangkap telunjuk itu dengan tangan lain, tangan itu ikut mengetuk"],
+    [18.2, "lutut budi menghantam kusen, lilinnya padam"]
+   ],
+   "link": true
+  },
+  {
+   "from": 18.76,
+   "to": 21.92,
+   "look": "gang rumah, siang, dari dalam toko roti, pintu rina terbuka di seberang",
+   "cast": ["karyo", "rina"],
+   "because": "hal yang sama kini masuk ke rumah lain",
+   "new": [
+    [18.95, "karyo membanting adonan roti ke meja"],
+    [19.95, "kaki karyo mulai menghentak, adonan terlempar dan menempel di langit-langit"],
+    [20.8, "di balik pintunya di seberang gang rina menghentak di dalam bak cuci, air menyembur"],
+    [21.55, "adonan lepas dari langit-langit dan menutup kepala karyo yang besar di depan, dia tetap menari (LELUCON 2)"]
+   ]
+  },
+  {
+   "from": 21.92,
+   "to": 24.2,
+   "look": "gang rumah, lensa terbang menyusuri pintu",
+   "cast": ["karyo", "rina", "budi"],
+   "because": "setiap hentakan membuka pintu berikutnya",
+   "new": [
+    [22.0, "rina menari keluar dari pintunya, air bak tumpah ke gang bersamanya"],
+    [22.7, "pintu kedua terbuka, budi berpegangan pada kusen, kakinya menariknya keluar dengan baju tidur"],
+    [23.35, "karyo menerobos pintu toko, adonan masih di kepala"],
+    [23.95, "pintu toko copot dari engselnya dan roboh ke arah lensa, ketiganya menghentak di atasnya"]
+   ],
+   "link": true
+  },
+  {
+   "from": 24.2,
+   "to": 26.0,
+   "look": "mulut alun-alun, siang, rendah dari depan barisan, rumah istri dan lubang batu di belakang",
+   "cast": ["istri", "rina", "budi", "karyo", "suami", "gerobak"],
+   "because": "gang itu keluar di depan rumah istri, dan jalannya terbuka ke alun-alun",
+   "new": [
+    [24.3, "barisan menyapu istri dari tepi lubang batu, kakinya sudah merah tanpa klompen, semua jatuh ke satu irama"],
+    [25.35, "suami merentangkan tangan di depan gerobak kubis dan telur, barisan menerjangnya, adonan lepas dari karyo, kubis menggelinding ke lensa"]
+   ],
+   "link": true
+  },
+  {
+   "from": 26.0,
+   "to": 28.6,
+   "look": "alun-alun, siang, lensa menyusul dari penari ke penari",
+   "cast": ["budi", "rina", "karyo", "suami", "gerobak"],
+   "because": "tidak ada yang mengendalikan kakinya",
+   "new": [
+    [26.45, "budi melompati bak air"],
+    [27.05, "rina berputar, air dari roknya memercik ke lensa"],
+    [27.75, "karyo menghentak ujung papan gerobak, ujung lainnya melontarkan kubis ke wajah suami yang baru bangun (LELUCON 3)"]
+   ],
+   "link": true
+  },
+  {
+   "from": 28.6,
+   "to": 31.5,
+   "look": "alun-alun, dekat, budi di tanah",
+   "cast": ["budi", "istri"],
+   "because": "budi yang paling banyak melompat kehabisan napas",
+   "new": [
+    [28.8, "budi roboh telentang"],
+    [30.25, "tangan budi menepuk tanah minta ampun"],
+    [30.95, "kaki budi terus menari di udara (LELUCON 4)"]
+   ],
+   "link": true
+  },
+  {
+   "from": 31.5,
+   "to": 34.3,
+   "look": "alun-alun, lensa naik dari tanah bersama suami sampai ke atas atap",
+   "cast": ["warga", "istri", "suami", "budi", "rina", "karyo"],
+   "because": "kaki budi menular ke setiap rumah di sekitarnya",
+   "new": [
+    [31.6, "pintu-pintu di semua sisi terbuka, warga menghambur keluar menari"],
+    [33.1, "puluhan warga memenuhi jalan, suami terjepit sampai terangkat dan terbawa di atas kepala mereka (LELUCON 5)"]
+   ],
+   "link": true
+  },
+  {
+   "from": 34.3,
+   "to": 36.5,
+   "look": "alun-alun, dari atap, matahari turun lalu malam berbulan",
+   "cast": ["warga", "istri"],
+   "because": "lensa tinggal di atas dan waktu yang berlari",
+   "new": [
+    [34.6, "matahari turun, bayangan puluhan penari memanjang dan merayap ke dinding balai kota"],
+    [36.0, "malam jatuh, jendela-jendela menyala, bayangan bulan mereka tetap menari di dinding itu"]
+   ],
+   "link": true
+  },
+  {
+   "from": 36.5,
+   "to": 38.9,
+   "look": "balkon balai kota, pagi, dari samping wali kota dengan kerumunan di bawah",
+   "cast": ["wali kota", "warga"],
+   "because": "bayangan itu memanjat sampai ke balkon dan balai kota bergetar oleh ratusan kaki",
+   "new": [
+    [36.6, "hari terang, wali kota mendorong pintu balkon, cangkirnya berjalan sendiri di pagar karena getaran"],
+    [37.9, "wali kota membunyikan lonceng tangan"],
+    [38.6, "cangkir jatuh dari pagar balkon, lensa ikut jatuh bersamanya"]
+   ],
+   "link": true
+  },
+  {
+   "from": 38.9,
+   "to": 40.95,
+   "look": "alun-alun, pagi, dokter di antara penari",
+   "cast": ["dokter", "istri", "warga"],
+   "because": "lonceng memanggil dokter dan cangkir itu jatuh tepat ke arahnya",
+   "new": [
+    [39.35, "cangkir pecah di topi dokter yang menembus barisan dengan tas besar"],
+    [40.2, "dokter menangkap kaki istri dan memeriksa lepuhnya, dia ikut terseret"]
+   ],
+   "link": true
+  },
+  {
+   "from": 40.95,
+   "to": 43.95,
+   "look": "kantor wali kota, meja kayu, lampu lilin",
+   "cast": ["dokter", "wali kota"],
+   "because": "dokter membawa hasil pemeriksaan ke wali kota",
+   "new": [
+    [41.05, "dokter menggebrak buku tebal di meja, debu terbang"],
+    [42.0, "wali kota mencap surat keputusan bergambar klompen yang menari"],
+    [43.2, "hentakan cap menggulingkan lilin, surat terbakar di lantai, keduanya menginjak apinya sampai seperti ikut menari (LELUCON 6)"]
+   ]
+  },
+  {
+   "from": 43.95,
+   "to": 47.9,
+   "look": "alun-alun, siang, sangat dekat dahi istri lalu dahi budi",
+   "cast": ["dokter", "budi", "istri", "gerobak"],
+   "because": "api di surat itu memberi dokter gagasan bahwa mereka terbakar dari dalam",
+   "new": [
+    [44.1, "dokter menempelkan tangan ke dahi istri dan tersentak kepanasan"],
+    [45.6, "dokter mengambil telur dari gerobak pasar dan memecahkannya di dahi budi"],
+    [46.5, "telur mendesis dan matang di dahi yang terus bergoyang"],
+    [47.5, "telur matang meluncur ke mulut budi, dia mengunyah sambil menari (LELUCON 7)"]
+   ]
+  },
+  {
+   "from": 47.9,
+   "to": 49.9,
+   "look": "alun-alun, siang, sedang, suami di antara dokter dan istri",
+   "cast": ["dokter", "suami", "istri"],
+   "because": "telur matang itu bukti bagi dokter, tetapi suami tidak setuju",
+   "new": [
+    [48.1, "dokter bertepuk tangan memberi irama kepada istri, suami menangkap kedua tangannya supaya berhenti"],
+    [49.3, "kaki suami sendiri menghentak dan meretakkan batu persis seperti kaki istrinya, dia melongo (KEJUTAN)"]
+   ],
+   "link": true
+  },
+  {
+   "from": 49.9,
+   "to": 52.55,
+   "look": "alun-alun, siang, suami utuh lalu rendah di ember",
+   "cast": ["suami", "dokter"],
+   "because": "suami tidak percaya kakinya sendiri dan mau pulang",
+   "new": [
+    [50.1, "suami berjalan pergi dengan gaya peragawatinya, tangan di pinggang, kakinya berbelok sendiri dan menarikan dia kembali mundur (LELUCON 8)"],
+    [51.1, "dokter menyorongkan ember dari bak air untuk menampung penyakitnya"],
+    [51.95, "hanya klompen suami yang jatuh ke ember, airnya menyembur ke wajah dokter (LELUCON 9)"]
+   ],
+   "link": true
+  },
+  {
+   "from": 52.55,
+   "to": 55.1,
+   "look": "alun-alun, siang, dari ember naik ke balkon lalu turun bersama gulungan",
+   "cast": ["pemusik", "wali kota", "warga"],
+   "because": "wali kota melihat saran dokter dari balkon dan menambah iramanya",
+   "new": [
+    [52.8, "wali kota melempar gulungan perintah dari balkon, gulungan itu terbentang sampai ke tanah"],
+    [54.05, "pemusik masuk di atas gulungan itu memukul tambur raksasa di perutnya, debu dan kubis meloncat"]
+   ],
+   "link": true
+  },
+  {
+   "from": 55.1,
+   "to": 57.85,
+   "look": "panggung, lapangan di tembok kota, sore keemasan, lensa menyusur lantai",
+   "cast": ["warga", "istri", "suami", "wali kota", "pemusik"],
+   "because": "irama tambur butuh lantai yang lebih besar",
+   "new": [
+    [55.15, "dentuman tambur merobohkan deretan papan tegak satu per satu, semuanya menjadi lantai panggung"],
+    [56.3, "wali kota menarik tali, umbul-umbul terbentang di tiangnya"],
+    [57.3, "para penari tumpah ke atas panggung, suami memeluk bangku dari rumahnya, lantainya melengkung"]
+   ]
+  },
+  {
+   "from": 57.85,
+   "to": 60.4,
+   "look": "panggung, sangat dekat wajah istri lalu turun ke bangku",
+   "cast": ["istri", "suami"],
+   "because": "lensa memilih orang pertama dari semua penari",
+   "new": [
+    [57.95, "mata istri terpejam, kepalanya jatuh ke bahu, keringatnya menetes, kakinya tetap menghentak dalam tidur"],
+    [59.3, "suami menyorongkan bangku dari rumah mereka, lutut istri menekuk dan badannya turun"]
+   ],
+   "link": true
+  },
+  {
+   "from": 60.4,
+   "to": 62.65,
+   "look": "panggung, bangku dan tambur dalam satu gambar",
+   "cast": ["istri", "suami", "pemusik"],
+   "because": "tinggal satu jari lagi dia duduk",
+   "new": [
+    [61.05, "tambur berdentum tepat sebelum dia duduk"],
+    [61.55, "kakinya menyentak badannya tegak lagi, bangku terpental ke perut suami"],
+    [62.3, "tangannya masih menggapai bangku sementara kakinya menjauh"]
+   ],
+   "link": true
+  },
+  {
+   "from": 62.65,
+   "to": 65.3,
+   "look": "panggung, dari samping, pejabat di tepi panggung",
+   "cast": ["dokter", "wali kota", "suami"],
+   "because": "dokter melihat bahwa obatnya membuat semuanya lebih cepat",
+   "new": [
+    [62.8, "dokter mencoret catatannya sampai kertasnya robek, di belakangnya para penari makin cepat"],
+    [64.0, "suami memeluk tiang umbul-umbul, kakinya menariknya mendatar sampai tiang itu tercabut"],
+    [64.85, "umbul-umbul jatuh menutupi dokter dan wali kota"]
+   ],
+   "link": true
+  },
+  {
+   "from": 65.3,
+   "to": 67.6,
+   "look": "panggung, miring, tepi panggung",
+   "cast": ["rina", "karyo", "budi", "suami"],
+   "because": "tiang yang tercabut membuat lantai panggung miring sebelah",
+   "new": [
+    [65.5, "rina oleng dan menarik baju karyo"],
+    [66.8, "karyo menarik budi, budi menarik suami"]
+   ],
+   "link": true
+  },
+  {
+   "from": 67.6,
+   "to": 69.75,
+   "look": "panggung, rendah di lantai panggung",
+   "cast": ["rina", "karyo", "budi", "suami"],
+   "because": "yang satu menarik yang lain",
+   "new": [
+    [67.65, "empat orang tersungkur berurutan ke arah lensa, papan di bawah mereka retak"],
+    [68.9, "suami mendorong badannya bangun, kakinya membelah ke samping (LELUCON 10)"]
+   ],
+   "link": true
+  },
+  {
+   "from": 69.75,
+   "to": 73.95,
+   "look": "panggung, sore, lensa berputar pelan bersama istri",
+   "cast": ["istri", "dokter", "suami"],
+   "because": "di tengah orang yang jatuh hanya dia yang masih tegak",
+   "new": [
+    [69.85, "istri berputar di antara orang yang jatuh"],
+    [71.3, "dokter melambaikan tangan di depan matanya, dia tidak berkedip"],
+    [72.8, "papan yang retak runtuh di sekeliling istri, dokter amblas dengan tangan masih melambai, istri terus berputar di papan terakhir (LELUCON 11)"]
+   ],
+   "link": true
+  },
+  {
+   "from": 73.95,
+   "to": 77.3,
+   "look": "panggung, senja, sisa panggung dan tambur di depan",
+   "cast": ["wali kota", "pemusik", "istri"],
+   "because": "panggungnya hancur dan dia masih menari, wali kota sudah cukup melihat",
+   "new": [
+    [74.2, "wali kota merebut pemukul tambur"],
+    [75.05, "kaki wali kota menjebol kulit tambur, semua sunyi"],
+    [76.4, "wali kota memaku sepotong papan panggung bergambar klompen dicoret, pemukul tambur jadi palunya"],
+    [77.1, "kaki wali kota yang masih di dalam tambur mengetuk sendiri, dia cepat memeganginya (LELUCON 12)"]
+   ],
+   "link": true
+  },
+  {
+   "from": 77.3,
+   "to": 79.35,
+   "look": "jalan bukit, fajar, gerobak dari samping",
+   "cast": ["istri", "suami", "rina", "budi", "karyo", "dokter", "gerobak"],
+   "because": "menari dilarang, jadi mereka diangkut pergi",
+   "new": [
+    [77.5, "dokter menarik gerobak pasar penuh kaki yang masih menendang"],
+    [78.6, "hentakan serempak menjungkitkan gerobak, dokter terangkat bergantung di batang penariknya (LELUCON 13)"]
+   ]
+  },
+  {
+   "from": 79.35,
+   "to": 81.4,
+   "look": "kapel, lilin, dekat kaki istri",
+   "cast": ["istri", "imam"],
+   "because": "gerobak itu sampai di kapel di atas bukit",
+   "new": [
+    [79.6, "tangan imam memasang sepatu merah di kaki istri yang masih menendang"],
+    [80.7, "air suci menetes ke sepatu, kakinya berhenti untuk pertama kali"]
+   ]
+  },
+  {
+   "from": 81.4,
+   "to": 84.15,
+   "look": "kapel, dinding dengan bayangan besar",
+   "cast": ["istri", "suami", "rina", "budi", "karyo"],
+   "because": "kakinya sudah tenang, tetapi lensa naik ke dinding dan bayangannya belum",
+   "new": [
+    [81.55, "bayangan di dinding menari sendiri, kelima orang di depannya tidak bergerak"],
+    [82.9, "bayangan istri menarik kakinya, tubuhnya ikut tersentak"]
+   ],
+   "link": true
+  },
+  {
+   "from": 84.15,
+   "to": 86.9,
+   "look": "kapel, lebar, lilin padam, cahaya senja dari pintu",
+   "cast": ["istri", "suami", "rina", "budi", "karyo"],
+   "because": "bayangan menang atas tubuhnya",
+   "new": [
+    [84.3, "sepatu merah menghentak lantai kapel, semua orang ikut tersentak menari lagi"],
+    [85.5, "angin hentakan memadamkan lilin satu per satu, bayangannya hilang, orangnya tetap menari"],
+    [86.4, "pintu kapel terdorong terbuka, kaki mereka menyeret mereka keluar ke cahaya senja"]
+   ],
+   "link": true
+  },
+  {
+   "from": 86.9,
+   "to": 88.95,
+   "look": "jalan depan rumah, matahari terbenam, barisan pulang",
+   "cast": ["istri", "suami", "rina", "budi", "karyo"],
+   "because": "kapel tidak menolong, tinggal jalan pulang",
+   "new": [
+    [87.0, "barisan penari terseret pulang, sepatu merah istri tersangkut di lubang batu dan tertinggal"],
+    [88.2, "suami menangkap tangan istrinya lagi seperti di awal, kali ini dia ikut berputar bersamanya"]
+   ]
+  },
+  {
+   "from": 88.95,
+   "to": 91.3,
+   "look": "jalan depan rumah, biru fajar, lensa turun pelan",
+   "cast": ["istri", "suami", "rina", "budi", "karyo"],
+   "because": "langkah mereka makin jarang",
+   "new": [
+    [89.2, "budi berhenti dan merosot di dinding"],
+    [90.1, "rina berhenti, karyo rebah di bahunya"],
+    [90.9, "putaran suami dan istri habis, kaki keduanya berhenti bersamaan, debu turun"]
+   ],
+   "link": true
+  },
+  {
+   "from": 91.3,
+   "to": 93.16,
+   "look": "jalan depan rumah, siang hangat, lubang sudah ditambal batu baru, dekat kaki istri dan suami",
+   "cast": ["istri", "suami"],
+   "because": "semua tenang, biru fajar menjadi siang, hanya telapaknya yang masih merah",
+   "new": [
+    [91.45, "suami dari belakang istri menjatuhkan sepasang klompen baru di depannya, kakinya masuk"],
+    [92.35, "klompen itu mengetuk sendiri satu kali, mulut suami terbuka"],
+    [92.8, "kakinya melesat naik ke lensa, klompennya mulai retak"]
+   ],
+   "link": true,
+   "into_0": "kaki berklompen baru yang melesat naik adalah tendangan di gambar 0; suami sejak 91.3 sudah berada setengah langkah di belakang kanan istri (tidak berlutut), jadi dia sudah di tempatnya dengan mulut terbuka, juga memakai klompen baru; lubang sudah ditambal, jadi batu jalannya utuh seperti di gambar 0; lensa naik bersama kaki sampai 1,2 m dan tiba di posisi gambar 0"
+  }
+ ]
+}

@@ -1,0 +1,294 @@
+{
+ "film": "Kucing basah (example on paper, never rendered: the user's narration word for word, second version after the director's orders)",
+ "question": "why does a bit of water drive the cat this mad, and what will it cost it?",
+ "answer_at": 21.6,
+ "cast": {
+  "him": {
+   "from": 0,
+   "by": "start: it is his cat and he is washing it"
+  },
+  "cat": {
+   "from": 0,
+   "by": "start: it is the one being washed, first words 'ketika kucingmu'"
+  },
+  "tiger": {
+   "from": 20.6,
+   "by": "word: liar"
+  }
+ },
+ "shots": [
+  {
+   "from": 0,
+   "to": 3.8,
+   "look": "bathroom, warm evening light, close",
+   "cast": [
+    "him",
+    "cat"
+   ],
+   "because": "he washes his cat and the water from the shower head in his hand hits it",
+   "new": [
+    [
+     0.0,
+     "the soaked cat jumps, claws a hand's breadth from his face, the water still falling behind it"
+    ],
+    [
+     0.3,
+     "it hits his face and holds on with four paws, one eye of his stays free"
+    ],
+    [
+     1.3,
+     "he staggers blind into the bottle shelf, it breaks, bottles rain on both"
+    ],
+    [
+     2.3,
+     "he pulls at the cat, it gets as long as rubber"
+    ],
+    [
+     3.2,
+     "his foot lands on the soap that fell from the shelf and shoots away"
+    ]
+   ]
+  },
+  {
+   "from": 3.8,
+   "to": 8.4,
+   "look": "in the tub, split view above and under water, cold blue",
+   "cast": [
+    "him",
+    "cat"
+   ],
+   "because": "he slips on the soap and falls into the full tub with the cat",
+   "new": [
+    [
+     3.8,
+     "he crashes into the tub, the wave swallows the lens"
+    ],
+    [
+     4.7,
+     "the cat paddles past the lens, he sinks below it"
+    ],
+    [
+     5.7,
+     "the cat uses his face as a step and climbs onto his beanie like onto an island"
+    ],
+    [
+     6.9,
+     "the beanie sinks under the weight, bubbles, the cat rows with it"
+    ],
+    [
+     7.9,
+     "it kicks off from his head and flies out through the open window, the lens after it"
+    ]
+   ]
+  },
+  {
+   "from": 8.4,
+   "to": 11.4,
+   "look": "balcony under a roof, warm lamp, grey rain behind the railing",
+   "cast": [
+    "him",
+    "cat"
+   ],
+   "because": "the cat landed outside the window, he climbs after it with the hair dryer that hung beside the shelf",
+   "new": [
+    [
+     8.4,
+     "the cat lands on the balcony table, he climbs through the window, dripping, dryer in his hand"
+    ],
+    [
+     9.5,
+     "hot air blows the fur up to a ball"
+    ],
+    [
+     10.8,
+     "the ball gets so big that it presses him against the railing"
+    ]
+   ]
+  },
+  {
+   "from": 11.4,
+   "to": 12.4,
+   "look": "inside the fur, the cat's face above at the edge, orange glow",
+   "cast": [
+    "cat"
+   ],
+   "because": "the ball swells until the fur closes in front of the lens",
+   "new": [
+    [
+     11.4,
+     "hairs snap shut like a gate and lock a warm ball of air in, the cat above closes its eyes"
+    ]
+   ]
+  },
+  {
+   "from": 12.4,
+   "to": 13.0,
+   "look": "balcony under a roof, warm lamp, grey rain behind the railing",
+   "cast": [
+    "him",
+    "cat"
+   ],
+   "because": "the wind has turned and blows the rain under the roof",
+   "new": [
+    [
+     12.4,
+     "a gust throws rain at the ball, it bounces off the hairs, the ball tips on the railing"
+    ]
+   ]
+  },
+  {
+   "from": 13.0,
+   "to": 16.0,
+   "look": "street in front of the house, grey rain, wide",
+   "cast": [
+    "him",
+    "cat"
+   ],
+   "because": "the gust has tipped the round cat over the railing, into the rain we have seen behind it",
+   "new": [
+    [
+     13.0,
+     "the ball rolls off the railing, he misses its tail and runs for the door"
+    ],
+    [
+     13.8,
+     "rain shoots the fur flat, the ball shrinks to a thin cat beside a storm drain"
+    ],
+    [
+     14.8,
+     "the wet fur pulls it down, it cannot lift a paw, warm steam leaves its back"
+    ],
+    [
+     15.6,
+     "the water in the gutter sweeps it into the drain, he runs up and grabs only water"
+    ]
+   ]
+  },
+  {
+   "from": 16.0,
+   "to": 19.9,
+   "look": "inside the drain pipe, dark blue, very close",
+   "cast": [
+    "cat"
+   ],
+   "because": "the gutter washed it in",
+   "new": [
+    [
+     16.0,
+     "it slides through the dark pipe, the lens in front of its face"
+    ],
+    [
+     17.8,
+     "its teeth chatter so hard that rings run over the water"
+    ],
+    [
+     18.9,
+     "it climbs the wall in slow stiff steps and slides back"
+    ]
+   ]
+  },
+  {
+   "from": 19.9,
+   "to": 22.5,
+   "look": "jungle pool at sunset",
+   "cast": [
+    "cat",
+    "tiger"
+   ],
+   "because": "the pipe ends in the wild and the water spits it out",
+   "into_0": "the tiger's front paws smash into the pool right before the cat, the splash flies at its head and fills the picture; frame 0 is water around the same head at the same size, now from the shower head in his hand, and the cat jumps",
+   "new": [
+    [
+     19.9,
+     "the pipe spits the cat into a jungle pool, the pipe end stays in the picture"
+    ],
+    [
+     20.6,
+     "the tall grass opens, a whole tiger's head comes out"
+    ],
+    [
+     21.6,
+     "the tiger leaps, the cat's stiff legs stay stuck"
+    ]
+   ]
+  }
+ ],
+ "lens": [
+  [
+   0,
+   "the cat's claws and open mouth in front of his face"
+  ],
+  [
+   1.2,
+   "him whole, the bottle shelf behind"
+  ],
+  [
+   2.2,
+   "the cat, long as rubber between his hands"
+  ],
+  [
+   3.1,
+   "his foot and the soap"
+  ],
+  [
+   3.9,
+   "both in the tub, half above, half under water"
+  ],
+  [
+   5.6,
+   "the cat on his beanie"
+  ],
+  [
+   7.0,
+   "his face under water, the rowing legs above"
+  ],
+  [
+   8.5,
+   "balcony, both whole"
+  ],
+  [
+   9.6,
+   "the fur in the hot air, close"
+  ],
+  [
+   10.6,
+   "the ball and his squeezed face"
+  ],
+  [
+   11.4,
+   "inside the fur, the cat's face at the edge"
+  ],
+  [
+   12.4,
+   "the ball tips on the railing"
+  ],
+  [
+   13.2,
+   "street, both whole"
+  ],
+  [
+   14.7,
+   "the paw that does not come up"
+  ],
+  [
+   16.0,
+   "the cat's face in the dark pipe"
+  ],
+  [
+   18.8,
+   "the cat on the pipe wall, its paws"
+  ],
+  [
+   19.9,
+   "pool, pipe end, tall grass"
+  ],
+  [
+   20.7,
+   "the tiger's head"
+  ],
+  [
+   21.6,
+   "the cat's stiff legs, the tiger in the air behind"
+  ]
+ ]
+}

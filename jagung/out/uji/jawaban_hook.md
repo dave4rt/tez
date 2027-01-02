@@ -1,0 +1,5 @@
+1 | ya | H3 dibuat baru: siku tangan yang di pinggang menekan tombol sambil lewat (tombol setinggi siku, bukan pinggul), isi jatuh tertutup di selang kain, dia tidak pernah menengadah, satu potongan di 50 ke lubang atap, tangga yang makin jauh, topi meluncur lurus, akhir di anak tangga kosong, lalu tanganmu di tangga luar
+2 | ya | botol minum dibuang; tangan teman dengan butiran kering, lalu lensa mundur sampai keduanya terlihat, KAMU menepuk debu di bahu; debu keluar dari ruang mesin yang terbuka di belakangnya
+3 | ya | kotak tombol di luar, menara terbelah tanpa kaca, sekrup besar di bawah, teman berjoget di atas kerak tebal, kerak retak di 44
+4 | ya | lensa di dalam kotak, wajah utuh di belakang tombol, mundur menyusuri kabel ke sekrup besar, potongan di 46 ke lantai kerak di depan sepatunya, dia yang turun, lensa diam
+5 | ya | tidak ada pusaran, lereng meluncur lurus ke tengah, topi meluncur dan tidak berputar; akhir H1 di KAMU, H2 di topi, H3 di anak tangga kosong; tidak ada terbang lewat atap di H2

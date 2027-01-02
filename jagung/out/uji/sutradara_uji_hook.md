@@ -1,0 +1,33 @@
+ULANG
+
+Biggest weakness (DuaLantai): the first second shows two small men in front of 2.5 metres of brown wall. The two things that really hold viewers, the huge green button and a friend who fights for his life, are either small or not there.
+
+**What the viewers' reasons are worth**
+- Shared and true: people small + brown wall (5, 7, 9). It is in the first four pictures of the sheet and comes back at 156, where one picture is nothing but brown.
+- Shared and true: "why does he dance on a pile in a tank" (6 of 10: 3, 5, 7, 8, 9, 10). He dances on a block on a heap, nothing under his boots breaks, and nobody sees how he got in.
+- What holds: the green button (8 of 10 in Tombol, 7 who stay and 9, who distrusts it), the friend suddenly sucked in (all 7 who stay). In Truk five named one more thing: **he does not reach the ladder** (2, 4, 6, 8, 10). That goes into DuaLantai: the ladder also explains how he got in.
+- Taste: "cartoon", "cheap animation" (5, 7, 9 swiped all three hooks). Low poly is the user's style and stays; only light and size can help there.
+- Against the words: "exaggerated" (9). Ignore.
+- 71 and 68 % lie closer together than the error of the test (up to 13 points). DuaLantai goes on because its fault is easy to remove, not because it has clearly won.
+
+**Orders for DuaLantai (one take, no cut, frames 0-166)**
+
+1. **Frames 0-16, new first picture.** Wrong: YOU are a quarter of the picture, the button is a coin at the edge. Show: lens in front of the open box, 0.7-0.9 m from the button, height about 1.35 m, fov about 58, tilted 4 degrees. YOUR face with cap at the upper right, a third of the picture high (12-48 % from the top), turned three quarters to the lens, eyes on the button. The green button at the lower left, 40-50 % of the picture wide, its centre at about 80 %, so that the caption (68 %) lies on neither. Frame 0: the flat hand is a hand's breadth above it and falling. 5: contact, button in, green light on his chin and palm, box and lens shake. 6-16: the lens stays, the box hums, the pompom trembles. Behind him only bright corrugated steel and a strip of sky. No friend in this picture.
+
+2. **Frames 16-28 and everywhere: the brown wall goes.** Wrong: the cut through the load is the "big brown wall". Show: the front wall of the tower stands, silver corrugated steel, from the ground up to a hand's breadth above the crust. Only above that is the front open. The load is whole behind it, no cut surface (`belah` off), also no brown band at the lower edge at 78-150. The lens climbs past his pompom, close along the steel, the yellow outside ladder at the right edge. The shaking runs up the wall just ahead of the lens: dust jumps from one row of rivets after the other. So the viewer sees the button travel to the friend's feet, without screw or cogs. Leave the machine out of the picture. While the lens passes the rim, the light changes from warm afternoon below to the cool blue-grey of Tombol above; the crust is grey, not brown.
+
+3. **Frames 28-40, the friend at work.** Wrong: disco on a heap. Show: a flat hard crust from wall to wall like a floor, no pedestal, no mound. He is 65-70 % of the picture high, lens 2.7 m away at belt height, looking up slightly, fov 50. Beside him hangs the yellow inside ladder of the Truk hook, coming down out of the light of the roof hole, lowest rung at his belt. A shaft of cold light on him and a bright round spot at his boots, the back wall two steps darker, so that red cap, grin and striped shirt stand out. The dance IS the work: at 30 one boot comes down and a hard clump bursts under it, crumbs and dust fly; hips swing, the other boot goes up. This stays the one joke.
+
+4. **Frames 40-98, he fights and misses the ladder.** Wrong: he sinks with spread arms and does nothing against it. Show: 40: the second boot lands and the whole floor drops, he is in to the knees (shake, the bigger blow, 1.3 s). 42-52: shocked look down, lens closes to 1.6 m. 52-60: he throws his right hand to the lowest rung and holds it. 60-82: the ground runs away straight to the middle, his body goes down, belt, then ribs, the arm gets longer and longer, the ladder sways. 78-84: one crash zoom, fingers and face in the same picture. 82: the fingers slip off (small shake). 84-98: he is in to the armpits, the open hand 40 cm under the swinging rung, the gap grows. Face at 22-50 % of the height all the time: at 54-66 and 96-114 the caption now lies on his mouth or chin.
+
+5. **Frames 98-150, one clean way down.** Wrong: at 108 the head sits in a round dark hole like a cut-off head; at 120 only fingertips are left, at 132 the whole forearm comes out again; the cap leaves the picture. Show: the grit closes tightly round neck and collar, no dark ring, no gap. The arm stays up from 98 on and never rises again. 104: the cap is knocked off by the rung swinging back, falls and slides half a metre, and stays in the picture to the end of this view. 108-118: the head goes under behind the running crumbs. 124-150: hand and forearm (a third of the picture high) and the red cap (a fifth of the width) side by side, dry grit running out of the open palm. The hand sinks slowly to the wrist. The lens only drifts closer, no turn.
+
+6. **Frames 150-177, the end without brown and without an empty picture.** Wrong: one picture of plain brown at 156, one of plain beige at 174. Show: 150-158 the lens slides back over the rim and straight down the silver wall, dust trickling down it, no stop in a wide view. 158-166: YOU at the box, face and shoulders half the picture high, green light on the cheek, bored; dust from above lands on your cap and shoulder, you brush it off and do not look up. 166-173: the next, thicker load of dust falls from the same seam in front of the lens. It hides everything for 3 frames at most, then the outlines of both men and the bicycle show through. 177: bright morning, clear.
+
+For the light in all views: warm key from the side, a thin bright edge on cap and shoulders, clear shadows under the feet. The sky at the button is late afternoon, pale blue to gold, not violet and pink; that sky looks most like an old game.
+
+For the storyboard: the inside ladder must be there when he comes in (9.6-10.8 s), when he leaves (24 s) and at the real fall (42-48 s). The first clump must break the same way at 11-13 s.
+
+**Tombol: no second round.** Its best picture moves into DuaLantai (order 1); then both would open with the same button, the same face and the same friend. Reserve only, if DuaLantai stays under 75 %: Tombol without the screw. Frames 0-18 as they are, the cut already at 18 (22-46 deleted), the friend's floor breaks at 36, then orders 4 and 5.
+
+**Truk: dropped, no objection.** Its ladder lives on in order 4.
