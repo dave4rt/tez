@@ -1,42 +1,44 @@
 10 viewers.
-TEST bantal: real 72 % stayed | viewers alone 68 % | set to the other films 75 %
-TEST demam: real 86 % stayed | viewers alone 75 % | set to the other films 76 %
-TEST kucing: real 70 % stayed | viewers alone 71 % | set to the other films 79 %
-HOW FAR OFF, tested on 3 films with real numbers: up to 10 points stayed. Say this next to every estimate.
+TEST bantal: real 72 % stayed | viewers alone 66 % | set to the other films 74 %
+TEST demam: real 86 % stayed | viewers alone 73 % | set to the other films 75 %
+TEST kucing: real 70 % stayed | viewers alone 71 % | set to the other films 81 %
+HOW FAR OFF, tested on 3 films with real numbers: up to 11 points stayed. Say this next to every estimate.
 
-BARU: best for 0 | of 100 people swiped, per viewer: 36, 35, 32, 31, 41, 33, 35, 35, 33, 33
-   Penonton  1 | 1.7 s | telapak kaki merah penuh benjolan langsung di depan muka, jijik dan bingung itu apa, gambarnya kaku kayak game lama
-   Penonton  2 | 2.4 s | kaki merah penuh benjolan bikin jijik, gambar pertama ramai dan susah dimengerti
-   Penonton  3 | stays | kaget lihat kakinya hancur tapi tetap menari, mau tahu kenapa dia tidak bisa berhenti
-   Penonton  4 | stays | sepatu kayu pecah dan kakinya melepuh tapi dia tetap menari, mau tahu kenapa dia tidak berhenti
-   Penonton  5 | 1.0 s | animasi kaku kayak game murah, kaki merah penuh benjolan bikin jijik dan awalnya bingung itu benda apa
-   Penonton  6 | stays | sepatu pecah dan kaki melepuh tapi dia tetap menari, mau tahu kenapa dia tidak berhenti
-   Penonton  7 | stays | sepatu pecah dan kaki melepuh tapi tetap menari, mau tahu kenapa tidak bisa berhenti
-   Penonton  8 | stays | kaki bengkak besar di depan mata tapi dia tetap menari, mau tahu kenapa dia tidak bisa berhenti
-   Penonton  9 | stays | kaki bengkak pecah keluar dari sepatu kayu, mau tahu kenapa dia tidak berhenti menari
-   Penonton 10 | stays | sepatu pecah dan kakinya luka parah tapi dia tetap menari, mau tahu kenapa dia tidak bisa berhenti
-   CONCLUSION (set to bantal, demam, kucing): stayed 72 % (viewers alone 66 %), goal 75 % | cannot tell what happens: 0 | without a reason: nothing
+KAKI: best for 0 | of 100 people swiped, per viewer: 32, 33, 34, 32, 40, 31, 35, 30, 36, 31
+   Penonton  1 | stays | kaki melepuh langsung kelihatan dan dia terus menari, ingin tahu kenapa dia tidak berhenti
+   Penonton  2 | stays | sepatu pecah, kaki bengkak raksasa menginjak jalan sampai retak, mau tahu kenapa dia tidak bisa berhenti menari
+   Penonton  3 | stays | ingin tahu kenapa dia tidak bisa berhenti menari dan apa yang terjadi pada kakinya
+   Penonton  4 | stays | kaki melepuh langsung kelihatan, mau tahu kenapa dia terus menari dan apakah dia mati
+   Penonton  5 | 1.0 s | telapak kaki melepuh di depan muka bikin jijik, animasinya kaku
+   Penonton  6 | stays | kaki melepuh tapi tetap menari, mau tahu kenapa dia tidak bisa berhenti
+   Penonton  7 | 2.4 s | telapak kaki merah melepuh langsung di depan muka, jijik, dan wajah wanitanya kaku seperti boneka
+   Penonton  8 | stays | telapak kaki besar penuh lepuh di depan layar, ingin tahu kenapa dia tidak bisa berhenti menari
+   Penonton  9 | 1.7 s | kartun 3D dengan muka kaku, menari berhari-hari sampai jalan batu jebol terasa bohong
+   Penonton 10 | stays | kaki melepuh langsung kelihatan, ingin tahu kenapa dia terus menari dan bagaimana akhirnya
+   CONCLUSION (set to bantal, demam, kucing): stayed 74 % (viewers alone 67 %), goal 75 % | cannot tell what happens: 0 | without a reason: [5] pria bertopi kupluk rajut modern di kota zaman dulu; [9] orang pakai kupluk rajut abu-abu di kota zaman dulu
 
-LAMA: best for 0 | of 100 people swiped, per viewer: 47, 46, 41, 43, 47, 43, 44, 41, 46, 42
-   Penonton  1 | 0.9 s | awalnya cuma wanita 3D kaku angkat tangan dan menari, tidak ada yang aneh, kakinya yang luka baru kelihatan di akhir
-   Penonton  2 | 2.0 s | awalnya cuma wanita baju kuno angkat tangan dan menari, mukanya kaku, belum ada yang gila
-   Penonton  3 | stays | menari berhari-hari sampai kaki luka, mau tahu kenapa dia tidak berhenti
-   Penonton  4 | stays | menari siang malam sampai kakinya luka, mau tahu kenapa dia tidak bisa berhenti
-   Penonton  5 | 1.4 s | awalnya cuma boneka animasi menari di depan rumah tua, tidak ada yang mengejutkan
-   Penonton  6 | stays | menari berhari-hari sampai kaki luka, mau tahu kenapa dia tidak bisa berhenti
-   Penonton  7 | stays | menari berhari-hari sampai kaki luka, mau tahu kenapa dia tidak berhenti
-   Penonton  8 | stays | menari berhari-hari sampai kaki luka, mau tahu kenapa dia tidak berhenti
-   Penonton  9 | 2.5 s | awalnya cuma wanita animasi menari di jalan, tidak ada yang aneh, menari berhari-hari terdengar bohong
-   Penonton 10 | stays | menari berhari-hari sampai kaki luka, mau tahu kenapa dia tidak berhenti
-   CONCLUSION (set to bantal, demam, kucing): stayed 63 % (viewers alone 56 %), goal 75 % | cannot tell what happens: 0 | without a reason: nothing
+BENJOL: best for 0 | of 100 people swiped, per viewer: 39, 37, 39, 38, 46, 35, 42, 37, 42, 36
+   Penonton  1 | stays | kakinya hancur tapi dia terus menari, ingin tahu kenapa dia tidak bisa berhenti
+   Penonton  2 | stays | jalan batu retak diinjak, mau tahu kenapa dia menari berhari-hari
+   Penonton  3 | stays | ingin tahu kenapa dia menari berhari-hari sampai kakinya rusak
+   Penonton  4 | stays | menari berhari-hari sampai kaki luka itu aneh, mau tahu kenapa dia tidak berhenti
+   Penonton  5 | 1.0 s | animasi kaku, gumpalan merah di depan tidak jelas itu apa, muka wanitanya aneh
+   Penonton  6 | stays | kakinya rusak parah tapi dia tetap menari, mau tahu apa penyebabnya
+   Penonton  7 | 1.7 s | benda merah berbenjol di depan tidak jelas itu kaki atau apa, menjijikkan
+   Penonton  8 | stays | wanita menari berhari-hari sampai kakinya rusak, ingin tahu kenapa dia tidak berhenti
+   Penonton  9 | 2.4 s | benda merah berbenjol di depan kamera tidak jelas itu apa, lalu menari berhari-hari sampai batu jalan pecah terasa dibuat-buat
+   Penonton 10 | stays | menari berhari-hari sampai kaki luka, ingin tahu kenapa dia tidak bisa berhenti
+   CONCLUSION (set to bantal, demam, kucing): stayed 69 % (viewers alone 61 %), goal 75 % | cannot tell what happens: 0 | without a reason: [5] pria bertopi kupluk rajut modern di kota zaman dulu; [9] orang pakai kupluk rajut abu-abu di kota zaman dulu
 
 OLD AND NEW DATA (hook), show this to the user after every improvement:
    test 1 | AYUNAN | stayed 69 %
    test 1 | GEROBAK | stayed 64 %
    test 1 | KASUR | stayed 61 %
-   test 2 NEW | BARU | stayed 72 % (+3 to the best before)
-   test 2 NEW | LAMA | stayed 63 % (-6 to the best before)
+   test 2 | BARU | stayed 72 % (+3 to the best before)
+   test 2 | LAMA | stayed 63 % (-6 to the best before)
+   test 3 NEW | KAKI | stayed 74 % (+2 to the best before)
+   test 3 NEW | BENJOL | stayed 69 % (-3 to the best before)
 
-BARU: ULANG: stayed 72 %, goal 75 %
-LAMA: ULANG: stayed 63 %, goal 75 %
+KAKI: ULANG: stayed 74 %, goal 75 %
+BENJOL: ULANG: stayed 69 %, goal 75 %
 Next: the best hook goes on when it has 75 % or more; under that the director weighs the reasons (agent sutradara, stage uji).
