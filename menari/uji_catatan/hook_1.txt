@@ -1,0 +1,54 @@
+10 viewers.
+TEST bantal: real 72 % stayed | viewers alone 70 % | set to the other films 74 %
+TEST demam: real 86 % stayed | viewers alone 77 % | set to the other films 76 %
+TEST kucing: real 70 % stayed | viewers alone 74 % | set to the other films 80 %
+HOW FAR OFF, tested on 3 films with real numbers: up to 10 points stayed. Say this next to every estimate.
+
+AYUNAN: best for 0 | of 100 people swiped, per viewer: 35, 34, 36, 36, 41, 33, 35, 31, 37, 32
+   Penonton  1 | stays | dia menari siang malam sampai batu jalan retak dan kakinya melepuh, mau tahu kenapa tidak bisa berhenti
+   Penonton  2 | stays | jogetnya heboh sampai batu jalan retak dan sepatunya pecah, kakinya bengkak, mau tahu kenapa tidak berhenti
+   Penonton  3 | 2.4 s | cuma wanita kartun menari di jalan, wajahnya kaku seperti boneka, awalnya terasa biasa
+   Penonton  4 | stays | tariannya besar dan jelas, kakinya bengkak, mau tahu kenapa tidak bisa berhenti
+   Penonton  5 | 1.0 s | cuma wanita animasi berwajah kaku yang menari, awalnya terasa biasa
+   Penonton  6 | stays | lantai batu retak, sepatu kayu pecah dan kakinya melepuh, mau tahu kenapa dia tidak bisa berhenti
+   Penonton  7 | stays | langsung paham dia menari terus siang malam, kakinya luka; mau tahu kenapa dia tidak bisa berhenti
+   Penonton  8 | stays | wanitanya besar dan jelas, kakinya melepuh dan batu jalan retak, mau tahu kenapa dia terus menari
+   Penonton  9 | 1.7 s | wajah wanitanya kaku seperti boneka, menari berhari-hari terdengar dilebih-lebihkan
+   Penonton 10 | stays | menari berhari-hari sampai batu retak dan kaki melepuh, ingin tahu kenapa dan bagaimana akhirnya
+   CONCLUSION (set to bantal, demam, kucing): stayed 69 % (viewers alone 65 %), goal 75 % | cannot tell what happens: 0 | without a reason: nothing
+
+GEROBAK: best for 0 | of 100 people swiped, per viewer: 41, 39, 39, 41, 48, 37, 41, 36, 42, 36
+   Penonton  1 | 2.0 s | awalnya cuma orang kecil menari di gerobak dan langit biru kosong, seperti game murah
+   Penonton  2 | stays | kakinya jebol menembus gerobak dan bengkak merah, mau tahu kenapa dia joget terus
+   Penonton  3 | stays | wanita menari di atas gerobak siang malam sampai kakinya menembus papan; mau tahu kenapa dan mau dibawa ke mana
+   Penonton  4 | 2.5 s | orangnya kecil dan jauh, ladang dan baju kuno seperti cerita sejarah sekolah
+   Penonton  5 | 0.9 s | wanitanya kecil dan jauh, langit dan ladang kosong seperti game murah
+   Penonton  6 | stays | menari di atas gerobak siang malam lalu kakinya jebol papan dan melepuh, mau tahu kenapa
+   Penonton  7 | stays | menari siang malam di atas gerobak sampai kakinya luka; mau tahu kenapa dan dibawa ke mana
+   Penonton  8 | stays | menari berhari-hari sampai kaki melepuh, mau tahu kenapa dia tidak berhenti
+   Penonton  9 | 1.4 s | awalnya cuma orang menari di gerobak, orangnya seperti boneka, menari berhari-hari terdengar bohong
+   Penonton 10 | stays | siang malam terus menari sampai kakinya luka, ingin tahu sebabnya
+   CONCLUSION (set to bantal, demam, kucing): stayed 64 % (viewers alone 60 %), goal 75 % | cannot tell what happens: 0 | without a reason: [5] wanita menari di atas gerobak di tengah ladang; [1] wanita menari di atas gerobak di tengah ladang; [4] wanita menari di atas gerobak; [3] wanita yang menari di atas gerobak ladang; [6] wanita menari di atas gerobak yang sedang ditarik; [8] wanita menari di atas gerobak yang sedang ditarik
+
+KASUR: best for 0 | of 100 people swiped, per viewer: 43, 43, 41, 38, 46, 41, 46, 41, 48, 41
+   Penonton  1 | 2.5 s | gambar gelap dan bingung, dua orang di kasur, tulisannya menari tapi dia tiduran
+   Penonton  2 | stays | kaki merah penuh benjolan muncul besar di layar, mau tahu kenapa dia tidak bisa berhenti
+   Penonton  3 | stays | aneh ada orang menari sambil tidur di samping suaminya, telapak kakinya merah melepuh; mau tahu dia kenapa
+   Penonton  4 | stays | aneh menari sambil tidur di sebelah suami, telapak kaki merah melepuh, mau tahu sebabnya
+   Penonton  5 | 1.4 s | gambar di kasur membingungkan, katanya menari tapi dia berbaring, kaki di mana-mana
+   Penonton  6 | stays | aneh menari sambil tidur di sebelah suami, lalu telapak kakinya merah melepuh, mau tahu sakit apa
+   Penonton  7 | 2.0 s | dua orang di kasur, kaki menendang-nendang, tidak jelas itu menari; ada anak di sebelah, lalu telapak kaki merah melepuh bikin jijik
+   Penonton  8 | stays | telapak kaki merah penuh lepuh, mau tahu dia sakit apa
+   Penonton  9 | 0.9 s | katanya menari tapi dia tiduran di kasur, tidak nyambung, gambarnya ramai dan terasa dibuat-buat
+   Penonton 10 | stays | kaki merah penuh lepuh, ingin tahu kenapa dia tidak bisa berhenti
+   CONCLUSION (set to bantal, demam, kucing): stayed 61 % (viewers alone 57 %), goal 75 % | cannot tell what happens: 0 | without a reason: [1] orang menari sambil tiduran di kasur; [6] orang menari sambil berbaring di kasur; [4] orang menari di atas kasur di samping orang yang mau tidur
+
+OLD AND NEW DATA (hook), show this to the user after every improvement:
+   test 1 NEW | AYUNAN | stayed 69 %
+   test 1 NEW | GEROBAK | stayed 64 %
+   test 1 NEW | KASUR | stayed 61 %
+
+AYUNAN: ULANG: stayed 69 %, goal 75 %
+GEROBAK: ULANG: stayed 64 %, goal 75 %; 6 ask what something is doing there
+KASUR: ULANG: stayed 61 %, goal 75 %
+Next: the best hook goes on when it has 75 % or more; under that the director weighs the reasons (agent sutradara, stage uji).
