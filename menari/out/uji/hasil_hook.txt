@@ -1,0 +1,42 @@
+10 viewers.
+TEST bantal: real 72 % stayed | viewers alone 68 % | set to the other films 75 %
+TEST demam: real 86 % stayed | viewers alone 75 % | set to the other films 76 %
+TEST kucing: real 70 % stayed | viewers alone 71 % | set to the other films 79 %
+HOW FAR OFF, tested on 3 films with real numbers: up to 10 points stayed. Say this next to every estimate.
+
+BARU: best for 0 | of 100 people swiped, per viewer: 36, 35, 32, 31, 41, 33, 35, 35, 33, 33
+   Penonton  1 | 1.7 s | telapak kaki merah penuh benjolan langsung di depan muka, jijik dan bingung itu apa, gambarnya kaku kayak game lama
+   Penonton  2 | 2.4 s | kaki merah penuh benjolan bikin jijik, gambar pertama ramai dan susah dimengerti
+   Penonton  3 | stays | kaget lihat kakinya hancur tapi tetap menari, mau tahu kenapa dia tidak bisa berhenti
+   Penonton  4 | stays | sepatu kayu pecah dan kakinya melepuh tapi dia tetap menari, mau tahu kenapa dia tidak berhenti
+   Penonton  5 | 1.0 s | animasi kaku kayak game murah, kaki merah penuh benjolan bikin jijik dan awalnya bingung itu benda apa
+   Penonton  6 | stays | sepatu pecah dan kaki melepuh tapi dia tetap menari, mau tahu kenapa dia tidak berhenti
+   Penonton  7 | stays | sepatu pecah dan kaki melepuh tapi tetap menari, mau tahu kenapa tidak bisa berhenti
+   Penonton  8 | stays | kaki bengkak besar di depan mata tapi dia tetap menari, mau tahu kenapa dia tidak bisa berhenti
+   Penonton  9 | stays | kaki bengkak pecah keluar dari sepatu kayu, mau tahu kenapa dia tidak berhenti menari
+   Penonton 10 | stays | sepatu pecah dan kakinya luka parah tapi dia tetap menari, mau tahu kenapa dia tidak bisa berhenti
+   CONCLUSION (set to bantal, demam, kucing): stayed 72 % (viewers alone 66 %), goal 75 % | cannot tell what happens: 0 | without a reason: nothing
+
+LAMA: best for 0 | of 100 people swiped, per viewer: 47, 46, 41, 43, 47, 43, 44, 41, 46, 42
+   Penonton  1 | 0.9 s | awalnya cuma wanita 3D kaku angkat tangan dan menari, tidak ada yang aneh, kakinya yang luka baru kelihatan di akhir
+   Penonton  2 | 2.0 s | awalnya cuma wanita baju kuno angkat tangan dan menari, mukanya kaku, belum ada yang gila
+   Penonton  3 | stays | menari berhari-hari sampai kaki luka, mau tahu kenapa dia tidak berhenti
+   Penonton  4 | stays | menari siang malam sampai kakinya luka, mau tahu kenapa dia tidak bisa berhenti
+   Penonton  5 | 1.4 s | awalnya cuma boneka animasi menari di depan rumah tua, tidak ada yang mengejutkan
+   Penonton  6 | stays | menari berhari-hari sampai kaki luka, mau tahu kenapa dia tidak bisa berhenti
+   Penonton  7 | stays | menari berhari-hari sampai kaki luka, mau tahu kenapa dia tidak berhenti
+   Penonton  8 | stays | menari berhari-hari sampai kaki luka, mau tahu kenapa dia tidak berhenti
+   Penonton  9 | 2.5 s | awalnya cuma wanita animasi menari di jalan, tidak ada yang aneh, menari berhari-hari terdengar bohong
+   Penonton 10 | stays | menari berhari-hari sampai kaki luka, mau tahu kenapa dia tidak berhenti
+   CONCLUSION (set to bantal, demam, kucing): stayed 63 % (viewers alone 56 %), goal 75 % | cannot tell what happens: 0 | without a reason: nothing
+
+OLD AND NEW DATA (hook), show this to the user after every improvement:
+   test 1 | AYUNAN | stayed 69 %
+   test 1 | GEROBAK | stayed 64 %
+   test 1 | KASUR | stayed 61 %
+   test 2 NEW | BARU | stayed 72 % (+3 to the best before)
+   test 2 NEW | LAMA | stayed 63 % (-6 to the best before)
+
+BARU: ULANG: stayed 72 %, goal 75 %
+LAMA: ULANG: stayed 63 %, goal 75 %
+Next: the best hook goes on when it has 75 % or more; under that the director weighs the reasons (agent sutradara, stage uji).
