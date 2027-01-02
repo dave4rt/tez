@@ -1,0 +1,6 @@
+kucing.jpg  : "Cat staring into the camera", CC0, https://www.rawpixel.com/image/3370623/free-photo-image-cat-animal-cc0
+harimau.jpg : Panthera tigris, CC0, https://www.inaturalist.org/observations/368498398 (photo 673051213)
+babi.jpg    : Sus domesticus, CC0, https://www.inaturalist.org/observations/331273859 (photo 600922845)
+kelinci.jpg : Oryctolagus cuniculus domesticus, CC0, https://www.inaturalist.org/observations/155759443 (photo 269278059)
+tikus.jpg   : Rattus norvegicus, CC0, https://www.inaturalist.org/observations/360371876
+npc/*/*.jpg : people who do not exist, made on this computer with FLUX.2-klein-4B (Apache 2.0) by tools/npc_buat.py, no credit needed
